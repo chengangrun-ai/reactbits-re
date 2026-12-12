@@ -1,0 +1,16 @@
+{
+  "name": "Interference Ribbons",
+  "slug": "interference-ribbons",
+  "description": "A ribbon of fine glowing wires drifting and twisting",
+  "tags": [
+    "background",
+    "lines",
+    "ribbon",
+    "glow",
+    "fiber",
+    "shader",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

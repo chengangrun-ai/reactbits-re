@@ -1,0 +1,11 @@
+{
+  "name": "Metallic Swirl",
+  "slug": "metallic-swirl",
+  "description": "A swirl of liquid metal",
+  "tags": [
+    "shader",
+    "3d",
+    "background"
+  ],
+  "tier": "starter"
+}

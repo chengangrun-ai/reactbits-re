@@ -1,0 +1,13 @@
+{
+  "name": "Chrome Orbit",
+  "slug": "chrome-orbit",
+  "description": "Nested chrome rings that turn like a gyroscope and swing into a halo on click",
+  "tags": [
+    "3d",
+    "webgl",
+    "interactive",
+    "chrome"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

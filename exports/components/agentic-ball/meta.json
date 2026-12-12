@@ -1,0 +1,11 @@
+{
+  "name": "Agentic Ball",
+  "slug": "agentic-ball",
+  "description": "A glossy 3D orb with a slow swirl inside",
+  "tags": [
+    "3d",
+    "shader",
+    "effect"
+  ],
+  "tier": "starter"
+}

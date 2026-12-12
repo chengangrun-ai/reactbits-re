@@ -1,0 +1,16 @@
+{
+  "name": "Spectral Drape",
+  "slug": "spectral-drape",
+  "description": "A glowing drape of dots folding in 3D",
+  "tags": [
+    "background",
+    "webgl",
+    "particles",
+    "3d",
+    "curtain",
+    "dots",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

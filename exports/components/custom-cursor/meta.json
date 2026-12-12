@@ -1,0 +1,10 @@
+{
+  "name": "Custom Cursor",
+  "slug": "custom-cursor",
+  "description": "A ring and dot cursor that morphs around hovered items",
+  "tags": [
+    "cursor",
+    "animation"
+  ],
+  "tier": "starter"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ASCII Tiles",
+  "slug": "ascii-tiles",
+  "description": "Glassy tiles made of glowing ASCII characters",
+  "tags": [
+    "shader",
+    "3d",
+    "background",
+    "ascii",
+    "effect"
+  ],
+  "tier": "starter"
+}

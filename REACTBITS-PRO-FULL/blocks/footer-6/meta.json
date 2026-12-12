@@ -1,0 +1,26 @@
+{
+  "slug": "footer-6",
+  "categoryDir": "footer",
+  "categorySlug": "footer",
+  "categoryName": "Footer",
+  "name": "Footer 6",
+  "description": "Two-row footer with large links",
+  "role": "footer",
+  "exportName": "Footer6",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "sourcePath": "ts-tailwind/blocks/footer/footer-6.tsx",
+  "moduleId": "14737",
+  "deps": [
+    "14737",
+    "95155",
+    "61695",
+    "1604",
+    "12115",
+    "61426",
+    "52474",
+    "97308",
+    "70132"
+  ]
+}

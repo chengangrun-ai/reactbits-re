@@ -1,0 +1,14 @@
+{
+  "name": "Portal",
+  "slug": "portal",
+  "description": "A glowing portal of warp-speed light you can click to jump through",
+  "tags": [
+    "animation",
+    "effect",
+    "shader",
+    "portal",
+    "warp",
+    "interactive"
+  ],
+  "tier": "starter"
+}

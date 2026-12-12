@@ -1,0 +1,784 @@
+{
+  "base": "https://rbp-portfolio.vercel.app",
+  "count": 108,
+  "ok": [
+    {
+      "url": "https://rbp-portfolio.vercel.app/",
+      "path": "sites\\portfolio\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 68848
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/media/797e433ab948586e-s.p.dbea232f.woff2",
+      "path": "sites\\portfolio\\_next\\static\\media\\797e433ab948586e-s.p.dbea232f.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 31288
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/media/b67966e0b83b2cd0-s.p.85e63c96.woff2",
+      "path": "sites\\portfolio\\_next\\static\\media\\b67966e0b83b2cd0-s.p.85e63c96.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 120724
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "path": "sites\\portfolio\\_next\\static\\media\\caa3a2e1cccd8315-s.p.853070df.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 28388
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/aeaacd4f261f34e7.css",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\aeaacd4f261f34e7.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 38000
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/106d084f60cd9f4f.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\106d084f60cd9f4f.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 11466
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/1393af9681d10078.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\1393af9681d10078.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 33317
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/1f88babb71bde128.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\1f88babb71bde128.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224518
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/8aa5bdfe59ff2e1d.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\8aa5bdfe59ff2e1d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 130811
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/turbopack-91949201beedb0b3.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\turbopack-91949201beedb0b3.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10689
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/bb97798187268098.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\bb97798187268098.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 26598
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/17e7e87f41ac360e.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\17e7e87f41ac360e.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 179735
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/ee308370ae7c1a31.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\ee308370ae7c1a31.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 35358
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/3c53782416237f37.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\3c53782416237f37.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/081617ba1ddf51c6.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\081617ba1ddf51c6.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30715
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/a6dad97d9634a72d.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F46128964%2Ffile%2Fb92b9d268dd928642ca94bd49e32923a.jpg%3Fresize%3D752x497%26vertical%3Dcenter&w=384&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.aa95da6a42.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6076
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F46128964%2Ffile%2Fb92b9d268dd928642ca94bd49e32923a.jpg%3Fresize%3D752x497%26vertical%3Dcenter&w=640&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.8204d0838d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 13193
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F46128964%2Ffile%2Fb92b9d268dd928642ca94bd49e32923a.jpg%3Fresize%3D752x497%26vertical%3Dcenter&w=750&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.494b10042c.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 14956
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F46128964%2Ffile%2Fb92b9d268dd928642ca94bd49e32923a.jpg%3Fresize%3D752x497%26vertical%3Dcenter&w=828&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.7ac61e5073.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 14956
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F46128964%2Ffile%2Fb92b9d268dd928642ca94bd49e32923a.jpg%3Fresize%3D752x497%26vertical%3Dcenter&w=1080&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.3c97c6b6ed.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 14956
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F46128964%2Ffile%2Fb92b9d268dd928642ca94bd49e32923a.jpg%3Fresize%3D752x497%26vertical%3Dcenter&w=1200&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.c63d155255.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 14956
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F46128964%2Ffile%2Fb92b9d268dd928642ca94bd49e32923a.jpg%3Fresize%3D752x497%26vertical%3Dcenter&w=1920&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.ad29b9413c.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 14956
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F46128964%2Ffile%2Fb92b9d268dd928642ca94bd49e32923a.jpg%3Fresize%3D752x497%26vertical%3Dcenter&w=2048&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.ce17db98ff.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 14956
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F46128964%2Ffile%2Fb92b9d268dd928642ca94bd49e32923a.jpg%3Fresize%3D752x497%26vertical%3Dcenter&w=3840&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.d035bcf4fa.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 14956
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F24599416%2Ffile%2Foriginal-1ae5075dcd129aebb16bdbca24b41ac7.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=384&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.d7f75b8e21.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 11841
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F24599416%2Ffile%2Foriginal-1ae5075dcd129aebb16bdbca24b41ac7.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=640&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.9a597c79b8.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 24452
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F24599416%2Ffile%2Foriginal-1ae5075dcd129aebb16bdbca24b41ac7.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=750&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.00f9793c2d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 31028
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F24599416%2Ffile%2Foriginal-1ae5075dcd129aebb16bdbca24b41ac7.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=828&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.682aa2edc9.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 35086
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F24599416%2Ffile%2Foriginal-1ae5075dcd129aebb16bdbca24b41ac7.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1080&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.9f680490d8.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 40052
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F24599416%2Ffile%2Foriginal-1ae5075dcd129aebb16bdbca24b41ac7.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1200&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.9db30584a2.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 40052
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F24599416%2Ffile%2Foriginal-1ae5075dcd129aebb16bdbca24b41ac7.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1920&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.dbacd9c8c9.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 40052
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F24599416%2Ffile%2Foriginal-1ae5075dcd129aebb16bdbca24b41ac7.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=2048&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.7f5548e32c.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 40052
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F24599416%2Ffile%2Foriginal-1ae5075dcd129aebb16bdbca24b41ac7.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=3840&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.3c0ac09cf3.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 40052
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F47357856%2Ffile%2F75841fa59f32f05ca6c5ddf02d08dfe6.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=384&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.21ad55e029.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 16337
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F47357856%2Ffile%2F75841fa59f32f05ca6c5ddf02d08dfe6.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=640&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.8a728d8d8f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 33555
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F47357856%2Ffile%2F75841fa59f32f05ca6c5ddf02d08dfe6.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=750&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.0cd7bc8638.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 42131
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F47357856%2Ffile%2F75841fa59f32f05ca6c5ddf02d08dfe6.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=828&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.3b606a480a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 47666
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F47357856%2Ffile%2F75841fa59f32f05ca6c5ddf02d08dfe6.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1080&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.cf010fcefe.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 62428
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F47357856%2Ffile%2F75841fa59f32f05ca6c5ddf02d08dfe6.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1200&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.a85c4c4db5.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 62428
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F47357856%2Ffile%2F75841fa59f32f05ca6c5ddf02d08dfe6.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1920&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.619b12893f.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 62428
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F47357856%2Ffile%2F75841fa59f32f05ca6c5ddf02d08dfe6.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=2048&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.007ef14c2e.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 62428
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F47357856%2Ffile%2F75841fa59f32f05ca6c5ddf02d08dfe6.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=3840&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.5d49a02a50.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 62428
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F43955214%2Ffile%2Foriginal-d4cde1de803e84b97d8892e3444c04b0.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=384&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.da6b2f0721.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 12902
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F43955214%2Ffile%2Foriginal-d4cde1de803e84b97d8892e3444c04b0.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=640&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.9e3a42b39c.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 25591
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F43955214%2Ffile%2Foriginal-d4cde1de803e84b97d8892e3444c04b0.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=750&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.9d6501e317.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 33484
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F43955214%2Ffile%2Foriginal-d4cde1de803e84b97d8892e3444c04b0.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=828&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.98d15cd0d4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 38476
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F43955214%2Ffile%2Foriginal-d4cde1de803e84b97d8892e3444c04b0.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1080&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.eb6e27769e.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 49922
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F43955214%2Ffile%2Foriginal-d4cde1de803e84b97d8892e3444c04b0.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1200&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.faa399a1c8.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 49922
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F43955214%2Ffile%2Foriginal-d4cde1de803e84b97d8892e3444c04b0.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1920&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.09d3311762.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 49922
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F43955214%2Ffile%2Foriginal-d4cde1de803e84b97d8892e3444c04b0.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=2048&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.d0beadea3f.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 49922
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F43955214%2Ffile%2Foriginal-d4cde1de803e84b97d8892e3444c04b0.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=3840&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.5546dff34d.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 49922
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/josh.webp",
+      "path": "sites\\portfolio\\josh.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 57942
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/aeaacd4f261f34e7.css?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\aeaacd4f261f34e7.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 38000
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/106d084f60cd9f4f.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\106d084f60cd9f4f.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 11466
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/1393af9681d10078.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\1393af9681d10078.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 33317
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/1f88babb71bde128.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\1f88babb71bde128.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224518
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/8aa5bdfe59ff2e1d.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\8aa5bdfe59ff2e1d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 130811
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/turbopack-91949201beedb0b3.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\turbopack-91949201beedb0b3.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10689
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/bb97798187268098.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\bb97798187268098.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 26598
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/17e7e87f41ac360e.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\17e7e87f41ac360e.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 179735
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/ee308370ae7c1a31.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\ee308370ae7c1a31.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 35358
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/3c53782416237f37.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\3c53782416237f37.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/081617ba1ddf51c6.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\081617ba1ddf51c6.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30715
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/favicon-16x16.png",
+      "path": "sites\\portfolio\\favicon-16x16.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 21104
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/favicon.ico?favicon.0b3bf435.ico",
+      "path": "sites\\portfolio\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/favicon.ico",
+      "path": "sites\\portfolio\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/apple-icon.png",
+      "path": "sites\\portfolio\\apple-icon.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 21104
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/a6dad97d9634a72d.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/linkedin.svg?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\linkedin.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 640
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/x.svg?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\x.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 243
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/bb97798187268098.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn\\",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\bb97798187268098.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 26598
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/17e7e87f41ac360e.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn\\",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\17e7e87f41ac360e.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 179735
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/ee308370ae7c1a31.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn\\",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\ee308370ae7c1a31.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 35358
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/3c53782416237f37.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn\\",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\3c53782416237f37.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/081617ba1ddf51c6.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn\\",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\081617ba1ddf51c6.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30715
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/aeaacd4f261f34e7.css?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn\\",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\aeaacd4f261f34e7.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 38000
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/favicon.ico?favicon.0b3bf435.ico\\",
+      "path": "sites\\portfolio\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/site.webmanifest",
+      "path": "sites\\portfolio\\site.webmanifest",
+      "status": 200,
+      "ct": "application/manifest+json; charset=utf-8",
+      "size": 612
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/projects",
+      "path": "sites\\portfolio\\projects\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 75322
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/about",
+      "path": "sites\\portfolio\\about\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 65331
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/icon-192.png",
+      "path": "sites\\portfolio\\icon-192.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 21104
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/icon-512.png",
+      "path": "sites\\portfolio\\icon-512.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 21104
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/icon-maskable.png",
+      "path": "sites\\portfolio\\icon-maskable.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 21104
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/5b425a287c35d469.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\5b425a287c35d469.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 23818
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F30310902%2Ffile%2Foriginal-621e7fe47be9d11ee14544456c693bec.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=384&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.bf1162eaeb.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14180
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F30310902%2Ffile%2Foriginal-621e7fe47be9d11ee14544456c693bec.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=640&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.bcbea8695d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 29126
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F30310902%2Ffile%2Foriginal-621e7fe47be9d11ee14544456c693bec.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=750&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.532549b613.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 36630
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F30310902%2Ffile%2Foriginal-621e7fe47be9d11ee14544456c693bec.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=828&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.7f67d13642.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 41718
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F30310902%2Ffile%2Foriginal-621e7fe47be9d11ee14544456c693bec.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1080&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.10315751ae.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 59262
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F30310902%2Ffile%2Foriginal-621e7fe47be9d11ee14544456c693bec.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1200&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.d52f3fdf12.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 59262
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F30310902%2Ffile%2Foriginal-621e7fe47be9d11ee14544456c693bec.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1920&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.15f77f8c46.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 59262
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F30310902%2Ffile%2Foriginal-621e7fe47be9d11ee14544456c693bec.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=2048&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.e4efad4a35.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 59262
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F30310902%2Ffile%2Foriginal-621e7fe47be9d11ee14544456c693bec.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=3840&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.cd2396081d.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 59262
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F16560717%2Ffile%2Foriginal-c6f745d50302d66609bfe080f99f5396.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=384&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.be8b34e832.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 12867
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F16560717%2Ffile%2Foriginal-c6f745d50302d66609bfe080f99f5396.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=640&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.2426247a3a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 28323
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F16560717%2Ffile%2Foriginal-c6f745d50302d66609bfe080f99f5396.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=750&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.7e8e9f27da.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 36062
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F16560717%2Ffile%2Foriginal-c6f745d50302d66609bfe080f99f5396.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=828&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.26ec344d7c.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 42508
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F16560717%2Ffile%2Foriginal-c6f745d50302d66609bfe080f99f5396.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1080&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.f89251a7e2.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47326
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F16560717%2Ffile%2Foriginal-c6f745d50302d66609bfe080f99f5396.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1200&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.ab77a4f2de.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47326
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F16560717%2Ffile%2Foriginal-c6f745d50302d66609bfe080f99f5396.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=1920&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.41e348123f.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47326
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F16560717%2Ffile%2Foriginal-c6f745d50302d66609bfe080f99f5396.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=2048&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.cd02adcf00.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47326
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F16560717%2Ffile%2Foriginal-c6f745d50302d66609bfe080f99f5396.png%3Fresize%3D1024x768%26vertical%3Dcenter&w=3840&q=75",
+      "path": "sites\\portfolio\\_next\\image\\index.html.59c05b8431.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47326
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/5b425a287c35d469.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\5b425a287c35d469.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 23818
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/5b425a287c35d469.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn\\",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\5b425a287c35d469.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 23818
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/caa9a87b99a1102c.js",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\caa9a87b99a1102c.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 36782
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/caa9a87b99a1102c.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\caa9a87b99a1102c.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 36782
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/_next/static/chunks/caa9a87b99a1102c.js?dpl=dpl_2aMz3dFKmcYARJ1FqEa6WYZV3Zqn\\",
+      "path": "sites\\portfolio\\_next\\static\\chunks\\caa9a87b99a1102c.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 36782
+    }
+  ],
+  "bad": [
+    {
+      "url": "https://rbp-portfolio.vercel.app/favicon-16x16.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/apple-icon.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/icon-192.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/icon-512.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-portfolio.vercel.app/icon-maskable.png",
+      "status": 404
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Chroma Current",
+  "slug": "chroma-current",
+  "description": "Currents of light flowing across a grid of glowing dots",
+  "tags": [
+    "background",
+    "webgl",
+    "dots",
+    "flow",
+    "particles",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

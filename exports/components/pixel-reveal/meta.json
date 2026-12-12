@@ -1,0 +1,14 @@
+{
+  "name": "Pixel Reveal",
+  "slug": "pixel-reveal",
+  "description": "An image that reveals itself through a sweep of pixels",
+  "tags": [
+    "shader",
+    "image",
+    "reveal",
+    "pixels",
+    "scroll",
+    "webgl"
+  ],
+  "tier": "starter"
+}

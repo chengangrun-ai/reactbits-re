@@ -1,0 +1,14 @@
+{
+  "name": "Tumble Carousel",
+  "slug": "tumble-carousel",
+  "description": "Cards that tumble end over end as the carousel advances",
+  "tags": [
+    "carousel",
+    "3d",
+    "rotate",
+    "gallery",
+    "showcase",
+    "motion"
+  ],
+  "tier": "starter"
+}

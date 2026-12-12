@@ -1,0 +1,14 @@
+{
+  "name": "Blinking Squares",
+  "slug": "blinking-squares",
+  "description": "A grid of little squares that quietly twinkle",
+  "tags": [
+    "grid",
+    "squares",
+    "shader",
+    "twinkle",
+    "background",
+    "webgl"
+  ],
+  "tier": "starter"
+}

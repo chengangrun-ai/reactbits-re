@@ -1,0 +1,16 @@
+{
+  "name": "Momentum Ring",
+  "slug": "vertical-reel",
+  "description": "A ring of photos that blurs as it spins and clicks into place",
+  "tags": [
+    "gallery",
+    "images",
+    "carousel",
+    "3d",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

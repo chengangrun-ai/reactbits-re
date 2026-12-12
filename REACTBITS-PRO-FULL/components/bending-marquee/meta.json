@@ -1,0 +1,14 @@
+{
+  "name": "Bending Marquee",
+  "slug": "bending-marquee",
+  "description": "A marquee that bends along a curve as it scrolls",
+  "tags": [
+    "marquee",
+    "curve",
+    "scroll",
+    "text",
+    "motion",
+    "kinetic"
+  ],
+  "tier": "starter"
+}

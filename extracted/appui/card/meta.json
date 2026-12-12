@@ -1,0 +1,72 @@
+{
+  "slug": "card",
+  "kind": "appui",
+  "name": "Cards",
+  "description": "Cards for people, plans, activity and files",
+  "tags": [
+    "card",
+    "grid",
+    "gallery",
+    "profile",
+    "metric"
+  ],
+  "tier": "pro",
+  "category": "Data",
+  "variants": [
+    {
+      "name": "Card 1",
+      "slug": "card-1",
+      "description": "Member cards with stats and connect"
+    },
+    {
+      "name": "Card 2",
+      "slug": "card-2",
+      "description": "Integration rows with connect switches"
+    },
+    {
+      "name": "Card 3",
+      "slug": "card-3",
+      "description": "Onboarding columns you tick off"
+    },
+    {
+      "name": "Card 4",
+      "slug": "card-4",
+      "description": "Agenda cards with an RSVP row"
+    },
+    {
+      "name": "Card 5",
+      "slug": "card-5",
+      "description": "Plan cards with price and checklist"
+    },
+    {
+      "name": "Card 6",
+      "slug": "card-6",
+      "description": "Account metrics with a date range"
+    },
+    {
+      "name": "Card 7",
+      "slug": "card-7",
+      "description": "Changelog cards with bookmarks"
+    },
+    {
+      "name": "Card 8",
+      "slug": "card-8",
+      "description": "Selectable file tiles with a toolbar"
+    },
+    {
+      "name": "Card 9",
+      "slug": "card-9",
+      "description": "Profile card with stats and follow"
+    },
+    {
+      "name": "Card 10",
+      "slug": "card-10",
+      "description": "Balance card with recent activity"
+    },
+    {
+      "name": "Card 11",
+      "slug": "card-11",
+      "description": "Invoice card with a PDF download"
+    }
+  ]
+}

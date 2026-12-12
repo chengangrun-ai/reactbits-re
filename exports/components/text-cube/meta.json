@@ -1,0 +1,13 @@
+{
+  "name": "Text Cube",
+  "slug": "text-cube",
+  "description": "A 3D cube of text that follows the cursor",
+  "tags": [
+    "canvas",
+    "cursor",
+    "3d",
+    "text",
+    "interactive"
+  ],
+  "tier": "starter"
+}

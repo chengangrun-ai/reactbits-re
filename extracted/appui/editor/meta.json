@@ -1,0 +1,42 @@
+{
+  "slug": "editor",
+  "kind": "appui",
+  "name": "Editor",
+  "description": "Rich text, markdown and code editors",
+  "tags": [
+    "editor",
+    "writing",
+    "markdown",
+    "code",
+    "document"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Editor 1",
+      "slug": "editor-1",
+      "description": "Rich text editor with a toolbar"
+    },
+    {
+      "name": "Editor 2",
+      "slug": "editor-2",
+      "description": "Markdown with write and preview modes"
+    },
+    {
+      "name": "Editor 3",
+      "slug": "editor-3",
+      "description": "Code editor with tabs and a minimap"
+    },
+    {
+      "name": "Editor 4",
+      "slug": "editor-4",
+      "description": "Suggestion review side panel"
+    },
+    {
+      "name": "Editor 5",
+      "slug": "editor-5",
+      "description": "Long document reader with an outline"
+    }
+  ]
+}

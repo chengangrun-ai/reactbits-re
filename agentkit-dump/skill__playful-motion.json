@@ -1,0 +1,152 @@
+{
+ "title": "Playful Motion Skill | React Bits Pro",
+ "text": "Agent Kit\nPlayful Motion\nSave\n\nBuild energetic consumer product pages driven by real spring physics: staggered reveals, scroll-linked transforms, oversized rounded geometry and micro-interactions that stay purposeful and never fight the reader.\n\nWhat this produces\n\nScreenshots of a real page Claude Opus 5.5 at Max effort built by following Playful Motion. A live build, not a mockup.\n\nA product hero that springs in on a soft backdrop\nThe one interactive section: a real box builder\nThe playful break: one shape, one line\n\nSkill·Expressive·17 sections·4,183 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/skill-playful-motion\n\nPlayful is not \"add a bouncing arrow and animate everything\". It is a motion system: spring configurations with exact stiffness, damping and mass per interaction class, stagger timings measured in tens of milliseconds, scroll-linked transform ranges, and a hard list of things that must never move. Miss the physics and you get the same `transition-all duration-300` on every element, which reads as a template, not a personality.\n\nThis skill encodes the type and colour systems, a shape-language spec, the full motion system with copy-pasteable `motion/react` spring configs, `prefers-reduced-motion` as a first-class design state, 34 numbered anti-patterns, a mobile motion budget, a vestibular-safety accessibility path, and a self-verification loop.\n\nWhat is inside\n1. The core idea\n2. Page architecture\n3. Type scale\n4. Colour system\n5. Shape language\n6. The motion system\n7. prefers-reduced-motion as a design state\n8. Navigation\n9. Hero\n10. Feature sections and imagery\n11. Anti-patterns: what makes a page fail this style\n12. Responsive behaviour and mobile motion budget\n13. Accessibility: vestibular safety and focus\n14. Performance\n15. Implementation notes\n16. Pairs well with React Bits Pro (optional)\n17. Self-verification loop\nPlayful Motion is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit.\n\nSee plans\nI already have a license\nPairs with\nFitness\nPrompt\nEcommerce Brand\nPrompt\nProduct Launch Page\nRecipe\n\nv1.1.0·Replaced the useReducedMotion() render branch, which caused hydration mismatches, with MotionConfig and a useSyncExternalStore hook (§7, §15, §19). Added contrast figures for bright brand colours (§4), elliptical arch radii (§5), the useScroll target note (§6) and the configurator as the canonical demo (§10). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Playful Motion"
+  },
+  {
+   "tag": "p",
+   "text": "Build energetic consumer product pages driven by real spring physics: staggered reveals, scroll-linked transforms, oversized rounded geometry and micro-interactions that stay purposeful and never fight the reader."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "Screenshots of a real page Claude Opus 5.5 at Max effort built by following Playful Motion. A live build, not a mockup."
+  },
+  {
+   "tag": "li",
+   "text": "A product hero that springs in on a soft backdrop"
+  },
+  {
+   "tag": "li",
+   "text": "The one interactive section: a real box builder"
+  },
+  {
+   "tag": "li",
+   "text": "The playful break: one shape, one line"
+  },
+  {
+   "tag": "p",
+   "text": "Skill·Expressive·17 sections·4,183 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "Playful is not \"add a bouncing arrow and animate everything\". It is a motion system: spring configurations with exact stiffness, damping and mass per interaction class, stagger timings measured in tens of milliseconds, scroll-linked transform ranges, and a hard list of things that must never move. Miss the physics and you get the same `transition-all duration-300` on every element, which reads as a template, not a personality."
+  },
+  {
+   "tag": "p",
+   "text": "This skill encodes the type and colour systems, a shape-language spec, the full motion system with copy-pasteable `motion/react` spring configs, `prefers-reduced-motion` as a first-class design state, 34 numbered anti-patterns, a mobile motion budget, a vestibular-safety accessibility path, and a self-verification loop."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. The core idea"
+  },
+  {
+   "tag": "li",
+   "text": "2. Page architecture"
+  },
+  {
+   "tag": "li",
+   "text": "3. Type scale"
+  },
+  {
+   "tag": "li",
+   "text": "4. Colour system"
+  },
+  {
+   "tag": "li",
+   "text": "5. Shape language"
+  },
+  {
+   "tag": "li",
+   "text": "6. The motion system"
+  },
+  {
+   "tag": "li",
+   "text": "7. prefers-reduced-motion as a design state"
+  },
+  {
+   "tag": "li",
+   "text": "8. Navigation"
+  },
+  {
+   "tag": "li",
+   "text": "9. Hero"
+  },
+  {
+   "tag": "li",
+   "text": "10. Feature sections and imagery"
+  },
+  {
+   "tag": "li",
+   "text": "11. Anti-patterns: what makes a page fail this style"
+  },
+  {
+   "tag": "li",
+   "text": "12. Responsive behaviour and mobile motion budget"
+  },
+  {
+   "tag": "li",
+   "text": "13. Accessibility: vestibular safety and focus"
+  },
+  {
+   "tag": "li",
+   "text": "14. Performance"
+  },
+  {
+   "tag": "li",
+   "text": "15. Implementation notes"
+  },
+  {
+   "tag": "li",
+   "text": "16. Pairs well with React Bits Pro (optional)"
+  },
+  {
+   "tag": "li",
+   "text": "17. Self-verification loop"
+  },
+  {
+   "tag": "h2",
+   "text": "Playful Motion is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Fitness\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Ecommerce Brand\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Product Launch Page\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Replaced the useReducedMotion() render branch, which caused hydration mismatches, with MotionConfig and a useSyncExternalStore hook (§7, §15, §19). Added contrast figures for bright brand colours (§4), elliptical arch radii (§5), the useScroll target note (§6) and the configurator as the canonical demo (§10). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted."
+  }
+ ],
+ "html": 14329
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Animated List",
+  "slug": "animated-list",
+  "description": "A live feed where new items animate into the list",
+  "tags": [
+    "animation",
+    "list",
+    "ui"
+  ],
+  "tier": "starter"
+}

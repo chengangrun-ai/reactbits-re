@@ -1,0 +1,28 @@
+{
+ "title": "React Bits Pro Skill | React Bits Pro",
+ "text": "Agent Kit\nReact Bits Pro Skill\n\nTeach your agent to install and use React Bits Pro components and blocks correctly on the first try.\n\nSetup·Integration·Included with every plan\n\nnpx shadcn@latest add @reactbits-starter/skill\nThe agent skill needs a license\n\nIt is included with every plan, including Starter. Sign in with the email you purchased with, or buy a license to unlock it.\n\nGet a license\nI already have a license",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "React Bits Pro Skill"
+  },
+  {
+   "tag": "p",
+   "text": "Teach your agent to install and use React Bits Pro components and blocks correctly on the first try."
+  },
+  {
+   "tag": "p",
+   "text": "Setup·Integration·Included with every plan"
+  },
+  {
+   "tag": "h2",
+   "text": "The agent skill needs a license"
+  },
+  {
+   "tag": "p",
+   "text": "It is included with every plan, including Starter. Sign in with the email you purchased with, or buy a license to unlock it."
+  }
+ ],
+ "html": 3769
+}

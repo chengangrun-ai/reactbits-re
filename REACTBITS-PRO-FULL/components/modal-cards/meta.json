@@ -1,0 +1,10 @@
+{
+  "name": "Modal Cards",
+  "slug": "modal-cards",
+  "description": "Cards that expand into full-screen modals",
+  "tags": [
+    "modal",
+    "cards"
+  ],
+  "tier": "starter"
+}

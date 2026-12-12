@@ -1,0 +1,15 @@
+{
+  "name": "Rising Ink",
+  "slug": "rising-ink",
+  "description": "Letters that lift off the page in 3D near the cursor",
+  "tags": [
+    "text",
+    "animation",
+    "3d",
+    "extrude",
+    "hover",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

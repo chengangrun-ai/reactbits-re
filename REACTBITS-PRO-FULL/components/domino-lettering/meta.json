@@ -1,0 +1,14 @@
+{
+  "name": "Domino Lettering",
+  "slug": "domino-lettering",
+  "description": "Letters that topple like dominoes and rebuild",
+  "tags": [
+    "text",
+    "animation",
+    "physics",
+    "spring",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

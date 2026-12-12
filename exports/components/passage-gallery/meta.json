@@ -1,0 +1,15 @@
+{
+  "name": "Passage Gallery",
+  "slug": "passage-gallery",
+  "description": "A tunnel of photos you glide through",
+  "tags": [
+    "gallery",
+    "images",
+    "3d",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

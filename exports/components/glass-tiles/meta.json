@@ -1,0 +1,14 @@
+{
+  "name": "Glass Tiles",
+  "slug": "glass-tiles",
+  "description": "A shimmering background of colorful glass tiles",
+  "tags": [
+    "shader",
+    "background",
+    "caustics",
+    "glass",
+    "color",
+    "webgl"
+  ],
+  "tier": "starter"
+}

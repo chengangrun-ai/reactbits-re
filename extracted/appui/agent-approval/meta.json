@@ -1,0 +1,47 @@
+{
+  "slug": "agent-approval",
+  "kind": "appui",
+  "name": "Agent Approval",
+  "description": "Approval and permission prompts for agents",
+  "tags": [
+    "ai",
+    "agent",
+    "approval",
+    "permissions",
+    "confirmation"
+  ],
+  "tier": "pro",
+  "category": "AI & Agents",
+  "variants": [
+    {
+      "name": "Agent Approval 1",
+      "slug": "agent-approval-1",
+      "description": "Inline approval for a destructive action"
+    },
+    {
+      "name": "Agent Approval 2",
+      "slug": "agent-approval-2",
+      "description": "Approval dialog with a diff preview"
+    },
+    {
+      "name": "Agent Approval 3",
+      "slug": "agent-approval-3",
+      "description": "Batch approval queue with risk badges"
+    },
+    {
+      "name": "Agent Approval 4",
+      "slug": "agent-approval-4",
+      "description": "Permission request with itemized scopes"
+    },
+    {
+      "name": "Agent Approval 5",
+      "slug": "agent-approval-5",
+      "description": "Approval banner with a cost estimate"
+    },
+    {
+      "name": "Agent Approval 6",
+      "slug": "agent-approval-6",
+      "description": "Audit list of past approvals"
+    }
+  ]
+}

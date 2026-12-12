@@ -1,0 +1,15 @@
+{
+  "name": "Voxel Arc",
+  "slug": "voxel-arc",
+  "description": "A curved horizon of square voxels rolling like a calm sea",
+  "tags": [
+    "background",
+    "webgl",
+    "3d",
+    "pixels",
+    "waves",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

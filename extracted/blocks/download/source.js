@@ -1,0 +1,61 @@
+/**
+ * download
+ * slug: download
+ * Recovered from the public React Bits Pro docs bundle (offline copy).
+ */
+36824:(e,
+t,
+a)=>{
+a.r(t),
+a.d(t,{
+default:()=>p,
+entries:()=>u
+});
+var s=a(95155),
+i=a(18340),
+l=a(23624),
+n=a(50267),
+r=a(44158),
+o=a(88337),
+c=a(20332),
+d=a(7791),
+x=a(65826),
+m=a(50101);
+let u=[{
+slug:"download-1",
+component:l.Download1,
+minHeight:830
+},{
+slug:"download-2",
+component:n.Download2,
+minHeight:640
+},{
+slug:"download-3",
+component:r.Download3,
+minHeight:600
+},{
+slug:"download-4",
+component:o.default,
+minHeight:800
+},{
+slug:"download-5",
+component:c.default,
+minHeight:700
+},{
+slug:"download-6",
+component:d.Download6,
+minHeight:820
+},{
+slug:"download-7",
+component:x.Download7,
+minHeight:940
+},{
+slug:"download-8",
+component:m.Download8,
+minHeight:900
+}],
+p=()=>(0,
+s.jsx)(i.H,{
+entries:u
+})
+},

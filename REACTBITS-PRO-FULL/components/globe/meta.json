@@ -1,0 +1,10 @@
+{
+  "name": "Globe",
+  "slug": "globe",
+  "description": "A dotted 3D globe with animated arcs",
+  "tags": [
+    "3d",
+    "visualization"
+  ],
+  "tier": "starter"
+}

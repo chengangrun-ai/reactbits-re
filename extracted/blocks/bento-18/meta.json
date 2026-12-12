@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-18",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 18",
+  "description": "Uptime gauge with a settling needle",
+  "role": "section",
+  "exportName": "Bento18",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-18.tsx",
+  "category": "bento",
+  "moduleId": "81182"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "onboarding",
+  "kind": "appui",
+  "name": "Onboarding",
+  "description": "First-run setup flows and checklists",
+  "tags": [
+    "onboarding",
+    "setup",
+    "stepper",
+    "checklist",
+    "invite"
+  ],
+  "tier": "pro",
+  "category": "Auth & Onboarding",
+  "variants": [
+    {
+      "name": "Onboarding 1",
+      "slug": "onboarding-1",
+      "description": "Profile setup with a live preview"
+    },
+    {
+      "name": "Onboarding 2",
+      "slug": "onboarding-2",
+      "description": "Six-step vertical stepper"
+    },
+    {
+      "name": "Onboarding 3",
+      "slug": "onboarding-3",
+      "description": "Getting started checklist with progress"
+    },
+    {
+      "name": "Onboarding 4",
+      "slug": "onboarding-4",
+      "description": "Use case picker with option tiles"
+    },
+    {
+      "name": "Onboarding 5",
+      "slug": "onboarding-5",
+      "description": "Invite teammates with role selects"
+    },
+    {
+      "name": "Onboarding 6",
+      "slug": "onboarding-6",
+      "description": "Setup complete summary with next steps"
+    },
+    {
+      "name": "Onboarding 7",
+      "slug": "onboarding-7",
+      "description": "Top stepper with a workspace form"
+    }
+  ]
+}

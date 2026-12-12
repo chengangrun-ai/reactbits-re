@@ -1,0 +1,15 @@
+{
+  "name": "Expanding Grid",
+  "slug": "expanding-grid",
+  "description": "A portrait grid that magnifies faces under the cursor",
+  "tags": [
+    "gallery",
+    "images",
+    "webgl",
+    "interactive",
+    "hover",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Neural Tunnel",
+  "slug": "neural-tunnel",
+  "description": "An endless tunnel of pulsing neural strands",
+  "tags": [
+    "background",
+    "shader",
+    "tunnel",
+    "webgl",
+    "3d",
+    "abstract"
+  ],
+  "tier": "starter"
+}

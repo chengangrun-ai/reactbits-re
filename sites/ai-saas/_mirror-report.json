@@ -1,0 +1,1218 @@
+{
+  "base": "https://rbp-ai-saas-template.vercel.app",
+  "count": 170,
+  "ok": [
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/",
+      "path": "sites\\ai-saas\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 112731
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/media/797e433ab948586e-s.p.dbea232f.woff2",
+      "path": "sites\\ai-saas\\_next\\static\\media\\797e433ab948586e-s.p.dbea232f.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 31288
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "path": "sites\\ai-saas\\_next\\static\\media\\caa3a2e1cccd8315-s.p.853070df.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 28388
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/74eb12ccba9dbf15.css",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\74eb12ccba9dbf15.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 46390
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/1776702b6e3c63ca.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\1776702b6e3c63ca.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 13521
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/aa0a7c5c022cbeb9.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\aa0a7c5c022cbeb9.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 38924
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/30ea11065999f7ac.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\30ea11065999f7ac.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224520
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/a7dd6310ecf9fded.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\a7dd6310ecf9fded.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 123062
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/turbopack-4a8fce9b15b78c12.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\turbopack-4a8fce9b15b78c12.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10689
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/89ff9c92de0fe936.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\89ff9c92de0fe936.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 21582
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/7340adf74ff47ec0.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\7340adf74ff47ec0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30717
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/da9dcf70f60b472f.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\da9dcf70f60b472f.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 329036
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/a6dad97d9634a72d.js",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=32&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.32fdd531e0.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 626
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=48&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.e008dc4c1d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 829
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=64&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.e16568cf15.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1008
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=96&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.a0d812121d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1551
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=128&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.b0fff88b45.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1944
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=256&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.d003d7b266.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 4121
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=384&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.e05b0cf5b7.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6606
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=640&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.859e7cc38f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 9610
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=750&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.8aecb92ba1.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 9610
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=828&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.efe7cad3e6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 9610
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=1080&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.6ea2e691c4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 9610
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=1200&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.7228f4964a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 9610
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=1920&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.d1b3923c2b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 9610
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=2048&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.55781db830.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 9610
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fdescribe.webp&w=3840&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.89d1c6716a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 9610
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=32&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.e9249564f9.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 492
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=48&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.cace7d71f8.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 651
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=64&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.80644a73ff.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 780
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=96&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.c69dd6d747.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1146
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=128&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.95749edb10.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1499
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=256&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.f4bf9152d6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 3015
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=384&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.e79d2281ed.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 4606
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=640&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.a2c97ffa2b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6723
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=750&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.0bbcab2b86.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6723
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=828&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.74d32a1e3b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6723
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=1080&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.c8f1625290.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6723
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=1200&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.76b41d1033.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6723
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=1920&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.2d7163d4b6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6723
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=2048&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.902f5378ae.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6723
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fgenerate.webp&w=3840&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.f2cb9e250b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6723
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=32&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.30b7ac4f14.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 688
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=48&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.4df5eb086d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 950
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=64&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.55b236747c.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1234
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=96&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.a6aa308e09.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1917
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=128&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.84e257a080.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2673
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=256&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.07af03dcec.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6153
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=384&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.4a813ec630.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 9915
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=640&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.f70fa4a22f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14683
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=750&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.da7d938925.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14683
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=828&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.24a1a9bf02.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14683
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=1080&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.bbe7962e84.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14683
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=1200&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.3d03579f11.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14683
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=1920&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.472e3f6adc.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14683
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=2048&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.04121becbe.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14683
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Frefine.webp&w=3840&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.f875b50a33.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14683
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=32&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.cd0cf1b734.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 493
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=48&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.d84baaa3dd.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 600
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=64&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.a31debc214.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 756
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=96&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.be0ca82cac.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1007
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=128&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.5cdf347b8f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1335
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=256&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.6e3e62d80c.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2749
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=384&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.bf40e6538d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 4485
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=640&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.4b4aee1e31.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6713
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=750&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.ccd2de6b1b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6713
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=828&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.22f3d4435d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6713
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=1080&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.43179ed50a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6713
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=1200&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.095a90e39d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6713
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=1920&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.eecaa09228.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6713
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=2048&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.8456852089.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6713
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=%2Fimg%2Fship.webp&w=3840&q=75&dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.38029ad4ae.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 6713
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=48&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.30a4e4029f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1113
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=96&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.3ea93ee60e.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2595
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=640&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.17fd347c56.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 53008
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=750&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.77d34b2996.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 69697
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=828&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.faec9cf06a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 80184
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=1080&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.2081ae0be4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 80184
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=1200&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.43f60e7bc4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 80184
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=1920&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.c40e8dea85.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 80184
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=2048&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.295ac3a59a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 80184
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1574108233269-86d1199d28de%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=3840&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.2d2c547684.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 80220
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=48&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.7c3fc72b92.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 770
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=96&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.f115d77dc5.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1815
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=640&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.1f0a0e2f99.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 34891
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=750&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.4c6eb4770c.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 44037
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=828&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.c638ab4bd0.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 50717
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=1080&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.24e40877d2.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 74355
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=1200&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.deeac87c93.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 86400
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=1920&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.8ecc21246b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 151867
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=2048&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.3846309be6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 151867
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530268729831-4b0b9e170218%3Fq%3D80%26w%3D1740%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=3840&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.bc11dca09d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 151867
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=48&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.9c2d6e44e5.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1232
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=96&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.de34b0b6b8.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2915
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=640&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.ed98d1ba73.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 41025
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=750&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.7730bdfda0.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 51115
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=828&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.cc5297751a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 58755
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=1080&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.d0ff19fac9.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 65975
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=1200&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.5732a81e40.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 65975
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=1920&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.a2ada0a9b6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 65975
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=2048&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.29e03595d2.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 65975
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540569014015-19a7be504e3a%3Fq%3D80%26w%3D870%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=3840&q=75",
+      "path": "sites\\ai-saas\\_next\\image\\index.html.41f9e65594.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 65874
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/svg/logo.svg?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\svg\\logo.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 4873
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/svg/gradient-fade.svg?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\svg\\gradient-fade.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 1017
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/74eb12ccba9dbf15.css?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\74eb12ccba9dbf15.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 46390
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/1776702b6e3c63ca.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\1776702b6e3c63ca.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 13521
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/aa0a7c5c022cbeb9.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\aa0a7c5c022cbeb9.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 38924
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/30ea11065999f7ac.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\30ea11065999f7ac.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224520
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/a7dd6310ecf9fded.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\a7dd6310ecf9fded.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 123062
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/turbopack-4a8fce9b15b78c12.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\turbopack-4a8fce9b15b78c12.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10689
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/89ff9c92de0fe936.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\89ff9c92de0fe936.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 21582
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/7340adf74ff47ec0.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\7340adf74ff47ec0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30717
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/da9dcf70f60b472f.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\da9dcf70f60b472f.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 329036
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/favicon-16x16.png",
+      "path": "sites\\ai-saas\\favicon-16x16.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15966
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/favicon.ico?favicon.0b3bf435.ico",
+      "path": "sites\\ai-saas\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/favicon.ico",
+      "path": "sites\\ai-saas\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/apple-icon.png",
+      "path": "sites\\ai-saas\\apple-icon.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15966
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/a6dad97d9634a72d.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/acmecorp.svg?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\mock-logos\\acmecorp.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6551
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/boltshift.svg?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\mock-logos\\boltshift.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6055
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/capsule.svg?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\mock-logos\\capsule.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 4096
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/catalog.svg?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\mock-logos\\catalog.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 4207
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/cloudwatch.svg?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\mock-logos\\cloudwatch.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6828
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/featherdev.svg?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\mock-logos\\featherdev.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 11382
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/svg/logo-text.svg?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh",
+      "path": "sites\\ai-saas\\svg\\logo-text.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 2017
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/89ff9c92de0fe936.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh\\",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\89ff9c92de0fe936.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 21582
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh\\",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/7340adf74ff47ec0.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh\\",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\7340adf74ff47ec0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30717
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/da9dcf70f60b472f.js?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh\\",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\da9dcf70f60b472f.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 329036
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js?dpl=dpl_DaJbsjApKwfHbDRte9eX",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/_next/static/chunks/74eb12ccba9dbf15.css?dpl=dpl_DaJbsjApKwfHbDRte9eXpZz46URh\\",
+      "path": "sites\\ai-saas\\_next\\static\\chunks\\74eb12ccba9dbf15.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 46390
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/favicon.ico?favicon.0b3bf435.ico\\",
+      "path": "sites\\ai-saas\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/site.webmanifest",
+      "path": "sites\\ai-saas\\site.webmanifest",
+      "status": 200,
+      "ct": "application/manifest+json; charset=utf-8",
+      "size": 612
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/svg/logo-text.svg",
+      "path": "sites\\ai-saas\\svg\\logo-text.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 2017
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/svg/logo.svg",
+      "path": "sites\\ai-saas\\svg\\logo.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 4873
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/svg/gradient-fade.svg",
+      "path": "sites\\ai-saas\\svg\\gradient-fade.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 1017
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock1_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock1_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 106722
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock2_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock2_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 133404
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock3_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock3_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 78654
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock4_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock4_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 200348
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock5_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock5_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 124706
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock6_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock6_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 111188
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock7_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock7_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 81994
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock8_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock8_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 59874
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock9_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock9_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 91758
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock10_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock10_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 89180
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock11_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock11_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 61684
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/mock12_compressed.webp",
+      "path": "sites\\ai-saas\\img\\mock12_compressed.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 53050
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/describe.webp",
+      "path": "sites\\ai-saas\\img\\describe.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 33602
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/generate.webp",
+      "path": "sites\\ai-saas\\img\\generate.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 19268
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/refine.webp",
+      "path": "sites\\ai-saas\\img\\refine.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 43282
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/img/ship.webp",
+      "path": "sites\\ai-saas\\img\\ship.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 20570
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/acmecorp.svg",
+      "path": "sites\\ai-saas\\mock-logos\\acmecorp.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6551
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/boltshift.svg",
+      "path": "sites\\ai-saas\\mock-logos\\boltshift.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6055
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/capsule.svg",
+      "path": "sites\\ai-saas\\mock-logos\\capsule.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 4096
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/catalog.svg",
+      "path": "sites\\ai-saas\\mock-logos\\catalog.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 4207
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/cloudwatch.svg",
+      "path": "sites\\ai-saas\\mock-logos\\cloudwatch.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6828
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/featherdev.svg",
+      "path": "sites\\ai-saas\\mock-logos\\featherdev.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 11382
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/altshift.svg",
+      "path": "sites\\ai-saas\\mock-logos\\altshift.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 9540
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/biosynthesis.svg",
+      "path": "sites\\ai-saas\\mock-logos\\biosynthesis.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 13876
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/commandr.svg",
+      "path": "sites\\ai-saas\\mock-logos\\commandr.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6860
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/epicurious.svg",
+      "path": "sites\\ai-saas\\mock-logos\\epicurious.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 8184
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/focalpoint.svg",
+      "path": "sites\\ai-saas\\mock-logos\\focalpoint.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 5266
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/mock-logos/galileo.svg",
+      "path": "sites\\ai-saas\\mock-logos\\galileo.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 2892
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/icon-192.png",
+      "path": "sites\\ai-saas\\icon-192.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15966
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/icon-512.png",
+      "path": "sites\\ai-saas\\icon-512.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15966
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/icon-maskable.png",
+      "path": "sites\\ai-saas\\icon-maskable.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15966
+    }
+  ],
+  "bad": [
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/favicon-16x16.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/apple-icon.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/icon-192.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/icon-512.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-ai-saas-template.vercel.app/icon-maskable.png",
+      "status": 404
+    }
+  ]
+}

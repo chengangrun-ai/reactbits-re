@@ -1,0 +1,47 @@
+{
+  "slug": "notifications",
+  "kind": "appui",
+  "name": "Notifications",
+  "description": "Notification centers, toasts and inboxes",
+  "tags": [
+    "notifications",
+    "alerts",
+    "toast",
+    "inbox",
+    "activity"
+  ],
+  "tier": "pro",
+  "category": "Overlays",
+  "variants": [
+    {
+      "name": "Notifications 1",
+      "slug": "notifications-1",
+      "description": "Notification center grouped by day"
+    },
+    {
+      "name": "Notifications 2",
+      "slug": "notifications-2",
+      "description": "Toast stack that expands on hover"
+    },
+    {
+      "name": "Notifications 3",
+      "slug": "notifications-3",
+      "description": "Delivery preferences with quiet hours"
+    },
+    {
+      "name": "Notifications 4",
+      "slug": "notifications-4",
+      "description": "Activity inbox with a detail pane"
+    },
+    {
+      "name": "Notifications 5",
+      "slug": "notifications-5",
+      "description": "Inline banners for every status"
+    },
+    {
+      "name": "Notifications 6",
+      "slug": "notifications-6",
+      "description": "Bell with a notifications popover"
+    }
+  ]
+}

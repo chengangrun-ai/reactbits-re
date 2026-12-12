@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-17",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 17",
+  "description": "Search lens jumping between hits",
+  "role": "section",
+  "exportName": "Bento17",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-17.tsx",
+  "category": "bento",
+  "moduleId": "67001"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "data-table",
+  "kind": "appui",
+  "name": "Data Table",
+  "description": "Data tables with filters and editing",
+  "tags": [
+    "data",
+    "table",
+    "grid",
+    "filters",
+    "pagination"
+  ],
+  "tier": "pro",
+  "category": "Data",
+  "variants": [
+    {
+      "name": "Data Table 1",
+      "slug": "data-table-1",
+      "description": "Table with filters and column toggles"
+    },
+    {
+      "name": "Data Table 2",
+      "slug": "data-table-2",
+      "description": "Table with bulk actions and pagination"
+    },
+    {
+      "name": "Data Table 3",
+      "slug": "data-table-3",
+      "description": "Table with inline cell editing"
+    },
+    {
+      "name": "Data Table 4",
+      "slug": "data-table-4",
+      "description": "Table with expandable rows"
+    },
+    {
+      "name": "Data Table 5",
+      "slug": "data-table-5",
+      "description": "Table with grouped rows and density"
+    },
+    {
+      "name": "Data Table 6",
+      "slug": "data-table-6",
+      "description": "Table with a synced detail panel"
+    },
+    {
+      "name": "Data Table 7",
+      "slug": "data-table-7",
+      "description": "Table empty, loading and error states"
+    },
+    {
+      "name": "Data Table 8",
+      "slug": "data-table-8",
+      "description": "Wide table with a sticky first column"
+    }
+  ]
+}

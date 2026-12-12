@@ -1,0 +1,152 @@
+{
+ "title": "Corporate Trust Skill | React Bits Pro",
+ "text": "Agent Kit\nCorporate Trust\nSave\n\nBuild enterprise, finance and healthcare pages where credibility is the entire design objective: a conservative palette, a ranked trust ladder, dense organised proof and a demo-request form that a procurement committee finds legible.\n\nWhat this produces\n\nScreenshots of a real page Claude Opus 5.5 at Max effort built by following Corporate Trust. A live build, not a mockup.\n\nProof inside the first viewport\nA named result with its evidence\nCertifications as design elements\n\nSkill·Enterprise·17 sections·4,185 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/skill-corporate-trust\n\nEnterprise trust is not \"a blue gradient and three glass cards\". It is a design language justified by buyer psychology: long sales cycles, multiple stakeholders, and risk aversion. Credibility comes from real proof placed high, certifications treated as design elements, dense but organised information, and motion so minimal it never looks like a consumer app trying too hard.\n\nThis skill encodes a conservative type scale, the exact blue-family palette and how to use it without looking generic, a ranked trust ladder, data and metrics typography, density rules, mega-menu justification criteria, a demo-form spec, 34 numbered anti-patterns, an accessibility standard tied to procurement requirements, and a self-verification loop.\n\nWhat is inside\n1. The core idea\n2. Page architecture for the enterprise buyer journey\n3. Type scale\n4. Colour system\n5. The trust ladder\n6. Data and metrics presentation\n7. Density rules\n8. Navigation and mega-menus\n9. Hero and proof sections\n10. Pricing, forms and motion\n11. Anti-patterns: what makes a page fail this style\n12. Responsive behaviour\n13. Accessibility: procurement-grade\n14. Performance\n15. Implementation notes\n16. Pairs well with React Bits Pro (optional)\n17. Self-verification loop\nCorporate Trust is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit.\n\nSee plans\nI already have a license\nPairs with\nFintech\nPrompt\nSaaS Landing Page\nPrompt\nSaaS Homepage\nRecipe\n\nv1.1.0·Added building the product surface in markup when there is no screenshot (§9), typeset seals when official marks cannot be used (§5), and a check that every repeated figure agrees (§17). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Corporate Trust"
+  },
+  {
+   "tag": "p",
+   "text": "Build enterprise, finance and healthcare pages where credibility is the entire design objective: a conservative palette, a ranked trust ladder, dense organised proof and a demo-request form that a procurement committee finds legible."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "Screenshots of a real page Claude Opus 5.5 at Max effort built by following Corporate Trust. A live build, not a mockup."
+  },
+  {
+   "tag": "li",
+   "text": "Proof inside the first viewport"
+  },
+  {
+   "tag": "li",
+   "text": "A named result with its evidence"
+  },
+  {
+   "tag": "li",
+   "text": "Certifications as design elements"
+  },
+  {
+   "tag": "p",
+   "text": "Skill·Enterprise·17 sections·4,185 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "Enterprise trust is not \"a blue gradient and three glass cards\". It is a design language justified by buyer psychology: long sales cycles, multiple stakeholders, and risk aversion. Credibility comes from real proof placed high, certifications treated as design elements, dense but organised information, and motion so minimal it never looks like a consumer app trying too hard."
+  },
+  {
+   "tag": "p",
+   "text": "This skill encodes a conservative type scale, the exact blue-family palette and how to use it without looking generic, a ranked trust ladder, data and metrics typography, density rules, mega-menu justification criteria, a demo-form spec, 34 numbered anti-patterns, an accessibility standard tied to procurement requirements, and a self-verification loop."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. The core idea"
+  },
+  {
+   "tag": "li",
+   "text": "2. Page architecture for the enterprise buyer journey"
+  },
+  {
+   "tag": "li",
+   "text": "3. Type scale"
+  },
+  {
+   "tag": "li",
+   "text": "4. Colour system"
+  },
+  {
+   "tag": "li",
+   "text": "5. The trust ladder"
+  },
+  {
+   "tag": "li",
+   "text": "6. Data and metrics presentation"
+  },
+  {
+   "tag": "li",
+   "text": "7. Density rules"
+  },
+  {
+   "tag": "li",
+   "text": "8. Navigation and mega-menus"
+  },
+  {
+   "tag": "li",
+   "text": "9. Hero and proof sections"
+  },
+  {
+   "tag": "li",
+   "text": "10. Pricing, forms and motion"
+  },
+  {
+   "tag": "li",
+   "text": "11. Anti-patterns: what makes a page fail this style"
+  },
+  {
+   "tag": "li",
+   "text": "12. Responsive behaviour"
+  },
+  {
+   "tag": "li",
+   "text": "13. Accessibility: procurement-grade"
+  },
+  {
+   "tag": "li",
+   "text": "14. Performance"
+  },
+  {
+   "tag": "li",
+   "text": "15. Implementation notes"
+  },
+  {
+   "tag": "li",
+   "text": "16. Pairs well with React Bits Pro (optional)"
+  },
+  {
+   "tag": "li",
+   "text": "17. Self-verification loop"
+  },
+  {
+   "tag": "h2",
+   "text": "Corporate Trust is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Fintech\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Landing Page\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Added building the product surface in markup when there is no screenshot (§9), typeset seals when official marks cannot be used (§5), and a check that every repeated figure agrees (§17). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted."
+  }
+ ],
+ "html": 14105
+}

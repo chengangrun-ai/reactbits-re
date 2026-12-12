@@ -1,0 +1,88 @@
+{
+  "slug": "authentication",
+  "kind": "appui",
+  "name": "Authentication",
+  "description": "Sign-in, sign-up and recovery screens",
+  "tags": [
+    "auth",
+    "login",
+    "signup",
+    "sso",
+    "passkey",
+    "onboarding"
+  ],
+  "tier": "pro",
+  "category": "Auth & Onboarding",
+  "variants": [
+    {
+      "name": "Authentication 1",
+      "slug": "authentication-1",
+      "description": "Sign-in card with provider buttons"
+    },
+    {
+      "name": "Authentication 2",
+      "slug": "authentication-2",
+      "description": "Provider-first sign-in with SSO"
+    },
+    {
+      "name": "Authentication 3",
+      "slug": "authentication-3",
+      "description": "Split sign-in with a customer quote"
+    },
+    {
+      "name": "Authentication 4",
+      "slug": "authentication-4",
+      "description": "Two-step email then password"
+    },
+    {
+      "name": "Authentication 5",
+      "slug": "authentication-5",
+      "description": "Magic link sent confirmation"
+    },
+    {
+      "name": "Authentication 6",
+      "slug": "authentication-6",
+      "description": "Six-digit code entry"
+    },
+    {
+      "name": "Authentication 7",
+      "slug": "authentication-7",
+      "description": "Sign-up with a password strength meter"
+    },
+    {
+      "name": "Authentication 8",
+      "slug": "authentication-8",
+      "description": "Enterprise SSO by email domain"
+    },
+    {
+      "name": "Authentication 9",
+      "slug": "authentication-9",
+      "description": "Passkey sign-in with fallbacks"
+    },
+    {
+      "name": "Authentication 10",
+      "slug": "authentication-10",
+      "description": "Account chooser"
+    },
+    {
+      "name": "Authentication 11",
+      "slug": "authentication-11",
+      "description": "Workspace picker with invitations"
+    },
+    {
+      "name": "Authentication 12",
+      "slug": "authentication-12",
+      "description": "Invitation acceptance screen"
+    },
+    {
+      "name": "Authentication 13",
+      "slug": "authentication-13",
+      "description": "Password reset with session list"
+    },
+    {
+      "name": "Authentication 14",
+      "slug": "authentication-14",
+      "description": "Sign-in approval challenge"
+    }
+  ]
+}

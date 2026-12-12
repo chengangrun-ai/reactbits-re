@@ -1,0 +1,14 @@
+{
+  "name": "Pixel Sculpt",
+  "slug": "pixel-sculpt",
+  "description": "An image rebuilt as 3D tiles that ripple under the cursor",
+  "tags": [
+    "image",
+    "3d",
+    "instancing",
+    "webgl",
+    "interactive",
+    "tiles"
+  ],
+  "tier": "starter"
+}

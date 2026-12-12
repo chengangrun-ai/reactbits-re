@@ -1,0 +1,11 @@
+{
+  "name": "Draggable Grid",
+  "slug": "draggable-grid",
+  "description": "A grid you can drag around with smooth momentum",
+  "tags": [
+    "interaction",
+    "grid",
+    "ui"
+  ],
+  "tier": "starter"
+}

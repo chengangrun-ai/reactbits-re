@@ -1,0 +1,11 @@
+{
+  "name": "Glitter Warp",
+  "slug": "glitter-warp",
+  "description": "A glittering starfield warp tunnel",
+  "tags": [
+    "animation",
+    "effect",
+    "background"
+  ],
+  "tier": "starter"
+}

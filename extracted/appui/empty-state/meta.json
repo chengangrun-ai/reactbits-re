@@ -1,0 +1,43 @@
+{
+  "slug": "empty-state",
+  "kind": "appui",
+  "name": "Empty State",
+  "description": "Empty, no-result and error states",
+  "tags": [
+    "empty",
+    "zero state",
+    "onboarding",
+    "no results",
+    "error",
+    "upload"
+  ],
+  "tier": "pro",
+  "category": "Data",
+  "variants": [
+    {
+      "name": "Empty State 1",
+      "slug": "empty-state-1",
+      "description": "First-run workspace with starting paths"
+    },
+    {
+      "name": "Empty State 2",
+      "slug": "empty-state-2",
+      "description": "No results with suggested searches"
+    },
+    {
+      "name": "Empty State 3",
+      "slug": "empty-state-3",
+      "description": "All caught up summary"
+    },
+    {
+      "name": "Empty State 4",
+      "slug": "empty-state-4",
+      "description": "Load failure with a retry"
+    },
+    {
+      "name": "Empty State 5",
+      "slug": "empty-state-5",
+      "description": "Empty folder dropzone"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Signal Type",
+  "slug": "signal-type",
+  "description": "A headline that flickers on like a neon sign",
+  "tags": [
+    "text",
+    "animation",
+    "flicker",
+    "neon",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

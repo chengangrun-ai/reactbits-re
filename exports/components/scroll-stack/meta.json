@@ -1,0 +1,14 @@
+{
+  "name": "Scroll Stack",
+  "slug": "scroll-stack",
+  "description": "Cards that stack and fade away as you scroll",
+  "tags": [
+    "scroll",
+    "cards",
+    "stack",
+    "sticky",
+    "storytelling",
+    "interactive"
+  ],
+  "tier": "starter"
+}

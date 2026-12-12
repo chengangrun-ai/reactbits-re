@@ -1,0 +1,15 @@
+{
+  "name": "Fading Stars",
+  "slug": "fading-stars",
+  "description": "Stars rising from beyond the frame on trails that fade behind them",
+  "tags": [
+    "background",
+    "stars",
+    "particles",
+    "trails",
+    "space",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

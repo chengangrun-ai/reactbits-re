@@ -1,0 +1,58 @@
+{
+  "slug": "ai-usage",
+  "kind": "appui",
+  "name": "AI Usage",
+  "description": "Token spend, quotas and cost tracking",
+  "tags": [
+    "ai",
+    "usage",
+    "tokens",
+    "billing",
+    "quota",
+    "cost"
+  ],
+  "tier": "pro",
+  "category": "AI & Agents",
+  "variants": [
+    {
+      "name": "AI Usage 1",
+      "slug": "ai-usage-1",
+      "description": "Token usage chart with a range switch"
+    },
+    {
+      "name": "AI Usage 2",
+      "slug": "ai-usage-2",
+      "description": "Spend by model table with share bars"
+    },
+    {
+      "name": "AI Usage 3",
+      "slug": "ai-usage-3",
+      "description": "Rate limit meters per window"
+    },
+    {
+      "name": "AI Usage 4",
+      "slug": "ai-usage-4",
+      "description": "Per-seat usage list with spend caps"
+    },
+    {
+      "name": "AI Usage 5",
+      "slug": "ai-usage-5",
+      "description": "Budget settings with a monthly cap"
+    },
+    {
+      "name": "AI Usage 6",
+      "slug": "ai-usage-6",
+      "description": "Overage notice with an upgrade picker"
+    },
+    {
+      "name": "AI Usage 7",
+      "slug": "ai-usage-7",
+      "description": "Request log with tokens, latency and cost"
+    },
+    {
+      "name": "AI Usage 8",
+      "slug": "ai-usage-8",
+      "description": "Compact plan usage widget"
+    }
+  ]
+}

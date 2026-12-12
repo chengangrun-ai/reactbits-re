@@ -1,0 +1,11 @@
+{
+  "name": "Preloader",
+  "slug": "preloader",
+  "description": "Loading screens in five styles",
+  "tags": [
+    "loading",
+    "animation",
+    "ui"
+  ],
+  "tier": "starter"
+}

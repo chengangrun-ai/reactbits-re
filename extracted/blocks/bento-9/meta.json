@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-9",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 9",
+  "description": "Performance histogram around a deploy",
+  "role": "section",
+  "exportName": "Bento9",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-9.tsx",
+  "category": "bento",
+  "moduleId": "20958"
+}

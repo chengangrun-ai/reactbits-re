@@ -1,0 +1,14 @@
+{
+  "name": "Specter Orb",
+  "slug": "specter-orb",
+  "description": "A ghostly orb wrapped in drifting smoke",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "orb",
+    "raymarching",
+    "abstract"
+  ],
+  "tier": "starter"
+}

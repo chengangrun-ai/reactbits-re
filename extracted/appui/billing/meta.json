@@ -1,0 +1,58 @@
+{
+  "slug": "billing",
+  "kind": "appui",
+  "name": "Billing",
+  "description": "Invoices, plans and payment screens",
+  "tags": [
+    "billing",
+    "invoices",
+    "subscriptions",
+    "plans",
+    "payments",
+    "usage"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Billing 1",
+      "slug": "billing-1",
+      "description": "Billing overview with an invoice ledger"
+    },
+    {
+      "name": "Billing 2",
+      "slug": "billing-2",
+      "description": "Plan manager with entitlement cards"
+    },
+    {
+      "name": "Billing 3",
+      "slug": "billing-3",
+      "description": "New invoice wizard"
+    },
+    {
+      "name": "Billing 4",
+      "slug": "billing-4",
+      "description": "Failed payment recovery queue"
+    },
+    {
+      "name": "Billing 5",
+      "slug": "billing-5",
+      "description": "Change plan with a proration preview"
+    },
+    {
+      "name": "Billing 6",
+      "slug": "billing-6",
+      "description": "Payment methods and billing contacts"
+    },
+    {
+      "name": "Billing 7",
+      "slug": "billing-7",
+      "description": "Usage and overage with allowances"
+    },
+    {
+      "name": "Billing 8",
+      "slug": "billing-8",
+      "description": "Invoice detail with a timeline"
+    }
+  ]
+}

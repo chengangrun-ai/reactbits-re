@@ -1,0 +1,10 @@
+{
+  "name": "Smooth Cursor",
+  "slug": "smooth-cursor",
+  "description": "A smooth, springy trail that follows the cursor",
+  "tags": [
+    "cursor",
+    "animation"
+  ],
+  "tier": "starter"
+}

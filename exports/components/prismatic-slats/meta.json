@@ -1,0 +1,15 @@
+{
+  "name": "Prismatic Slats",
+  "slug": "prismatic-slats",
+  "description": "Colored liquid refracted through fluted glass",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "glass",
+    "refraction",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

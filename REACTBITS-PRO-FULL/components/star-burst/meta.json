@@ -1,0 +1,10 @@
+{
+  "name": "Star Burst",
+  "slug": "star-burst",
+  "description": "A burst of stars streaming out from a point",
+  "tags": [
+    "animation",
+    "particles"
+  ],
+  "tier": "starter"
+}

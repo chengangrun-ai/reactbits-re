@@ -1,0 +1,14 @@
+{
+  "name": "Pixel Rain",
+  "slug": "pixel-rain",
+  "description": "Pixelated streaks falling in a quiet digital rain",
+  "tags": [
+    "background",
+    "shader",
+    "rain",
+    "pixel",
+    "webgl",
+    "ambient"
+  ],
+  "tier": "starter"
+}

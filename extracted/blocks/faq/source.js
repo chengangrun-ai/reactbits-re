@@ -1,0 +1,66 @@
+/**
+ * faq
+ * slug: faq
+ * Recovered from the public React Bits Pro docs bundle (offline copy).
+ */
+16232:(e,
+t,
+a)=>{
+a.r(t),
+a.d(t,{
+default:()=>p,
+entries:()=>x
+});
+var r=a(95155),
+i=a(18340),
+n=a(17014),
+s=a(98213),
+l=a(47520),
+o=a(20935),
+d=a(85338),
+c=a(9257),
+u=a(47460),
+h=a(95275),
+m=a(36846);
+let x=[{
+slug:"faq-1",
+component:n.default,
+minHeight:650
+},{
+slug:"faq-2",
+component:s.default,
+minHeight:600
+},{
+slug:"faq-3",
+component:l.default,
+minHeight:850
+},{
+slug:"faq-4",
+component:o.default,
+minHeight:800
+},{
+slug:"faq-5",
+component:d.default,
+minHeight:900
+},{
+slug:"faq-6",
+component:c.default,
+minHeight:820
+},{
+slug:"faq-7",
+component:u.default,
+minHeight:880
+},{
+slug:"faq-8",
+component:h.default,
+minHeight:1e3
+},{
+slug:"faq-9",
+component:m.default,
+minHeight:840
+}],
+p=()=>(0,
+r.jsx)(i.H,{
+entries:x
+})
+},

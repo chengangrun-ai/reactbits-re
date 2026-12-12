@@ -1,0 +1,11 @@
+{
+  "name": "Radial Liquid",
+  "slug": "radial-liquid",
+  "description": "Liquid ripples spreading from a center",
+  "tags": [
+    "animation",
+    "effect",
+    "background"
+  ],
+  "tier": "starter"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Vortex",
+  "slug": "vortex",
+  "description": "An endless spinning tunnel of particles",
+  "tags": [
+    "animation",
+    "effect",
+    "3d",
+    "background"
+  ],
+  "tier": "starter"
+}

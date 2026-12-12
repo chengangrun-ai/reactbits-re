@@ -1,0 +1,915 @@
+{
+  "base": "https://rbp-sparkdesign-template.vercel.app",
+  "count": 129,
+  "ok": [
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/",
+      "path": "sites\\sparkdesign\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 276492
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/media/f06bf9da926bae75-s.p.3uuun_-7zsf1g.woff2",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\media\\f06bf9da926bae75-s.p.3uuun_-7zsf1g.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 29904
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/25494wmmmjmcz.css",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\25494wmmmjmcz.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 117312
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/17tuxysuvqwd2.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\17tuxysuvqwd2.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 5598
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/0a9iqm8cm672n.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\0a9iqm8cm672n.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 34043
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/3sehtyhn4u4zd.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\3sehtyhn4u4zd.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 229378
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/0n0fwvxjnvj-g.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\0n0fwvxjnvj-g.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 160635
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/turbopack-3fwl66gmcvu-u.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\turbopack-3fwl66gmcvu-u.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 9761
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/2s1z2yndn_m57.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\2s1z2yndn_m57.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 22424
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/03nlifkr_qn72.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\03nlifkr_qn72.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 8868
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/0x9ky3_714v6r.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\0x9ky3_714v6r.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 880
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/0q8feqfi3nb2c.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\0q8feqfi3nb2c.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 255865
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\chunks\\0c0hxoamwjsbw.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=384&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.75393e74f5.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 10192
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=640&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.9326add6c1.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 23564
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=750&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.616701629a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 31060
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=828&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.4c8b6598a5.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 36786
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=1080&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.0b584be8b4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 62050
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=1200&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.5607c4b3a4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 76229
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=1920&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.520f149e44.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 195096
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=2048&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.99c2c71ff6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 221462
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=3840&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.29a449f6c6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 412106
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=32&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.67067aeb47.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 741
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=48&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.3c1c9ce9af.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1160
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=64&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.ce4aa7a453.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1592
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=96&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.ca5998962d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2808
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=128&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.f5babe212e.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 4279
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=256&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.fa21295604.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 12492
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=384&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.41bf3d7309.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 22964
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=640&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.b5739e3fd5.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 48951
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=750&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.0ee5cc325b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 62125
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=828&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.36b07d69f9.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 71638
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=1080&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.ea3f094fad.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 104044
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=1200&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.3f87c1e07a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 120753
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=1920&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.5eac665499.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 239429
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=2048&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.2eafdb9f72.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 264038
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1548382131-e0ebb1f0cdea&w=3840&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.f15aedb361.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 622517
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=32&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.456305fbd4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 651
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=48&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.7681703731.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 916
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=64&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.c78ca2b6c6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1352
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=96&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.c80d771096.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2383
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=128&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.88ec4dc930.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 3859
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=256&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.c16e161ac0.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 13914
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=384&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.75872b470b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 30651
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=640&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.69622417d1.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 79151
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=750&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.ad4adf7260.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 105327
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=828&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.4ef435044b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 130210
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=1080&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.15f8246db4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 216365
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=1200&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.de2df18b7a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 263351
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=1920&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.2e2aaded23.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 652612
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=2048&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.863b22736e.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 732830
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1670095044002-3b45b6ad8a01&w=3840&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.980a81272f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2128213
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=32&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.9168cad468.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 547
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=48&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.23dd59f48a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 761
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=64&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.41fb0bdf26.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1024
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=96&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.252e36c2a1.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1650
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=128&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.df6af0a851.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2472
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=256&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.a522cbd404.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 7206
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=384&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.4f5a17c569.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14032
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=640&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.51c8be6dde.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 34256
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=750&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.0a243a5775.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 45515
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=828&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.4e9c0df63a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 56034
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=1080&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.70aaef08dc.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 90660
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=1200&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.8b34bed15c.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 111072
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=1920&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.a42595575b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 281171
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=2048&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.4eae8d2819.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 317973
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1783315943625-6c00dc4b265b&w=3840&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.6e13554f75.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1081015
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=32&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.9f107ed331.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 503
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=48&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.5c55cb3d9e.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 588
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=64&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.0ef67ff4f6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 751
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=96&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.3794fbf6b0.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1089
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=128&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.625be24ffc.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1451
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=256&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.83203eba01.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 3412
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=384&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.8cee3b4015.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 5934
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=640&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.ca81321101.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 12137
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=750&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.53e6905cce.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 15597
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=828&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.84e11d393d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 17894
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=1080&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.07f30df57d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 26020
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=1200&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.8a4e9450e4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 30055
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=1920&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.ccfe6fbb25.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 59234
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=2048&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.56144dd4d7.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 65399
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1771366629879-8b3128ee62ca&w=3840&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.5942fc80c8.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 164627
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=32&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.e2680b03ce.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 589
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=48&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.2e163500a7.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 781
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=64&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.7783275b78.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1078
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=96&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.d6614a5b6f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1655
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=128&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.773fa09ac0.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2450
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1547587091-f883cf8f0c12&w=256&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.f2705a72f9.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 5733
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=32&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.a7c4b7df53.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 614
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=48&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.f838343d5a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 840
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=64&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.88f1a5cbc3.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1220
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=96&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.3a2eebb29c.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1947
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=128&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.034c78d075.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2983
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=256&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.d84c245a3a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 8107
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=384&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.17f4c24cea.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 14816
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=640&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.c9f8a7f632.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 33772
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=750&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.77943c69bb.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 44423
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=828&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.976d57978a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 52031
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=1080&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.e7c3cebc55.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 82853
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=1200&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.efa6717cf3.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 99338
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=1920&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.9f77c7e699.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 241426
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=2048&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.762ac3a33f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 274373
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1615717146113-495e481c17c9&w=3840&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.a892e0161f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1045510
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=32&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.7297c635b2.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 738
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=48&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.ec467a624e.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1101
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=64&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.5c9f2dc0b0.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1607
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=96&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.c2eebc72e1.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2844
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=128&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.43d7e21eb6.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 4404
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=256&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.d03d2618cd.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 13002
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=384&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.29a6201cb5.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 25755
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=640&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.e2454432d8.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 59336
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=750&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.43e7c92ea2.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 78745
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=828&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.10d3b37e91.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 93275
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=1080&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.36b4349981.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 149514
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=1200&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.c520489418.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 180429
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=1920&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.333761ea41.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 407601
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=2048&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.5ee6a4cb59.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 458293
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768258341329-0b04044a7876&w=3840&q=75",
+      "path": "sites\\sparkdesign\\_next\\image\\index.html.3a46dfd00f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 813224
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/favicon.ico?favicon.0vfx70vc9cv-z.ico",
+      "path": "sites\\sparkdesign\\favicon.ico",
+      "status": 200,
+      "ct": "image/vnd.microsoft.icon",
+      "size": 934
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/icon.svg?icon.4576nxqg82-q2.svg",
+      "path": "sites\\sparkdesign\\icon.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 391
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/apple-icon.png?apple-icon.3x3n1f8tj8e1l.png",
+      "path": "sites\\sparkdesign\\apple-icon.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 4040
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/favicon.ico?favicon.0vfx70vc9cv-z.ico\\",
+      "path": "sites\\sparkdesign\\favicon.ico",
+      "status": 200,
+      "ct": "image/vnd.microsoft.icon",
+      "size": 934
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/icon.svg?icon.4576nxqg82-q2.svg\\",
+      "path": "sites\\sparkdesign\\icon.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 391
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/apple-icon.png?apple-icon.3x3n1f8tj8e1l.png\\",
+      "path": "sites\\sparkdesign\\apple-icon.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 4040
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/site.webmanifest",
+      "path": "sites\\sparkdesign\\site.webmanifest",
+      "status": 200,
+      "ct": "application/manifest+json; charset=utf-8",
+      "size": 688
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable",
+      "path": "sites\\sparkdesign\\_next\\static\\immutable\\index.html",
+      "status": 404,
+      "ct": "text/plain; charset=utf-8",
+      "size": 9
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/icon-192.png",
+      "path": "sites\\sparkdesign\\icon-192.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 4425
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/icon-512.png",
+      "path": "sites\\sparkdesign\\icon-512.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 13631
+    },
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/icon-maskable.png",
+      "path": "sites\\sparkdesign\\icon-maskable.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 11309
+    }
+  ],
+  "bad": [
+    {
+      "url": "https://rbp-sparkdesign-template.vercel.app/_next/static/immutable",
+      "status": 404
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Gradient Bars",
+  "slug": "gradient-bars",
+  "description": "Vertical gradient bars shifting in waves",
+  "tags": [
+    "3d",
+    "shader",
+    "effect",
+    "background"
+  ],
+  "tier": "starter"
+}

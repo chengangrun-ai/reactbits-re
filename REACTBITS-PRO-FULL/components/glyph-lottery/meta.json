@@ -1,0 +1,14 @@
+{
+  "name": "Glyph Lottery",
+  "slug": "glyph-lottery",
+  "description": "Letters that spin like slot reels and lock into a headline",
+  "tags": [
+    "text",
+    "animation",
+    "slot",
+    "reels",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

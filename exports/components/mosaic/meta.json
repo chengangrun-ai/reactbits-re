@@ -1,0 +1,11 @@
+{
+  "name": "Mosaic",
+  "slug": "mosaic",
+  "description": "A tiled mosaic over a moving wave or video",
+  "tags": [
+    "animation",
+    "effect",
+    "background"
+  ],
+  "tier": "starter"
+}

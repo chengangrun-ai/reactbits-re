@@ -1,0 +1,11 @@
+{
+  "name": "Comparison Slider",
+  "slug": "comparison-slider",
+  "description": "A before and after image slider",
+  "tags": [
+    "interaction",
+    "slider",
+    "ui"
+  ],
+  "tier": "starter"
+}

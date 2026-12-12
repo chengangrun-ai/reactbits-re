@@ -1,0 +1,11 @@
+{
+  "name": "Liquid Ascii",
+  "slug": "liquid-ascii",
+  "description": "Sloshing water drawn in ASCII characters",
+  "tags": [
+    "ascii",
+    "simulation",
+    "cursor"
+  ],
+  "tier": "starter"
+}

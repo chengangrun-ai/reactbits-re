@@ -1,0 +1,10 @@
+{
+  "name": "Credit Card",
+  "slug": "credit-card",
+  "description": "A credit card that tilts in 3D on hover",
+  "tags": [
+    "ui",
+    "card"
+  ],
+  "tier": "starter"
+}

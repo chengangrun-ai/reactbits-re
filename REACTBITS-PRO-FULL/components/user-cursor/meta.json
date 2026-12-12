@@ -1,0 +1,14 @@
+{
+  "name": "User Cursor",
+  "slug": "user-cursor",
+  "description": "A cursor with a name tag, like a live collaborator",
+  "tags": [
+    "cursor",
+    "pointer",
+    "spring",
+    "interactive",
+    "motion",
+    "ui"
+  ],
+  "tier": "starter"
+}

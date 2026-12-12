@@ -1,0 +1,144 @@
+{
+ "title": "Agency Prompt | React Bits Pro",
+ "text": "Agent Kit\nAgency\nSave\n\nBuild a studio site where the work is the pitch: selected projects, a real process, named people, and an enquiry form that filters for the clients you want.\n\nOne section, three design skills\n\nThe same hero and navigation, written to the Agency prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks.\n\n1Rendered through skill-editorial\n2Rendered through skill-luxury-serif\n3Rendered through skill-neobrutalism\n\nPrompt·Services·15 sections·3,139 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/prompt-agency\n\nAgency sites fail predictably: the agent writes a SaaS page, swaps \"Start free\" for \"Get in touch\", and calls it done. A services business converts differently. There is no signup or price. The buyer chooses people, the work carries the argument, and the enquiry form is the funnel. Its fields decide whether you get qualified briefs or spam.\n\nThis prompt covers positioning and specialism; selected-work presentation (grid versus list, project count, and what each case-study card must carry); a non-generic process; team and credibility; logos and attributed testimonials; enquiry form fields and why each exists; budget qualification; and how to solve the \"no published pricing\" problem without looking evasive.\n\nWhat is inside\n1. Before you write anything\n2. Primary objective\n3. User journey\n4. Required page structure\n5. Positioning and specialism\n6. Selected work\n7. The process section\n8. Services presentation\n9. Team and credibility\n10. The enquiry form (the whole funnel)\n11. The \"no pricing\" problem\n12. Responsive priorities\n13. Accessibility\n14. Common mistakes to avoid\n15. Completion checklist\nAgency is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit.\n\nSee plans\nI already have a license\nPairs with\nEditorial\nSkill\nLuxury Serif\nSkill\nAgency Homepage\nRecipe\n\nv1.1.0·Added the hero flagship's caption (§6) and where the published floor belongs (§11). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Agency"
+  },
+  {
+   "tag": "p",
+   "text": "Build a studio site where the work is the pitch: selected projects, a real process, named people, and an enquiry form that filters for the clients you want."
+  },
+  {
+   "tag": "h2",
+   "text": "One section, three design skills"
+  },
+  {
+   "tag": "p",
+   "text": "The same hero and navigation, written to the Agency prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks."
+  },
+  {
+   "tag": "li",
+   "text": "1Rendered through skill-editorial"
+  },
+  {
+   "tag": "li",
+   "text": "2Rendered through skill-luxury-serif"
+  },
+  {
+   "tag": "li",
+   "text": "3Rendered through skill-neobrutalism"
+  },
+  {
+   "tag": "p",
+   "text": "Prompt·Services·15 sections·3,139 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "Agency sites fail predictably: the agent writes a SaaS page, swaps \"Start free\" for \"Get in touch\", and calls it done. A services business converts differently. There is no signup or price. The buyer chooses people, the work carries the argument, and the enquiry form is the funnel. Its fields decide whether you get qualified briefs or spam."
+  },
+  {
+   "tag": "p",
+   "text": "This prompt covers positioning and specialism; selected-work presentation (grid versus list, project count, and what each case-study card must carry); a non-generic process; team and credibility; logos and attributed testimonials; enquiry form fields and why each exists; budget qualification; and how to solve the \"no published pricing\" problem without looking evasive."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. Before you write anything"
+  },
+  {
+   "tag": "li",
+   "text": "2. Primary objective"
+  },
+  {
+   "tag": "li",
+   "text": "3. User journey"
+  },
+  {
+   "tag": "li",
+   "text": "4. Required page structure"
+  },
+  {
+   "tag": "li",
+   "text": "5. Positioning and specialism"
+  },
+  {
+   "tag": "li",
+   "text": "6. Selected work"
+  },
+  {
+   "tag": "li",
+   "text": "7. The process section"
+  },
+  {
+   "tag": "li",
+   "text": "8. Services presentation"
+  },
+  {
+   "tag": "li",
+   "text": "9. Team and credibility"
+  },
+  {
+   "tag": "li",
+   "text": "10. The enquiry form (the whole funnel)"
+  },
+  {
+   "tag": "li",
+   "text": "11. The \"no pricing\" problem"
+  },
+  {
+   "tag": "li",
+   "text": "12. Responsive priorities"
+  },
+  {
+   "tag": "li",
+   "text": "13. Accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "14. Common mistakes to avoid"
+  },
+  {
+   "tag": "li",
+   "text": "15. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "Agency is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Editorial\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Luxury Serif\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Agency Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Added the hero flagship's caption (§6) and where the published floor belongs (§11). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted."
+  }
+ ],
+ "html": 14039
+}

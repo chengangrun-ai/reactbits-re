@@ -1,0 +1,10 @@
+{
+  "name": "Text Scatter",
+  "slug": "text-scatter",
+  "description": "Letters that scatter on hover and fall back into place",
+  "tags": [
+    "animation",
+    "text"
+  ],
+  "tier": "starter"
+}

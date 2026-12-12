@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-41",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 41",
+  "description": "Voice assistant with a live waveform",
+  "role": "section",
+  "exportName": "Bento41",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-41.tsx",
+  "category": "bento",
+  "moduleId": "23852"
+}

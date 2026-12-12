@@ -1,0 +1,144 @@
+{
+ "title": "Fitness Prompt | React Bits Pro",
+ "text": "Agent Kit\nFitness\nSave\n\nBuild a fitness page that converts an emotional decision into a booked trial: transformation framing without unfounded claims, schedule UI that works on mobile, honest proof, and transparent pricing.\n\nOne section, three design skills\n\nThe same hero and navigation, written to the Fitness prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks.\n\n1Rendered through skill-swiss-grid\n2Rendered through skill-playful-motion\n3Rendered through skill-editorial\n\nPrompt·Health·15 sections·2,942 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/prompt-fitness\n\nA fitness page sells self-image, not equipment. Most agent-built gym and coaching pages fail the same way: a hero promise that would trigger a health regulator, a class timetable that is unreadable on the phone every member actually uses, and before/after photos that read as fabricated the moment a real human looks at them.\n\nThis prompt defines the three distinct structures: physical gym, online coaching, and fitness app. It also covers the transformation promise done honestly, a concrete schedule and timetable UI for desktop and mobile, the trial offer as the primary conversion, trainer credibility rules, contract and cancellation transparency, member proof with attribution, inclusive imagery, and 28 fitness-specific mistakes to avoid.\n\nWhat is inside\n1. Before you write anything\n2. Primary objective\n3. User journey\n4. Required page structure by business type\n5. The transformation promise, honestly\n6. Schedule and timetable UI\n7. Programme and membership structure\n8. The trial offer as the primary conversion\n9. Trainer and coach credibility\n10. Honest before/after and results imagery\n11. Pricing and contract transparency\n12. Location, hours and finding us\n13. Accessibility and inclusivity\n14. Common mistakes to avoid\n15. Completion checklist\nFitness is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit.\n\nSee plans\nI already have a license\nPairs with\nPlayful Motion\nSkill\nNeobrutalism\nSkill\nProduct Launch Page\nRecipe\n\nv1.1.0·Added a process promise tied to the offer (§5) and the next free sessions in the hero (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Fitness"
+  },
+  {
+   "tag": "p",
+   "text": "Build a fitness page that converts an emotional decision into a booked trial: transformation framing without unfounded claims, schedule UI that works on mobile, honest proof, and transparent pricing."
+  },
+  {
+   "tag": "h2",
+   "text": "One section, three design skills"
+  },
+  {
+   "tag": "p",
+   "text": "The same hero and navigation, written to the Fitness prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks."
+  },
+  {
+   "tag": "li",
+   "text": "1Rendered through skill-swiss-grid"
+  },
+  {
+   "tag": "li",
+   "text": "2Rendered through skill-playful-motion"
+  },
+  {
+   "tag": "li",
+   "text": "3Rendered through skill-editorial"
+  },
+  {
+   "tag": "p",
+   "text": "Prompt·Health·15 sections·2,942 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "A fitness page sells self-image, not equipment. Most agent-built gym and coaching pages fail the same way: a hero promise that would trigger a health regulator, a class timetable that is unreadable on the phone every member actually uses, and before/after photos that read as fabricated the moment a real human looks at them."
+  },
+  {
+   "tag": "p",
+   "text": "This prompt defines the three distinct structures: physical gym, online coaching, and fitness app. It also covers the transformation promise done honestly, a concrete schedule and timetable UI for desktop and mobile, the trial offer as the primary conversion, trainer credibility rules, contract and cancellation transparency, member proof with attribution, inclusive imagery, and 28 fitness-specific mistakes to avoid."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. Before you write anything"
+  },
+  {
+   "tag": "li",
+   "text": "2. Primary objective"
+  },
+  {
+   "tag": "li",
+   "text": "3. User journey"
+  },
+  {
+   "tag": "li",
+   "text": "4. Required page structure by business type"
+  },
+  {
+   "tag": "li",
+   "text": "5. The transformation promise, honestly"
+  },
+  {
+   "tag": "li",
+   "text": "6. Schedule and timetable UI"
+  },
+  {
+   "tag": "li",
+   "text": "7. Programme and membership structure"
+  },
+  {
+   "tag": "li",
+   "text": "8. The trial offer as the primary conversion"
+  },
+  {
+   "tag": "li",
+   "text": "9. Trainer and coach credibility"
+  },
+  {
+   "tag": "li",
+   "text": "10. Honest before/after and results imagery"
+  },
+  {
+   "tag": "li",
+   "text": "11. Pricing and contract transparency"
+  },
+  {
+   "tag": "li",
+   "text": "12. Location, hours and finding us"
+  },
+  {
+   "tag": "li",
+   "text": "13. Accessibility and inclusivity"
+  },
+  {
+   "tag": "li",
+   "text": "14. Common mistakes to avoid"
+  },
+  {
+   "tag": "li",
+   "text": "15. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "Fitness is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Playful Motion\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Neobrutalism\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Product Launch Page\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Added a process promise tied to the offer (§5) and the next free sessions in the hero (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted."
+  }
+ ],
+ "html": 14261
+}

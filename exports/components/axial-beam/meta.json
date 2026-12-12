@@ -1,0 +1,16 @@
+{
+  "name": "Axial Beam",
+  "slug": "axial-beam",
+  "description": "Soft rays of light rising from beyond the frame",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "light",
+    "rays",
+    "3d",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

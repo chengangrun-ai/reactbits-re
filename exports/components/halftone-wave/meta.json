@@ -1,0 +1,12 @@
+{
+  "name": "Halftone Wave",
+  "slug": "halftone-wave",
+  "description": "A halftone dot grid rippling with soft noise",
+  "tags": [
+    "3d",
+    "shader",
+    "effect",
+    "background"
+  ],
+  "tier": "starter"
+}

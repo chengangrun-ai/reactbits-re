@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-7",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 7",
+  "description": "Channel cards that fan out on hover",
+  "role": "section",
+  "exportName": "Bento7",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-7.tsx",
+  "category": "bento",
+  "moduleId": "180"
+}

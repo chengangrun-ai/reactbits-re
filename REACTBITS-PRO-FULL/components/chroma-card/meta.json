@@ -1,0 +1,10 @@
+{
+  "name": "Chroma Card",
+  "slug": "chroma-card",
+  "description": "A tilting image card with an RGB glitch on hover",
+  "tags": [
+    "card",
+    "effect"
+  ],
+  "tier": "starter"
+}

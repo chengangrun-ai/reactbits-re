@@ -1,0 +1,14 @@
+{
+  "name": "Page Flip",
+  "slug": "page-flip",
+  "description": "A book-style page flip you can drag through",
+  "tags": [
+    "book",
+    "flip",
+    "3d",
+    "drag",
+    "pages",
+    "interactive"
+  ],
+  "tier": "starter"
+}

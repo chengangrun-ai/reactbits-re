@@ -1,0 +1,15 @@
+{
+  "name": "Loupe Image",
+  "slug": "loupe-image",
+  "description": "A loupe that glides over a photo and magnifies its finest details",
+  "tags": [
+    "image",
+    "magnifier",
+    "zoom",
+    "lens",
+    "hover",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

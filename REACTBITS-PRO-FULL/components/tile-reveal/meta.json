@@ -1,0 +1,15 @@
+{
+  "name": "Tile Reveal",
+  "slug": "tile-reveal",
+  "description": "Image tiles that fly in on scroll to reveal a headline",
+  "tags": [
+    "scroll",
+    "grid",
+    "images",
+    "reveal",
+    "hero",
+    "sticky",
+    "interactive"
+  ],
+  "tier": "starter"
+}

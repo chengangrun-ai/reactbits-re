@@ -1,0 +1,15 @@
+{
+  "name": "Typographic Wall",
+  "slug": "typographic-wall",
+  "description": "A wall of scrambling glyphs that decodes scattered words, line by line",
+  "tags": [
+    "text",
+    "animation",
+    "interactive",
+    "scramble",
+    "background",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

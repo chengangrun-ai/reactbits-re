@@ -1,0 +1,14 @@
+{
+  "name": "Neural Flash",
+  "slug": "neural-flash",
+  "description": "A storm of glowing filaments, like a thought firing",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "glow",
+    "energy",
+    "abstract"
+  ],
+  "tier": "starter"
+}

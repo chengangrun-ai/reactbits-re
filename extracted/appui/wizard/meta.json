@@ -1,0 +1,52 @@
+{
+  "slug": "wizard",
+  "kind": "appui",
+  "name": "Wizard",
+  "description": "Multi-step flows and steppers",
+  "tags": [
+    "wizard",
+    "stepper",
+    "multi-step",
+    "flow",
+    "progress"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Wizard 1",
+      "slug": "wizard-1",
+      "description": "Card wizard with a two-column form"
+    },
+    {
+      "name": "Wizard 2",
+      "slug": "wizard-2",
+      "description": "Full-screen wizard with a progress bar"
+    },
+    {
+      "name": "Wizard 3",
+      "slug": "wizard-3",
+      "description": "Plan step with an invoice preview"
+    },
+    {
+      "name": "Wizard 4",
+      "slug": "wizard-4",
+      "description": "Service picker with a live summary"
+    },
+    {
+      "name": "Wizard 5",
+      "slug": "wizard-5",
+      "description": "Review and confirm step"
+    },
+    {
+      "name": "Wizard 6",
+      "slug": "wizard-6",
+      "description": "Running step with per-task states"
+    },
+    {
+      "name": "Wizard 7",
+      "slug": "wizard-7",
+      "description": "Modal wizard with one question per step"
+    }
+  ]
+}

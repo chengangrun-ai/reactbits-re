@@ -1,0 +1,13 @@
+{
+  "name": "Rising Lines",
+  "slug": "rising-lines",
+  "description": "Lines of light rising from a glowing horizon",
+  "tags": [
+    "animation",
+    "effect",
+    "shader",
+    "background",
+    "interactive"
+  ],
+  "tier": "starter"
+}

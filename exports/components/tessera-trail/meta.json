@@ -1,0 +1,15 @@
+{
+  "name": "Tessera Trail",
+  "slug": "tessera-trail",
+  "description": "A cursor trail of bouncy letter tiles",
+  "tags": [
+    "cursor",
+    "trail",
+    "tiles",
+    "mosaic",
+    "text",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

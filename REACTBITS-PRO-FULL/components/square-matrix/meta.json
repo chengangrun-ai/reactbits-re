@@ -1,0 +1,12 @@
+{
+  "name": "Square Matrix",
+  "slug": "square-matrix",
+  "description": "A crisp LED grid rippling in waves of light",
+  "tags": [
+    "shader",
+    "background",
+    "grid",
+    "interactive"
+  ],
+  "tier": "starter"
+}

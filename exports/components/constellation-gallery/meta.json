@@ -1,0 +1,15 @@
+{
+  "name": "Constellation Gallery",
+  "slug": "constellation-gallery",
+  "description": "Photo cards that flow between rings, spirals and globes",
+  "tags": [
+    "gallery",
+    "images",
+    "3d",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

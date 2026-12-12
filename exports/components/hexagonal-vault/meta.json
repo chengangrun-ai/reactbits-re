@@ -1,0 +1,16 @@
+{
+  "name": "Hexagonal Vault",
+  "slug": "hexagonal-vault",
+  "description": "A hexagon grid lit by a soft light that follows the cursor",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "hexagon",
+    "grid",
+    "light",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

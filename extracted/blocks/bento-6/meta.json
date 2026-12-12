@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-6",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 6",
+  "description": "KPI cards with counters and sparklines",
+  "role": "section",
+  "exportName": "Bento6",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-6.tsx",
+  "category": "bento",
+  "moduleId": "87033"
+}

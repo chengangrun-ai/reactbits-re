@@ -1,0 +1,16 @@
+{
+  "name": "Album Rail",
+  "slug": "album-rail",
+  "description": "A fan of album sleeves, each with a record tucked inside",
+  "tags": [
+    "gallery",
+    "images",
+    "carousel",
+    "3d",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

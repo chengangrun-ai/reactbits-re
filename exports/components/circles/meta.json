@@ -1,0 +1,11 @@
+{
+  "name": "Circles",
+  "slug": "circles",
+  "description": "Rings of images orbiting a center",
+  "tags": [
+    "animation",
+    "effect",
+    "ui"
+  ],
+  "tier": "starter"
+}

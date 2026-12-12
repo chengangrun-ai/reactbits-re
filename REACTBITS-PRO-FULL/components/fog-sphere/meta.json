@@ -1,0 +1,12 @@
+{
+  "name": "Fog Sphere",
+  "slug": "fog-sphere",
+  "description": "A soft, swirling sphere of fog",
+  "tags": [
+    "shader",
+    "3d",
+    "background",
+    "effect"
+  ],
+  "tier": "starter"
+}

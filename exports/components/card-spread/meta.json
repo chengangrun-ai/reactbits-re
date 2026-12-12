@@ -1,0 +1,14 @@
+{
+  "name": "Card Spread",
+  "slug": "card-spread",
+  "description": "A fanned deck of cards that spreads open on hover",
+  "tags": [
+    "cards",
+    "hover",
+    "fan",
+    "stack",
+    "gallery",
+    "motion"
+  ],
+  "tier": "starter"
+}

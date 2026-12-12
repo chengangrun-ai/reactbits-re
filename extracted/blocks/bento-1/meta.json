@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-1",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 1",
+  "description": "Integration chips feeding a central node",
+  "role": "section",
+  "exportName": "Bento1",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-1.tsx",
+  "category": "bento",
+  "moduleId": "86310"
+}

@@ -1,0 +1,160 @@
+{
+ "title": "Luxury Serif Skill | React Bits Pro",
+ "text": "Agent Kit\nLuxury Serif\nSave\n\nBuild high-end fashion, hospitality and jewellery pages where restraint reads as expensive: a high-contrast display serif, wide small-caps tracking, hairline rules and slow, deliberate motion.\n\nWhat this produces\n\nScreenshots of a real page Claude Opus 5.5 at Max effort built by following Luxury Serif. A live build, not a mockup.\n\nA full-bleed hero with the name in a Didone\nOne material, beside a short caption\nA suite, named and priced once\n\nSkill·Premium·19 sections·4,477 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/skill-luxury-serif\n\nThe luxury look is not \"a serif font and a gold button\". It is a discipline of subtraction: an enormous Didone display serif, almost no colour, positive tracking in exactly two places, full-bleed art-directed photography, and motion that barely moves. Miss any piece and the page collapses into a SaaS template wearing Playfair Display.\n\nThis skill gives copy-pasteable Tailwind values for type scale, stroke contrast, optical-size guardrails, warm and cool neutral palettes, photography art direction, 34 anti-patterns, AA-safe contrast rules that preserve hairlines, and a self-verification loop.\n\nWhat is inside\n1. The core idea\n2. Page architecture\n3. Typography: the display serif\n4. Letter-spacing: the small-caps rule\n5. Colour: warm and cool neutral palettes\n6. Photography and art direction\n7. Full-bleed and edge-to-edge treatment\n8. Navigation\n9. Hero\n10. Product and property presentation\n11. Motion\n12. Buttons and links\n13. Anti-patterns: what makes a page fail this style\n14. Responsive behaviour\n15. Accessibility: keeping the style AA-safe\n16. Performance\n17. Implementation notes\n18. Pairs well with React Bits Pro (optional)\n19. Self-verification loop\nLuxury Serif is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit.\n\nSee plans\nI already have a license\nPairs with\nReal Estate\nPrompt\nEcommerce Brand\nPrompt\nAgency Homepage\nRecipe\n\nv1.1.0·Corrected the ink-secondary contrast figures, which pass (§15). Raised the Didone floor over photography (§3), aligned button and link tracking to the one small-caps value (§4, §12), and kept the solid nav off full-bleed images (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Luxury Serif"
+  },
+  {
+   "tag": "p",
+   "text": "Build high-end fashion, hospitality and jewellery pages where restraint reads as expensive: a high-contrast display serif, wide small-caps tracking, hairline rules and slow, deliberate motion."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "Screenshots of a real page Claude Opus 5.5 at Max effort built by following Luxury Serif. A live build, not a mockup."
+  },
+  {
+   "tag": "li",
+   "text": "A full-bleed hero with the name in a Didone"
+  },
+  {
+   "tag": "li",
+   "text": "One material, beside a short caption"
+  },
+  {
+   "tag": "li",
+   "text": "A suite, named and priced once"
+  },
+  {
+   "tag": "p",
+   "text": "Skill·Premium·19 sections·4,477 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "The luxury look is not \"a serif font and a gold button\". It is a discipline of subtraction: an enormous Didone display serif, almost no colour, positive tracking in exactly two places, full-bleed art-directed photography, and motion that barely moves. Miss any piece and the page collapses into a SaaS template wearing Playfair Display."
+  },
+  {
+   "tag": "p",
+   "text": "This skill gives copy-pasteable Tailwind values for type scale, stroke contrast, optical-size guardrails, warm and cool neutral palettes, photography art direction, 34 anti-patterns, AA-safe contrast rules that preserve hairlines, and a self-verification loop."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. The core idea"
+  },
+  {
+   "tag": "li",
+   "text": "2. Page architecture"
+  },
+  {
+   "tag": "li",
+   "text": "3. Typography: the display serif"
+  },
+  {
+   "tag": "li",
+   "text": "4. Letter-spacing: the small-caps rule"
+  },
+  {
+   "tag": "li",
+   "text": "5. Colour: warm and cool neutral palettes"
+  },
+  {
+   "tag": "li",
+   "text": "6. Photography and art direction"
+  },
+  {
+   "tag": "li",
+   "text": "7. Full-bleed and edge-to-edge treatment"
+  },
+  {
+   "tag": "li",
+   "text": "8. Navigation"
+  },
+  {
+   "tag": "li",
+   "text": "9. Hero"
+  },
+  {
+   "tag": "li",
+   "text": "10. Product and property presentation"
+  },
+  {
+   "tag": "li",
+   "text": "11. Motion"
+  },
+  {
+   "tag": "li",
+   "text": "12. Buttons and links"
+  },
+  {
+   "tag": "li",
+   "text": "13. Anti-patterns: what makes a page fail this style"
+  },
+  {
+   "tag": "li",
+   "text": "14. Responsive behaviour"
+  },
+  {
+   "tag": "li",
+   "text": "15. Accessibility: keeping the style AA-safe"
+  },
+  {
+   "tag": "li",
+   "text": "16. Performance"
+  },
+  {
+   "tag": "li",
+   "text": "17. Implementation notes"
+  },
+  {
+   "tag": "li",
+   "text": "18. Pairs well with React Bits Pro (optional)"
+  },
+  {
+   "tag": "li",
+   "text": "19. Self-verification loop"
+  },
+  {
+   "tag": "h2",
+   "text": "Luxury Serif is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Real Estate\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Ecommerce Brand\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Agency Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Corrected the ink-secondary contrast figures, which pass (§15). Raised the Didone floor over photography (§3), aligned button and link tracking to the one small-caps value (§4, §12), and kept the solid nav off full-bleed images (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted."
+  }
+ ],
+ "html": 14213
+}

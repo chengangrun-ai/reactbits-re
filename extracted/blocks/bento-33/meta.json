@@ -1,0 +1,16 @@
+{
+  "kind": "blocks",
+  "slug": "bento-33",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 33",
+  "description": "Logo rows drifting in opposite ways",
+  "role": "section",
+  "exportName": "Bento33",
+  "dependencies": [
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-33.tsx",
+  "category": "bento",
+  "moduleId": "17463"
+}

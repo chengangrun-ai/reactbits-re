@@ -1,0 +1,11 @@
+{
+  "name": "3D Text Reveal",
+  "slug": "3d-text-reveal",
+  "description": "Lines of text turning on a 3D cylinder as you scroll",
+  "tags": [
+    "animation",
+    "text",
+    "3d"
+  ],
+  "tier": "starter"
+}

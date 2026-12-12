@@ -1,0 +1,14 @@
+{
+  "name": "Label Orbit",
+  "slug": "label-orbit",
+  "description": "A label that becomes the cursor and trails a 3D stack",
+  "tags": [
+    "cursor",
+    "label",
+    "trail",
+    "text",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

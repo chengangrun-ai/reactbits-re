@@ -1,0 +1,14 @@
+{
+  "name": "Parallax Carousel",
+  "slug": "parallax-carousel",
+  "description": "A draggable image carousel with parallax",
+  "tags": [
+    "shader",
+    "carousel",
+    "gallery",
+    "parallax",
+    "drag",
+    "webgl"
+  ],
+  "tier": "starter"
+}

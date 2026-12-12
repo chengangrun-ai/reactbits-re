@@ -1,0 +1,160 @@
+{
+ "title": "Swiss Grid Skill | React Bits Pro",
+ "text": "Agent Kit\nSwiss Grid\nSave\n\nBuild landing pages in the International Typographic Style: a visible 12-column modular grid, flush-left grotesque type at three sizes, and one accent used as data.\n\nWhat this produces\n\nScreenshots of a real page Claude Opus 5.5 at Max effort built by following Swiss Grid. A live build, not a mockup.\n\nA flush-left hero with a figure drawn from the data\nThe whole timetable as one real table\nA time-distance graph where the accent marks the crossings\n\nSkill·Systematic·19 sections·4,520 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/skill-swiss-grid\n\nSwiss design is not \"Helvetica plus whitespace\". It is a mathematical system agents rarely fake: a modular grid for every element, three type sizes from one 8px unit, flush-left ragged-right setting with centred text banned, and one accent colour used as information, not decoration. Break one rule and the page collapses into a generic centred brochure.\n\nThis skill encodes grid mathematics (columns, gutters, margins and baseline at every breakpoint), spacing as multiples of a base unit, 33 numbered anti-patterns, and copy-pasteable Tailwind for a reusable grid container that makes the structure visible. It teaches the system, not the surface.\n\nWhat is inside\n1. The core idea\n2. The modular grid\n3. Making the grid visible\n4. Type scale\n5. Flush-left, ragged-right, and why centred text is banned\n6. Spacing system\n7. Colour\n8. Navigation\n9. Hero\n10. Content sections and grid fields\n11. Imagery\n12. Motion\n13. Anti-patterns: what makes a page fail this style\n14. Responsive behaviour\n15. Accessibility\n16. Performance\n17. Implementation notes\n18. Pairs well with React Bits Pro (optional)\n19. Self-verification loop\nSwiss Grid is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit.\n\nSee plans\nI already have a license\nPairs with\nSaaS Landing Page\nPrompt\nFintech\nPrompt\nSaaS Homepage\nRecipe\n\nv1.1.0·Made the 1440px container consistent (§2), set line-heights in pixels so fluid type keeps the baseline (§6), placed nav items on explicit columns (§8), added figures drawn from the page's own data (§9) and corrected the accent contrast (§15). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Swiss Grid"
+  },
+  {
+   "tag": "p",
+   "text": "Build landing pages in the International Typographic Style: a visible 12-column modular grid, flush-left grotesque type at three sizes, and one accent used as data."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "Screenshots of a real page Claude Opus 5.5 at Max effort built by following Swiss Grid. A live build, not a mockup."
+  },
+  {
+   "tag": "li",
+   "text": "A flush-left hero with a figure drawn from the data"
+  },
+  {
+   "tag": "li",
+   "text": "The whole timetable as one real table"
+  },
+  {
+   "tag": "li",
+   "text": "A time-distance graph where the accent marks the crossings"
+  },
+  {
+   "tag": "p",
+   "text": "Skill·Systematic·19 sections·4,520 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "Swiss design is not \"Helvetica plus whitespace\". It is a mathematical system agents rarely fake: a modular grid for every element, three type sizes from one 8px unit, flush-left ragged-right setting with centred text banned, and one accent colour used as information, not decoration. Break one rule and the page collapses into a generic centred brochure."
+  },
+  {
+   "tag": "p",
+   "text": "This skill encodes grid mathematics (columns, gutters, margins and baseline at every breakpoint), spacing as multiples of a base unit, 33 numbered anti-patterns, and copy-pasteable Tailwind for a reusable grid container that makes the structure visible. It teaches the system, not the surface."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. The core idea"
+  },
+  {
+   "tag": "li",
+   "text": "2. The modular grid"
+  },
+  {
+   "tag": "li",
+   "text": "3. Making the grid visible"
+  },
+  {
+   "tag": "li",
+   "text": "4. Type scale"
+  },
+  {
+   "tag": "li",
+   "text": "5. Flush-left, ragged-right, and why centred text is banned"
+  },
+  {
+   "tag": "li",
+   "text": "6. Spacing system"
+  },
+  {
+   "tag": "li",
+   "text": "7. Colour"
+  },
+  {
+   "tag": "li",
+   "text": "8. Navigation"
+  },
+  {
+   "tag": "li",
+   "text": "9. Hero"
+  },
+  {
+   "tag": "li",
+   "text": "10. Content sections and grid fields"
+  },
+  {
+   "tag": "li",
+   "text": "11. Imagery"
+  },
+  {
+   "tag": "li",
+   "text": "12. Motion"
+  },
+  {
+   "tag": "li",
+   "text": "13. Anti-patterns: what makes a page fail this style"
+  },
+  {
+   "tag": "li",
+   "text": "14. Responsive behaviour"
+  },
+  {
+   "tag": "li",
+   "text": "15. Accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "16. Performance"
+  },
+  {
+   "tag": "li",
+   "text": "17. Implementation notes"
+  },
+  {
+   "tag": "li",
+   "text": "18. Pairs well with React Bits Pro (optional)"
+  },
+  {
+   "tag": "li",
+   "text": "19. Self-verification loop"
+  },
+  {
+   "tag": "h2",
+   "text": "Swiss Grid is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Landing Page\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Fintech\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Made the 1440px container consistent (§2), set line-heights in pixels so fluid type keeps the baseline (§6), placed nav items on explicit columns (§8), added figures drawn from the page's own data (§9) and corrected the accent contrast (§15). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted."
+  }
+ ],
+ "html": 14207
+}

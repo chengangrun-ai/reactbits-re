@@ -1,0 +1,15 @@
+{
+  "name": "Binary Orbits",
+  "slug": "binary-orbits",
+  "description": "A tilted spiral galaxy of stars streaming through its arms",
+  "tags": [
+    "background",
+    "galaxy",
+    "space",
+    "stars",
+    "particles",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

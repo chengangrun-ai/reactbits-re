@@ -1,0 +1,11 @@
+{
+  "name": "Shader Waves",
+  "slug": "shader-waves",
+  "description": "Smooth, flowing waves of color",
+  "tags": [
+    "animation",
+    "shader",
+    "background"
+  ],
+  "tier": "starter"
+}

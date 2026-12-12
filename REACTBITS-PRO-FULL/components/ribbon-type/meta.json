@@ -1,0 +1,14 @@
+{
+  "name": "Ribbon Type",
+  "slug": "ribbon-type",
+  "description": "Text printed on satin ribbons that twist and wave through 3D space",
+  "tags": [
+    "text",
+    "animation",
+    "3d",
+    "webgl",
+    "ribbon"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

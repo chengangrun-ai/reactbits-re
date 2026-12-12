@@ -1,0 +1,160 @@
+{
+ "title": "Neobrutalism Skill | React Bits Pro",
+ "text": "Agent Kit\nNeobrutalism\nSave\n\nBuild loud neobrutalist landing pages with 3px black borders, hard offset shadows with zero blur, saturated flat colour blocks, and chunky type that physically moves when you press it.\n\nWhat this produces\n\nScreenshots of a real page Claude Opus 5.5 at Max effort built by following Neobrutalism. A live build, not a mockup.\n\nA 900-weight hero and a product block with hard shadows\nA bento where the numbers do the talking\nHand-placed seller cards with duotone portraits\n\nSkill·Expressive·19 sections·4,624 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/skill-neobrutalism\n\nNeobrutalism is not \"a normal SaaS page with border-2 bolted on\". It is a strict physical system - hard offset shadows measured in exact pixels, an ultra-heavy type scale that starts at 800 weight, four saturated colours allocated by role, and interactive states that translate the element into its own shadow on press. Get one value wrong and it collapses into a generic card grid with black outlines.\n\nThis skill encodes the border and shadow mechanic in exact px and Tailwind classes, a type scale table with weights most agents never reach, a 34-item numbered anti-patterns list, the snappy stepped motion timings that separate real neobrutalism from eased corporate animation, and a self-verification loop you run against your own render.\n\nWhat is inside\n1. The core idea\n2. Page architecture\n3. Type scale\n4. The border and shadow system\n5. Colour system\n6. Grid and containers\n7. Navigation\n8. Hero\n9. Feature sections\n10. Buttons and interactive states\n11. Motion\n12. Imagery treatment\n13. Anti-patterns - what makes a page fail this style\n14. Responsive behaviour\n15. Accessibility\n16. Performance\n17. Implementation notes\n18. Pairs well with React Bits Pro (optional)\n19. Self-verification loop\nNeobrutalism is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit.\n\nSee plans\nI already have a license\nPairs with\nDeveloper Tool\nPrompt\nAgency\nPrompt\nSaaS Homepage\nRecipe\n\nv1.1.0·Corrected the contrast guidance: magenta, orange and green take ink and only blue takes white, with an exact table (§15). Clarified the two radius families (§4) and capped the hero at three lines (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Neobrutalism"
+  },
+  {
+   "tag": "p",
+   "text": "Build loud neobrutalist landing pages with 3px black borders, hard offset shadows with zero blur, saturated flat colour blocks, and chunky type that physically moves when you press it."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "Screenshots of a real page Claude Opus 5.5 at Max effort built by following Neobrutalism. A live build, not a mockup."
+  },
+  {
+   "tag": "li",
+   "text": "A 900-weight hero and a product block with hard shadows"
+  },
+  {
+   "tag": "li",
+   "text": "A bento where the numbers do the talking"
+  },
+  {
+   "tag": "li",
+   "text": "Hand-placed seller cards with duotone portraits"
+  },
+  {
+   "tag": "p",
+   "text": "Skill·Expressive·19 sections·4,624 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "Neobrutalism is not \"a normal SaaS page with border-2 bolted on\". It is a strict physical system - hard offset shadows measured in exact pixels, an ultra-heavy type scale that starts at 800 weight, four saturated colours allocated by role, and interactive states that translate the element into its own shadow on press. Get one value wrong and it collapses into a generic card grid with black outlines."
+  },
+  {
+   "tag": "p",
+   "text": "This skill encodes the border and shadow mechanic in exact px and Tailwind classes, a type scale table with weights most agents never reach, a 34-item numbered anti-patterns list, the snappy stepped motion timings that separate real neobrutalism from eased corporate animation, and a self-verification loop you run against your own render."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. The core idea"
+  },
+  {
+   "tag": "li",
+   "text": "2. Page architecture"
+  },
+  {
+   "tag": "li",
+   "text": "3. Type scale"
+  },
+  {
+   "tag": "li",
+   "text": "4. The border and shadow system"
+  },
+  {
+   "tag": "li",
+   "text": "5. Colour system"
+  },
+  {
+   "tag": "li",
+   "text": "6. Grid and containers"
+  },
+  {
+   "tag": "li",
+   "text": "7. Navigation"
+  },
+  {
+   "tag": "li",
+   "text": "8. Hero"
+  },
+  {
+   "tag": "li",
+   "text": "9. Feature sections"
+  },
+  {
+   "tag": "li",
+   "text": "10. Buttons and interactive states"
+  },
+  {
+   "tag": "li",
+   "text": "11. Motion"
+  },
+  {
+   "tag": "li",
+   "text": "12. Imagery treatment"
+  },
+  {
+   "tag": "li",
+   "text": "13. Anti-patterns - what makes a page fail this style"
+  },
+  {
+   "tag": "li",
+   "text": "14. Responsive behaviour"
+  },
+  {
+   "tag": "li",
+   "text": "15. Accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "16. Performance"
+  },
+  {
+   "tag": "li",
+   "text": "17. Implementation notes"
+  },
+  {
+   "tag": "li",
+   "text": "18. Pairs well with React Bits Pro (optional)"
+  },
+  {
+   "tag": "li",
+   "text": "19. Self-verification loop"
+  },
+  {
+   "tag": "h2",
+   "text": "Neobrutalism is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Developer Tool\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Agency\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Corrected the contrast guidance: magenta, orange and green take ink and only blue takes white, with an exact table (§15). Clarified the two radius families (§4) and capped the hero at three lines (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted."
+  }
+ ],
+ "html": 14296
+}

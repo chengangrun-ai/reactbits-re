@@ -1,0 +1,12 @@
+{
+  "name": "Swirl Blend",
+  "slug": "swirl-blend",
+  "description": "Vivid colors swirling and blending like silk",
+  "tags": [
+    "shader",
+    "background",
+    "fluid",
+    "interactive"
+  ],
+  "tier": "starter"
+}

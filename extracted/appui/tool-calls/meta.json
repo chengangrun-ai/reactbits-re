@@ -1,0 +1,47 @@
+{
+  "slug": "tool-calls",
+  "kind": "appui",
+  "name": "Tool Calls",
+  "description": "Tool call cards, results and permissions",
+  "tags": [
+    "ai",
+    "agent",
+    "tools",
+    "function-calling",
+    "results"
+  ],
+  "tier": "pro",
+  "category": "AI & Agents",
+  "variants": [
+    {
+      "name": "Tool Calls 1",
+      "slug": "tool-calls-1",
+      "description": "Tool call card with arguments and result"
+    },
+    {
+      "name": "Tool Calls 2",
+      "slug": "tool-calls-2",
+      "description": "Tool call list with retry states"
+    },
+    {
+      "name": "Tool Calls 3",
+      "slug": "tool-calls-3",
+      "description": "File edit result as a diff"
+    },
+    {
+      "name": "Tool Calls 4",
+      "slug": "tool-calls-4",
+      "description": "Web search result with source cards"
+    },
+    {
+      "name": "Tool Calls 5",
+      "slug": "tool-calls-5",
+      "description": "Code run card with output tabs"
+    },
+    {
+      "name": "Tool Calls 6",
+      "slug": "tool-calls-6",
+      "description": "Tool permission toggles"
+    }
+  ]
+}

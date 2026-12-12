@@ -1,0 +1,14 @@
+{
+  "name": "Smoke Type",
+  "slug": "smoke-type",
+  "description": "A headline that condenses out of drifting smoke, letter by letter",
+  "tags": [
+    "text",
+    "animation",
+    "reveal",
+    "smoke",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

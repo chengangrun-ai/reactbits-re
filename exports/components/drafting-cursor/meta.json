@@ -1,0 +1,15 @@
+{
+  "name": "Drafting Cursor",
+  "slug": "drafting-cursor",
+  "description": "Hairline crosshairs with edge rulers, a coordinate readout and drag-to-measure",
+  "tags": [
+    "cursor",
+    "crosshair",
+    "ruler",
+    "measure",
+    "interactive",
+    "drafting cursor"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

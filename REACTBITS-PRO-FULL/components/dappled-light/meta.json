@@ -1,0 +1,15 @@
+{
+  "name": "Dappled Light",
+  "slug": "dappled-light",
+  "description": "Sunlight falling through swaying leaves onto a wall",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "light",
+    "nature",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

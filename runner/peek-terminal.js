@@ -1,0 +1,10 @@
+const fs = require('fs');
+const path = require('path');
+const d = JSON.parse(fs.readFileSync('C:/Cami chan/dsh工作塔台/reactbits-re/agentkit-dump/skill__terminal-dark.json', 'utf8'));
+console.log('title:', d.title);
+console.log('text len:', d.text.length);
+console.log('pre count:', d.pres.length);
+console.log('\n=== 头 1500 字 ===');
+console.log(d.text.slice(0, 1500));
+console.log('\n=== 各 pre 块 ===');
+d.pres.forEach((p, i) => console.log(`[${i}] ${p.length}b :: ${p.slice(0, 90).replace(/\n/g, ' ')}`));

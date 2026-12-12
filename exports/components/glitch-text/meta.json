@@ -1,0 +1,10 @@
+{
+  "name": "Glitch Text",
+  "slug": "glitch-text",
+  "description": "Text that glitches under the cursor",
+  "tags": [
+    "animation",
+    "text"
+  ],
+  "tier": "starter"
+}

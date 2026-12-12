@@ -1,0 +1,62 @@
+{
+  "slug": "ai-chat",
+  "kind": "appui",
+  "name": "AI Chat",
+  "description": "Chat interfaces for AI assistants",
+  "tags": [
+    "ai",
+    "agent",
+    "chat",
+    "assistant",
+    "streaming"
+  ],
+  "tier": "pro",
+  "category": "AI & Agents",
+  "variants": [
+    {
+      "name": "AI Chat 1",
+      "slug": "ai-chat-1",
+      "description": "Full chat with tool calls and sources"
+    },
+    {
+      "name": "AI Chat 2",
+      "slug": "ai-chat-2",
+      "description": "Chat with a code and document panel"
+    },
+    {
+      "name": "AI Chat 3",
+      "slug": "ai-chat-3",
+      "description": "Compact assistant panel with prompts"
+    },
+    {
+      "name": "AI Chat 4",
+      "slug": "ai-chat-4",
+      "description": "Chat with a model picker and token meter"
+    },
+    {
+      "name": "AI Chat 5",
+      "slug": "ai-chat-5",
+      "description": "Chat that asks approval before actions"
+    },
+    {
+      "name": "AI Chat 6",
+      "slug": "ai-chat-6",
+      "description": "Multi-agent chat with handoffs"
+    },
+    {
+      "name": "AI Chat 7",
+      "slug": "ai-chat-7",
+      "description": "Chat with pinned sources and citations"
+    },
+    {
+      "name": "AI Chat 8",
+      "slug": "ai-chat-8",
+      "description": "Voice composer with a live transcript"
+    },
+    {
+      "name": "AI Chat 9",
+      "slug": "ai-chat-9",
+      "description": "Model picker with cost and effort control"
+    }
+  ]
+}

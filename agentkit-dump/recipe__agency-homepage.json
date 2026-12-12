@@ -1,0 +1,120 @@
+{
+ "title": "Agency Homepage Recipe | React Bits Pro",
+ "text": "Agent Kit\nAgency Homepage\nSave\n\nA tested 10-block arrangement that assembles a complete creative or technical studio homepage (positioning through enquiry) from React Bits Pro blocks in one prompt.\n\nWhat this produces\n\nThe page Agency Homepage assembles, built for real by Claude Opus 5.5 at Max effort rather than mocked up: the finished thing end to end, the ordered block set it is made of, and the harmonization pass that turns those blocks into one page instead of a stack of unrelated sections.\n\nCommon Room, assembled from ten blocks in plan order\nThe bill of materials: each block as it ships on the page\nThe harmonization pass, measured on the rendered page\n\nRecipe·Marketing·9 sections·3,649 words·v1.2.0\n\nnpx shadcn@latest add @reactbits-pro/recipe-agency-homepage\n\nA recipe is a prompt with a bill of materials. This one produces a full studio homepage from ten React Bits Pro blocks in a fixed order, built to convert a qualified enquiry rather than a signup, with the role of each block, the content it must carry, and the configuration the agent should apply.\n\nBecause the block set and order live as structured data in plan.json, the same recipe drives an agent prompt today and the visual Landing Builder later. It ships a content plan for every block, a harmonization pass that makes the ten independently authored blocks read as one page, an adaptation guide for design-led versus engineering-led studios, guidance on pairing it with a visual skill, and a fallback path for projects without the Pro registry.\n\nWhat is inside\n1. When to use this recipe\n2. The prompt\n3. Block set and order\n4. Content plan per block\n5. The harmonization pass\n6. Adapting the result\n7. Pairing with a skill\n8. Working without React Bits Pro\n9. Completion checklist\nAgency Homepage is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full recipe, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every recipe in the kit.\n\nSee plans\nI already have a license\nPairs with\nEditorial\nSkill\nLuxury Serif\nSkill\nAgency\nPrompt\n\nv1.2.0·Corrected §5.4: social-proof-6 also animates on mount and about-1's timer runs from page load. Moved reduced motion to one root MotionConfig, and described how skill-editorial changes three §5 values (§7). Showcase rebuilt by Claude Opus 5.5 at Max effort: the assembled page, the bill of materials, and the §5.6 counts measured on the render.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this recipe is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Agency Homepage"
+  },
+  {
+   "tag": "p",
+   "text": "A tested 10-block arrangement that assembles a complete creative or technical studio homepage (positioning through enquiry) from React Bits Pro blocks in one prompt."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "The page Agency Homepage assembles, built for real by Claude Opus 5.5 at Max effort rather than mocked up: the finished thing end to end, the ordered block set it is made of, and the harmonization pass that turns those blocks into one page instead of a stack of unrelated sections."
+  },
+  {
+   "tag": "li",
+   "text": "Common Room, assembled from ten blocks in plan order"
+  },
+  {
+   "tag": "li",
+   "text": "The bill of materials: each block as it ships on the page"
+  },
+  {
+   "tag": "li",
+   "text": "The harmonization pass, measured on the rendered page"
+  },
+  {
+   "tag": "p",
+   "text": "Recipe·Marketing·9 sections·3,649 words·v1.2.0"
+  },
+  {
+   "tag": "p",
+   "text": "A recipe is a prompt with a bill of materials. This one produces a full studio homepage from ten React Bits Pro blocks in a fixed order, built to convert a qualified enquiry rather than a signup, with the role of each block, the content it must carry, and the configuration the agent should apply."
+  },
+  {
+   "tag": "p",
+   "text": "Because the block set and order live as structured data in plan.json, the same recipe drives an agent prompt today and the visual Landing Builder later. It ships a content plan for every block, a harmonization pass that makes the ten independently authored blocks read as one page, an adaptation guide for design-led versus engineering-led studios, guidance on pairing it with a visual skill, and a fallback path for projects without the Pro registry."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. When to use this recipe"
+  },
+  {
+   "tag": "li",
+   "text": "2. The prompt"
+  },
+  {
+   "tag": "li",
+   "text": "3. Block set and order"
+  },
+  {
+   "tag": "li",
+   "text": "4. Content plan per block"
+  },
+  {
+   "tag": "li",
+   "text": "5. The harmonization pass"
+  },
+  {
+   "tag": "li",
+   "text": "6. Adapting the result"
+  },
+  {
+   "tag": "li",
+   "text": "7. Pairing with a skill"
+  },
+  {
+   "tag": "li",
+   "text": "8. Working without React Bits Pro"
+  },
+  {
+   "tag": "li",
+   "text": "9. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "Agency Homepage is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full recipe, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every recipe in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Editorial\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Luxury Serif\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Agency\nPrompt"
+  },
+  {
+   "tag": "p",
+   "text": "v1.2.0·Corrected §5.4: social-proof-6 also animates on mount and about-1's timer runs from page load. Moved reduced motion to one root MotionConfig, and described how skill-editorial changes three §5 values (§7). Showcase rebuilt by Claude Opus 5.5 at Max effort: the assembled page, the bill of materials, and the §5.6 counts measured on the render."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this recipe is not permitted."
+  }
+ ],
+ "html": 13679
+}

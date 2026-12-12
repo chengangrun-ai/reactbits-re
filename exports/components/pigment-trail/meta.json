@@ -1,0 +1,16 @@
+{
+  "name": "Pigment Trail",
+  "slug": "pigment-trail",
+  "description": "An ink brush that paints behind the cursor",
+  "tags": [
+    "cursor",
+    "ink",
+    "watercolor",
+    "trail",
+    "splash",
+    "webgl",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

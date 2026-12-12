@@ -1,0 +1,11 @@
+{
+  "name": "Star Swipe",
+  "slug": "star-swipe",
+  "description": "Streaks of light sweeping into a warp",
+  "tags": [
+    "shader",
+    "3d",
+    "background"
+  ],
+  "tier": "starter"
+}

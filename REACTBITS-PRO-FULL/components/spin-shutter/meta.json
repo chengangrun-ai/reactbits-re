@@ -1,0 +1,16 @@
+{
+  "name": "Spin Shutter",
+  "slug": "spin-shutter",
+  "description": "An orbit of photos that spins open and pulls focus where you point",
+  "tags": [
+    "gallery",
+    "images",
+    "carousel",
+    "3d",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

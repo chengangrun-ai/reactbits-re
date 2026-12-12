@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-14",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 14",
+  "description": "Live focus timer with a pause button",
+  "role": "section",
+  "exportName": "Bento14",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-14.tsx",
+  "category": "bento",
+  "moduleId": "14826"
+}

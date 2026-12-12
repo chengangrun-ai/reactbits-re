@@ -1,0 +1,13 @@
+{
+  "name": "Black Hole",
+  "slug": "black-hole",
+  "description": "Smoky light bending around a black hole and its photon ring",
+  "tags": [
+    "shader",
+    "effect",
+    "background",
+    "space",
+    "interactive"
+  ],
+  "tier": "starter"
+}

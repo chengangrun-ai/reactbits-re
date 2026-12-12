@@ -1,0 +1,62 @@
+{
+  "slug": "app-shell",
+  "kind": "appui",
+  "name": "App Shell",
+  "description": "Complete app frames with nav and content",
+  "tags": [
+    "shell",
+    "layout",
+    "navigation",
+    "sidebar",
+    "header"
+  ],
+  "tier": "pro",
+  "category": "Navigation",
+  "variants": [
+    {
+      "name": "App Shell 1",
+      "slug": "app-shell-1",
+      "description": "Sidebar app with an overview screen"
+    },
+    {
+      "name": "App Shell 2",
+      "slug": "app-shell-2",
+      "description": "Icon rail with a swapping nav pane"
+    },
+    {
+      "name": "App Shell 3",
+      "slug": "app-shell-3",
+      "description": "Top bar above a collapsible sidebar"
+    },
+    {
+      "name": "App Shell 4",
+      "slug": "app-shell-4",
+      "description": "Three columns with a context panel"
+    },
+    {
+      "name": "App Shell 5",
+      "slug": "app-shell-5",
+      "description": "Triage frame with list and reading panes"
+    },
+    {
+      "name": "App Shell 6",
+      "slug": "app-shell-6",
+      "description": "Document workspace with a file tree"
+    },
+    {
+      "name": "App Shell 7",
+      "slug": "app-shell-7",
+      "description": "Frame with org and project switchers"
+    },
+    {
+      "name": "App Shell 8",
+      "slug": "app-shell-8",
+      "description": "Frame that adapts from tab bar to sidebar"
+    },
+    {
+      "name": "App Shell 9",
+      "slug": "app-shell-9",
+      "description": "AI chat frame with thread history"
+    }
+  ]
+}

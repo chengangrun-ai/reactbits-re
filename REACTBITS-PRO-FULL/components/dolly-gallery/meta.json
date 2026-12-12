@@ -1,0 +1,15 @@
+{
+  "name": "Dolly Gallery",
+  "slug": "dolly-gallery",
+  "description": "Images stacked in depth that you fly through on scroll",
+  "tags": [
+    "gallery",
+    "scroll",
+    "3d",
+    "depth",
+    "images",
+    "infinite",
+    "interactive"
+  ],
+  "tier": "starter"
+}

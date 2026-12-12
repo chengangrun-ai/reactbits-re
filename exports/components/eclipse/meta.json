@@ -1,0 +1,15 @@
+{
+  "name": "Eclipse",
+  "slug": "eclipse",
+  "description": "A dark shape eclipsing a soft, color-shifting corona of light",
+  "tags": [
+    "background",
+    "shader",
+    "eclipse",
+    "corona",
+    "webgl",
+    "light",
+    "interactive"
+  ],
+  "tier": "starter"
+}

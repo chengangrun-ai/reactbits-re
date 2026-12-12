@@ -1,0 +1,11 @@
+{
+  "name": "Flicker",
+  "slug": "flicker",
+  "description": "A grid of particles that flicker on and off",
+  "tags": [
+    "animation",
+    "effect"
+  ],
+  "tier": "starter",
+  "hidden": true
+}

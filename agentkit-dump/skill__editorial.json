@@ -1,0 +1,160 @@
+{
+ "title": "Editorial Skill | React Bits Pro",
+ "text": "Agent Kit\nEditorial\nSave\n\nBuild magazine-grade editorial landing pages with a real serif display face, an asymmetric 12-column grid, controlled measure in ch, correct drop caps and pull quotes, hairline rules, and images that bleed and break the grid.\n\nWhat this produces\n\nScreenshots of a real page Claude Opus 5.5 at Max effort built by following Editorial. A live build, not a mockup.\n\nAn asymmetric opening spread over a full-bleed plate\nOne drop cap, one lifted pull quote, one bleed\nThe issue index as ruled rows\n\nSkill·Editorial·19 sections·4,690 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/skill-editorial\n\nEditorial is not \"a centred blog post in a serif font\". It is a print-derived typographic system - a serif display face paired with a text face at an exact measure, an asymmetric 12-column grid with real gutters, a baseline rhythm, and paper-and-ink colour that is never pure white on pure black. Drop caps and pull quotes are placed by rule, not decoration, and images bleed past the text column.\n\nThis skill encodes the column grid with exact spans and gutters, a type scale with optical sizing and a measure in ch for every role, the correct way to build a drop cap and a pull quote, a webfont loading strategy that avoids layout shift, a 32-item numbered anti-patterns list, and a self-verification loop you run against your own render.\n\nWhat is inside\n1. The core idea\n2. Page architecture\n3. The column grid\n4. Type scale\n5. Vertical rhythm and baseline grid\n6. Colour\n7. Rules, hairlines and dividers\n8. Drop caps and pull quotes\n9. Image treatment and captions\n10. Navigation\n11. Masthead and hero\n12. Article-style body sections\n13. Anti-patterns - what makes a page fail this style\n14. Responsive behaviour\n15. Accessibility\n16. Performance\n17. Implementation notes\n18. Pairs well with React Bits Pro (optional)\n19. Self-verification loop\nEditorial is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit.\n\nSee plans\nI already have a license\nPairs with\nAgency\nPrompt\nReal Estate\nPrompt\nAgency Homepage\nRecipe\n\nv1.1.0·Fixed the drop cap, whose CSS produced a two-line cap, with a derivation and verified values (§8). Fixed the hero example's kicker, which faked small caps (§17), and sized small caps by their height (§4). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Editorial"
+  },
+  {
+   "tag": "p",
+   "text": "Build magazine-grade editorial landing pages with a real serif display face, an asymmetric 12-column grid, controlled measure in ch, correct drop caps and pull quotes, hairline rules, and images that bleed and break the grid."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "Screenshots of a real page Claude Opus 5.5 at Max effort built by following Editorial. A live build, not a mockup."
+  },
+  {
+   "tag": "li",
+   "text": "An asymmetric opening spread over a full-bleed plate"
+  },
+  {
+   "tag": "li",
+   "text": "One drop cap, one lifted pull quote, one bleed"
+  },
+  {
+   "tag": "li",
+   "text": "The issue index as ruled rows"
+  },
+  {
+   "tag": "p",
+   "text": "Skill·Editorial·19 sections·4,690 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "Editorial is not \"a centred blog post in a serif font\". It is a print-derived typographic system - a serif display face paired with a text face at an exact measure, an asymmetric 12-column grid with real gutters, a baseline rhythm, and paper-and-ink colour that is never pure white on pure black. Drop caps and pull quotes are placed by rule, not decoration, and images bleed past the text column."
+  },
+  {
+   "tag": "p",
+   "text": "This skill encodes the column grid with exact spans and gutters, a type scale with optical sizing and a measure in ch for every role, the correct way to build a drop cap and a pull quote, a webfont loading strategy that avoids layout shift, a 32-item numbered anti-patterns list, and a self-verification loop you run against your own render."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. The core idea"
+  },
+  {
+   "tag": "li",
+   "text": "2. Page architecture"
+  },
+  {
+   "tag": "li",
+   "text": "3. The column grid"
+  },
+  {
+   "tag": "li",
+   "text": "4. Type scale"
+  },
+  {
+   "tag": "li",
+   "text": "5. Vertical rhythm and baseline grid"
+  },
+  {
+   "tag": "li",
+   "text": "6. Colour"
+  },
+  {
+   "tag": "li",
+   "text": "7. Rules, hairlines and dividers"
+  },
+  {
+   "tag": "li",
+   "text": "8. Drop caps and pull quotes"
+  },
+  {
+   "tag": "li",
+   "text": "9. Image treatment and captions"
+  },
+  {
+   "tag": "li",
+   "text": "10. Navigation"
+  },
+  {
+   "tag": "li",
+   "text": "11. Masthead and hero"
+  },
+  {
+   "tag": "li",
+   "text": "12. Article-style body sections"
+  },
+  {
+   "tag": "li",
+   "text": "13. Anti-patterns - what makes a page fail this style"
+  },
+  {
+   "tag": "li",
+   "text": "14. Responsive behaviour"
+  },
+  {
+   "tag": "li",
+   "text": "15. Accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "16. Performance"
+  },
+  {
+   "tag": "li",
+   "text": "17. Implementation notes"
+  },
+  {
+   "tag": "li",
+   "text": "18. Pairs well with React Bits Pro (optional)"
+  },
+  {
+   "tag": "li",
+   "text": "19. Self-verification loop"
+  },
+  {
+   "tag": "h2",
+   "text": "Editorial is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Agency\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Real Estate\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Agency Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Fixed the drop cap, whose CSS produced a two-line cap, with a derivation and verified values (§8). Fixed the hero example's kicker, which faked small caps (§17), and sized small caps by their height (§4). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted."
+  }
+ ],
+ "html": 14303
+}

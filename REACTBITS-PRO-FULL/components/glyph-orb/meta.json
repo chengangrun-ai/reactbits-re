@@ -1,0 +1,15 @@
+{
+  "name": "Glyph Orb",
+  "slug": "glyph-orb",
+  "description": "A banded ASCII planet turning slowly in the light of a distant sun",
+  "tags": [
+    "background",
+    "planet",
+    "globe",
+    "space",
+    "ascii",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

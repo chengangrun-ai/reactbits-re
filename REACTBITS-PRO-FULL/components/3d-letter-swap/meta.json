@@ -1,0 +1,11 @@
+{
+  "name": "3D Letter Swap",
+  "slug": "3d-letter-swap",
+  "description": "Letters that flip in 3D to swap on hover",
+  "tags": [
+    "animation",
+    "text",
+    "3d"
+  ],
+  "tier": "starter"
+}

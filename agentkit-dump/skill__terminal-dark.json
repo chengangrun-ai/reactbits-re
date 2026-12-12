@@ -1,0 +1,2163 @@
+{
+ "title": "Terminal Dark Skill | React Bits Pro",
+ "text": "Agent Kit\nTerminal Dark\nSave\n\nFree, no licence required\n\nBuild developer-tool landing pages that read as software: dark-first surfaces, real compiling code as the hero, terminal motifs, hairline borders, and syntax as palette.\n\nWhat this produces\n\nScreenshots of a real page Claude Opus 5.5 at Max effort built by following Terminal Dark. A live build, not a mockup.\n\nReal code as the hero, sized to fit its frame\nThe migration: thirty lines of bookkeeping against the same sixteen-line file\nA report drawn in the character cell: the bars are the numbers\n\nSkill·Technical·19 sections·5,881 words·v1.2.0\n\nCopy for agent\nDownload\nnpx shadcn@latest add @reactbits-pro/skill-terminal-dark\n\nA landing-page system for developer tools that makes the page feel like the product it is selling. The tool lives in a terminal, an editor, a dark IDE, so the page is dark, precise, monospaced where it counts, and built around real code. It respects a developer's time and assumes technical literacy. Nothing is dumbed down, nothing glows, nothing is fake.\n\nThe failure mode you are guarding against is the \"developer\" page that is a light SaaS template with dark: variants bolted on. That page has a glowing purple-to-cyan hero gradient, a \"code snippet\" that does not compile and demonstrates nothing, body copy set in monospace because monospace \"looks technical\", pastel feature cards with soft shadows, and a hero screenshot of a dashboard nobody asked for. A real developer closes that tab in two seconds because it was obviously made by someone who has never shipped code. Everything below exists to pass the scrutiny of a reader who reads code for a living.\n\nDesign dark-first. Light mode is optional and secondary. Read the anti-patterns (§13) before you write a line, then build the colour system first; every other rule depends on it.\n\n1. The core idea\nShow the code. Respect the reader. Design in the dark.\n\nA developer-tool page earns trust by demonstrating, not describing. The hero is not a value proposition over a gradient; it is the actual command you run or the actual code you write, shown exactly as it appears in a terminal or editor. Three consequences drive every other rule:\n\nReal code is the hero visual. The most persuasive element on the page is a code block that compiles and does something a developer recognises. It replaces the hero illustration entirely.\nDark is the design, not a toggle. Surfaces, borders, text tiers and syntax colours are chosen together for a dark canvas. Light mode, if it exists, is a separate re-derivation, never an inversion.\nDensity is respect. Developers scan fast and hate marketing padding. Sections are information-dense: tight line-height, real specifics, no airy hero with three words and a button floating in 90vh of nothing.\n2. Page architecture\n\nThe canonical order for a developer-tool landing page. Adapt the middle; keep the ends.\n\n#\tSection\tPurpose\n1\tNav\tWordmark, docs/pricing/GitHub links, star count, one action. 56–64px, hairline bottom border.\n2\tHero\tOne-line claim, a real code block or terminal as the visual, install command, two actions.\n3\tInstall / quickstart\tThe copy-paste command block that gets the reader running in one line.\n4\tHow it works\t2–3 real code examples showing the actual API, not marketing bullets.\n5\tFeature grid\tDense grid of capabilities, each with a one-line code or config sample.\n6\tTerminal / diff demo\tA credible terminal session or a diff showing before/after.\n7\tPerformance / specs\tNumbers: benchmarks, bundle size, latency. A dense table, not cards.\n8\tSocial proof\tGitHub stars, real logos of companies using it, a genuine testimonial with a name and a repo.\n9\tPricing / open-source\tTiers, or \"free and open source\" with a sponsor link.\n10\tCTA\tRestate the install command. Docs link. gh / npm badge.\n11\tFooter\tDense sitemap, dark, monospace metadata (version, license, commit hash).\n\nRule of thumb: if a section could appear unchanged on a project-management SaaS page, it does not belong here. Every section should show something a developer builds with.\n\n2.1 Vary the rhythm, or the page is a light template in a dark costume\n\nThe most common failure is not a colour mistake, it is a skeleton mistake: nav, two-column hero, four-up stat strip, a uniform three-by-two card grid, a two-up, a table, a footer. That skeleton is the corporate landing page, and painting it #0A0B0D does not change what it is. A reader recognises the shape before they read a word.\n\nBreak it deliberately:\n\nNo two consecutive sections share a layout. A full-bleed product surface, then three columns split by rules, then a tabbed frame, then a split diff, then a definition list. Each one a different shape.\nDo not repeat the same header block four times. If every section opens with an eyebrow, an h2 at the same size, and a centred paragraph, the page has one idea repeated, not five ideas.\nPrefer one wide element over three equal ones. Three equal cards is the default a template reaches for; a single wide surface followed by an asymmetric row is not.\n2.2 The section header\n\nSections do not open with a centred stack. They open asymmetrically, on the grid:\n\nHeadline left, roughly col-span-6, h2 scale, tight tracking, two or three lines of real sentence.\nDescription right, starting around col-start-8, body in text-secondary, two or three lines. It carries the detail the headline dropped.\nAn index line under the description in code-sm text-tertiary: 2.0 Migrating →. Numbering the sections is a documentation habit, and it silently tells the reader the page has a structure.\n\nCentre a section header only if the section that follows is itself symmetric. In this style that is almost never true.\n\n2.3 The two-tone headline\n\nThe hero and each major section headline is one sentence block in two colours: the lead clause in text-primary, the continuation in text-secondary, inside the same paragraph so it wraps as one shape.\n\n<h1 class=\"text-[56px] font-medium tracking-[-0.03em] leading-[1.05]\">\n  Search that runs inside your process.\n  <span class=\"text-[#9BA1AC]\">Full-text and vector in one file you open,\n  query, and ship with the app.</span>\n</h1>\n\nThis costs nothing, needs no decoration, and does the work a gradient or a glow is usually hired to do. Set a two-tone headline at 500, one step under the 600 ceiling in §5: the colour break already does the work that extra weight would.\n\n3. Colour system\n\nThe palette is a dark layered system plus a syntax theme. Give the background depth through layered near-blacks, not through shadows. Every value below is exact.\n\nDark (primary design)\n  bg-base        #0A0B0D   canvas: the deepest layer\n  bg-surface     #101216   raised surfaces (code blocks, cards-that-arent-cards)\n  bg-elevated    #16181D   nav on scroll, popovers, the highest layer\n  border-subtle  #1E2127   hairlines between sections and rows\n  border-strong  #2A2E37   focused inputs, active tabs, emphasised dividers\n  text-primary   #E6E8EB   headings and primary copy\n  text-secondary #9BA1AC   body copy, descriptions\n  text-tertiary  #7B818B   captions, metadata, inactive\n  text-disabled  #454B54   disabled, placeholder\n\nSyntax palette (the ONLY accent colours, used in code AND UI)\n  syntax-keyword  #C792EA   keywords, primary action accent\n  syntax-string   #C3E88D   strings, success state\n  syntax-func     #82AAFF   functions, links\n  syntax-number   #F78C6C   numbers, warnings\n  syntax-comment  #7C8494   comments (4.99:1 on bg-surface)\n  syntax-const    #FFCB6B   constants, highlights\n  syntax-error    #F07178   errors, destructive\n\nHard rules:\n\nDepth comes from layers, not shadows. bg-base → bg-surface → bg-elevated are three near-blacks ~6px apart in lightness. A raised element is lighter than its parent, edged with a border-subtle hairline. Do not add shadow-lg.\nThe syntax palette is the entire accent system. The purple used for keywords in the code block is the same purple on the primary button. There is no separate brand colour invented outside the theme. This coherence is the whole point.\nNever `#000000` and never `#FFFFFF` for large surfaces. Pure black on pure white vibrates and reads as unstyled; the canvas is #0A0B0D, text is #E6E8EB.\nOne accent leads. Pick one syntax colour (usually syntax-keyword or syntax-func) as the primary UI accent. It carries links, the active tab, focus rings, and the one marked row in a figure. The others appear only inside actual code and status indicators.\nThe solid primary button is light, not accent-filled. bg-[#E6E8EB] with text-[#0A0B0D]: text-primary inverted onto the canvas colour. A large accent-filled rectangle is the loudest thing on a dark page, and once it exists the same colour can no longer do quiet work in links and figures without the page looking like it has two competing signals. Keeping the accent off the button is what lets it stay meaningful everywhere else. Secondary actions are a hairline border with text-primary.\nNo gradients except one permitted use: a barely-visible radial <2% opacity behind the hero code block to lift it off the canvas. No purple-to-cyan anything.\n4. Monospace: when it is right and when it is a mistake\n\nMonospace is a material, not a decoration. Using it everywhere is the single loudest \"fake developer page\" signal.\n\nUse monospace for:\n\nCode, obviously: every code block, inline code, snippet, config.\nTerminal commands and their output.\nData that is literally code-adjacent: version numbers, commit hashes, file paths, package names, environment variables, key bindings, HTTP status codes.\nSmall technical labels where the tabular, fixed-width rhythm carries meaning (a latency figure, a byte size, a port number).\n\nNever use monospace for:\n\nBody copy, feature descriptions, paragraphs. Monospace at reading length is slow and exhausting; it screams costume.\nHeadlines and hero claims. A mono H1 is a cliché and reads as low-effort.\nButtons, nav links, marketing sentences.\n\nThe discipline: monospace marks something the reader could type or that the machine produced. If a human wrote it as prose, it is set in the sans UI face.\n\n5. Type scale\n\nTwo families: a sans UI face for everything human-written and a mono code face for everything machine-adjacent. Never a third.\n\nToken\tDesktop\tMobile\tFamily\tWeight\tLeading\tUse\nh1\tclamp(36px, 5vw, 60px)\t32px\tsans\t600\t1.05\tHero claim\nh2\tclamp(26px, 3vw, 38px)\t24px\tsans\t600\t1.15\tSection headlines\nh3\t20px\t18px\tsans\t500\t1.3\tFeature titles\nbody\t16px\t15px\tsans\t400\t1.6\tDescriptions, paragraphs\nsmall\t14px\t14px\tsans\t400\t1.5\tCaptions, meta labels\ncode\t14px\t13px\tmono\t400\t1.6\tCode blocks, snippets\ncode-sm\t13px\t12px\tmono\t400\t1.5\tInline code, install commands, badges\n\nHard rules:\n\nSans face: Inter, Geist, or IBM Plex Sans. Mono face: JetBrains Mono, Geist Mono, IBM Plex Mono, or Berkeley Mono. Pick one of each; never more.\nHeadlines are `font-semibold` (600) max. Developer aesthetics are precise, not loud. No font-extrabold display type.\nCode uses a font with real ligatures off by default. Enable ligatures only if the demo audience expects them; many developers disable them, so do not rely on them for meaning.\nLine-height for code is `1.6` so wrapped tokens and line numbers stay legible. Never set code at leading-tight. Dense code needs vertical air.\nBody copy caps at 70 characters (max-w-[70ch]); code blocks are as wide as the code demands, with horizontal scroll rather than reflow (see §6).\n6. Code blocks as the hero\n\nThe code block is the most important element in this style. Get it right and the page is credible; get it wrong and nothing else saves it.\n\nFraming and chrome:\n\nWrap in bg-surface with a 1px border-subtle and rounded-lg (8px). No drop shadow. The border and the lighter surface provide separation.\nA slim top chrome bar (36–40px) with either three window dots or, better, a filename tab (utils.ts) and a language label in code-sm text-tertiary. Prefer the filename tab; window dots are a cliché unless you are literally showing a terminal.\nA copy button top-right: an icon that swaps to a check on click, text-tertiary hover text-secondary. This is non-negotiable. A code block a developer cannot copy is broken.\nLine numbers in text-disabled, right-aligned in a pr-4 gutter, non-selectable (select-none) so copying grabs only the code.\n\nSyntax highlighting:\n\nReal highlighting with the §3 syntax palette. Use Shiki or a highlighter at build time, not a runtime regex that mis-colours. Keywords syntax-keyword, strings syntax-string, functions syntax-func, comments syntax-comment, numbers syntax-number.\nNever fake highlighting by hand-colouring random words. A developer spots incorrect tokenisation instantly.\n\nWhat the code must actually do:\n\nIt must compile and demonstrate the product's real API. Show the three lines that import the library, call its main function, and log a result. That is the actual developer experience, not pseudocode.\n8–16 lines in the hero. Enough to show real usage, short enough to read at a glance. A 40-line hero code block is a wall; a 3-line one is a toy.\nSize the code to its frame, never the other way round. Measure the longest line: JetBrains Mono at 13px is about 7.8px a character, so a 7-of-12 column at 1280 holds roughly 69 characters. Reformat the code (break the argument list, shorten a name) until it fits; a hero that scrolls or clips its first impression has failed. Side-by-side diffs need 12.5px and a narrow gutter, or a wider container.\nEvery figure and every code sample on the page agrees. The report lists the steps the code defines, the migration's \"after\" is the hero's file, the numbers in the benchmark table are the ones drawn in the figure. Developers cross-check.\nInclude one comment that adds insight (// streams tokens as they arrive), not a comment that narrates the obvious (// import the library).\nIf highlighting a changed line, use a border-l-2 border-syntax-func and a bg-syntax-func/5 row tint. Never a bright full-width highlight.\n7. Terminal and command-line motifs\n\nA terminal block is credible only if it behaves like a terminal.\n\nA real prompt glyph: use $ for shell, > for a REPL, or a styled user@host in text-tertiary, followed by the command in text-primary mono.\nDistinguish input from output. The typed command is text-primary; the output is text-secondary; success lines may take syntax-string, errors syntax-error. Never colour the whole block one flat green. That is a Hollywood terminal, not a real one.\nDo not animate a fake typing effect that loops. A one-time type-on when the block enters the viewport is acceptable; an infinite typing loop is a toy.\nKeep it accurate: real flags, real output shapes, a real exit. If you show npm install output, show the plausible resolved/added summary, not invented ASCII art.\n8. The install-command block\n\nThe single most-copied element on a developer page. It deserves a dedicated pattern.\n\n<div className=\"flex items-center gap-3 rounded-lg border border-[#1E2127] bg-[#101216] px-4 py-3 font-mono text-[13px]\">\n  <span className=\"select-none text-[#7B818B]\">$</span>\n  <code className=\"text-[#E6E8EB]\">npm install your-tool</code>\n  <button\n    aria-label=\"Copy install command\"\n    className=\"ml-auto text-[#7B818B] transition-colors hover:text-[#9BA1AC]\"\n  >\n    {/* copy icon → check on click */}\n  </button>\n</div>\nOne line, one command. The reader should copy it without reading past the end.\nOffer a package-manager toggle (npm / pnpm / yarn / bun) as small tabs above the block if relevant, but default to the most common and keep it collapsed simple.\nThe $ is select-none so a copy grabs the command only.\nConfirm the copy visibly (icon swap + optional Copied tooltip). No toast library needed.\n9. Feature sections: dense, not airy\n\nDeveloper features are proven with specifics, not adjectives.\n\nPrefer vertical rules to boxed cards. Three columns separated by md:border-l border-subtle with md:pl-10 read as one continuous idea divided into parts. Three bordered rectangles read as three unrelated things a template put in a row. Use a boxed grid only when the cells genuinely are independent.\nWhen a grid is right, keep it tight (grid md:grid-cols-2 lg:grid-cols-3, gap-px on a border-subtle background so the hairlines form the grid). Each cell: a small monochrome icon (stroke, text-secondary, not a filled coloured tile), an h3 title, one body line, and, as the key move, a one-line code or config sample in code-sm.\nA definition list beats a card grid for evidence. Term left, explanation and a one-line code sample right, rows separated by hairlines. It is denser, it is scannable, and it is a shape a marketing template never produces.\nEvery feature claim carries evidence. \"Type-safe\" is worthless; a two-line snippet showing the inferred type in a comment is proof.\nNumbers get real treatment. A benchmark is a value in h2 sans with a small text-tertiary unit and a source note. Put comparative numbers in a real <table> with hairline rows, not in three glowing stat cards.\nDensity target: a feature section should let a developer evaluate the tool in one scroll. If it takes six full viewports to list six features, it is too airy.\n10. Borders and elevation in a dark UI\n\nThis is where most dark pages fail. Shadows are a light-UI device; they are nearly invisible on #0A0B0D and, when made visible, look like grime.\n\nSeparation comes from three things: a lighter surface layer, a hairline border, and negative space. In that order. Reach for a border before a shadow every time.\nHairlines are `1px` at `border-subtle` (`#1E2127`). They separate sections, table rows, card edges, and the nav. A hairline is the workhorse of dark UI depth.\nElevation = lightness, not shadow. A popover or dropdown is bg-elevated (#16181D), one step lighter than the surface behind it, with a border-strong edge. That lightness difference is the elevation cue.\nIf you must suggest a raised code block, a single inset top highlight (border-t border-white/[0.04]) reads as a subtle bevel far better than a drop shadow. Use sparingly.\nThe one permitted glow: a 1px accent ring (ring-1 ring-syntax-func/40) on a focused input or an active tab. That is a focus cue, not decoration, and it is the only place a syntax colour touches a border.\n10.1 The double border\n\nGive the page exactly one structural motif and repeat it: an outer frame holding an inner surface, with a hairline on both and a 4px gap between them.\n\n<div class=\"rounded-[16px] border border-[#1E2127] bg-[#0D0E11] p-1\">\n  <div class=\"rounded-[12px] border border-[#1E2127] bg-[#101216] overflow-hidden\">\n    <!-- code block, terminal, table, diff -->\n  </div>\n</div>\nRadii must be concentric: `inner = outer − gap`. 16 − 4 = 12. Eyeballing this produces a visible wobble in the corner where the two arcs disagree. The scale for this style is 16 outer frame, 12 inner surface, 10 nested panel, 8 buttons and inputs, 6 tabs and chips, 2 inline code.\nThe frame is not a card. It wraps the things a developer looks into: the editor, the terminal, the diff, the benchmark table. Prose never gets a frame.\nEvery frame on the page uses the same pair. Two different frame treatments read as two different sites.\n10.2 Fade a surface out, do not cut it off\n\nA tall code block or product surface that ends mid-content should mask out, not stop at a hard edge:\n\nmask-image: linear-gradient(to bottom, #000 62%, transparent 100%);\n\nThis is mask-image, not background-image: no gradient is painted, so it does not violate the no-gradients rule, and it works identically on any background. It signals \"there is more of this\" without a fake scrollbar or a \"see more\" button.\n\n11. Motion\n\nMotion is precise and functional, matching the aesthetic of a well-built tool.\n\nFade + short rise on view, once: opacity 0 → 1, y: 12px → 0, 400ms, ease-out. Never a dramatic slide.\nCopy-button feedback: instant icon swap to a check, 150ms. This is the most important interaction on the page, so make it crisp.\nType-on for a terminal or code block: acceptable once when it enters the viewport, at a realistic speed (~30ms per token, not per character-with-sound). Never looping.\nTab / package-manager switches: cross-fade the code content 150ms, no layout jump. Reserve the block height so switching tabs does not shift the page.\nInteraction\tDuration\tEasing\nFade-in on view\t400ms\tcubic-bezier(0.16, 1, 0.3, 1)\nCopy feedback\t150ms\tlinear\nTab cross-fade\t150ms\tease-out\nNav border on scroll\t200ms\tlinear\n\nNever: glowing pulsing buttons, aurora/mesh backgrounds, floating particles, a looping fake terminal, gradient shimmer sweeping across text, count-up benchmark numbers, parallax on the hero code block, or a cursor trail. A developer tool that sparkles reads as unserious.\n\n12. Imagery and media\nThe primary \"image\" is code, rendered as real highlighted text, not a screenshot of code. Selectable, copyable, crisp at every DPI. A PNG of a code editor is the amateur move.\nIf you show the product UI, show a real, dark, uncluttered screenshot or an actual embedded component, never a fabricated dashboard mockup with fake charts, and never a light-mode screenshot on a dark page.\nNo 3D-tilted browser frames, no floating device mockups at an angle. If a screenshot is needed, it sits straight-on in a bg-surface frame with a hairline border, matching the code-block chrome.\nDiagrams (architecture, data flow) are line diagrams in text-secondary strokes on the canvas. No gradient-filled boxes, no drop shadows, no clip-art icons.\n12.1 Draw figures in the character cell\n\nThe strongest figure in this style is not an illustration of the system, it is the system's own output: a <pre> whose columns are the tool's own fields, with the quantities drawn to scale beside them.\n\nDraw the quantity as a 1px rule, not as block glyphs. █▉▊▋ looks like the obvious answer and is a trap: every partial cell has a different cap, the joins notch, and at any real line-height the run stacks into a chunky rectangle. It reads as a rendering artefact rather than as a chart. Use a hairline in a track measured in ch, which keeps the bar on the same character grid as the text without going through the font at all.\n\n<span style=\"display:inline-block;width:12ch;vertical-align:middle\">\n  <span style=\"display:block;width:64%;height:1px;background:#6E7681\"></span>\n</span>\nOFFSET     EXTENT         SEGMENT   STATE\n0x000200   ___________    seg.0000  sealed\n0x04a180   _______        seg.0001  sealed\n0x0c9a80   __             seg.0004  open      <- accent, 1px, syntax-func\nCompute the width from the real value (v / max), with a small floor so a near-zero row still prints a mark. A figure with invented proportions is a drawing, and it will read as one.\nColour by tier, not by category. Rules in a mid grey, labels in text-tertiary, and the accent on exactly the one row or marker that is the point.\nGive sibling figures the same line count so their captions share a baseline. Pad with blank rows rather than letting one column run long, and set the container to a fixed height so the captions never drift apart.\nSet the grid at 11px / 1.8. Tighter than that and the hairlines crowd; looser and the figure stops reading as one object.\nReach for isometric line art only if the character cell genuinely cannot express the idea. Isometric cubes and stacked plates are the house style of several large developer-tool sites; using them makes the page look derivative even when it is well drawn.\n\nCorner radius: follow the pair in §10.1. Never rounded-3xl on a technical surface, and never rounded-full on anything but an avatar or a status dot.\n\n13. Anti-patterns: what makes a page fail this style\n\nEach alone is enough to break the style. Most are agent defaults.\n\nColour and surface\n\nA glowing purple-to-cyan hero gradient (the single clearest \"fake dev page\" tell).\nPure #000000 canvas or pure #FFFFFF surfaces: vibrating, unstyled contrast.\ndark: variants bolted onto a light template instead of a dark-first design.\nDrop shadows for elevation on a dark canvas (invisible or grimy).\nA brand accent colour invented outside the syntax palette.\nMore than one leading accent; rainbow feature icons in coloured tiles.\nAurora, mesh, or animated-blob backgrounds behind the hero.\nNeon glows pulsing on buttons or borders.\n\nCode and terminal\n\nA hero \"code snippet\" that does not compile or demonstrates nothing real.\nPseudocode or lorem-ipsum-in-code instead of the actual API.\nA screenshot PNG of code instead of real selectable, copyable text.\nHand-coloured fake syntax highlighting with wrong tokenisation.\nA code block with no copy button.\nA flat all-green Hollywood terminal with no input/output distinction.\nAn infinitely looping fake typing animation.\nLine numbers that get selected and copied along with the code.\nA 40-line wall of code in the hero, or a 3-line toy.\n\nTypography\n\nBody copy, paragraphs, or descriptions set in monospace.\nA monospace H1 / hero headline.\nButtons and nav links in monospace.\nfont-extrabold display headlines.\nCode set at leading-tight with no vertical breathing room.\nThree or more type families.\n\nComposition and content\n\nA hero screenshot of a dashboard nobody asked for.\nAiry marketing hero: three words and a button in 90vh of emptiness.\nFeature cards with pastel backgrounds and soft shadows.\nA \"How it works\" 1-2-3 with circular step badges instead of real code.\nMarketing-speak claims (\"supercharge\", \"seamless\", \"all-in-one\") with no code.\nBenchmark numbers in three glowing stat cards instead of a real table.\nA 3D-tilted browser mockup or floating device frame.\nFake company logos or invented testimonials without a name or repo.\n\nMotion\n\nCount-up animations on benchmark numbers.\nGradient shimmer sweeping across the headline.\nParallax, particles, or a cursor trail on a tool that should feel fast.\n\nStructure\n\nA corporate skeleton in dark paint: hero, stat strip, three-by-two card grid, two-up, table, footer, with a dark palette bolted on (§2.1).\nThe same eyebrow-plus-h2-plus-paragraph header repeated at every section.\nCentred section headers above asymmetric content.\nBoxed cards where a vertical hairline rule would have done the same job (§9).\nTwo different frame treatments on one page, or an inner radius that is not outer − gap (§10.1).\nA surface that ends at a hard horizontal edge mid-content instead of masking out.\nIsometric line-art figures, stacked plates, or floating cubes: the house style of several large developer-tool sites, and instantly recognisable as borrowed (§12.1).\nA bar or chart whose proportions were drawn rather than computed from the numbers beside it.\nBars built from block glyphs (█▉▊): notched joins, a different cap on every partial cell, and a chunky stacked mass. Draw a 1px rule in a ch-wide track instead (§12.1).\n14. Responsive behaviour: code on mobile is the hard problem\n\nCode blocks do not reflow, and forcing them to wrap destroys meaning. Solve this explicitly; do not hope.\n\nNever reflow or soft-wrap code to fit narrow screens. Wrapped code changes indentation and reads as broken. Instead, the code block scrolls horizontally inside its frame (overflow-x-auto) with -webkit-overflow-scrolling: touch.\nDrop code font size on mobile to 13px (code) / 12px (code-sm), one step down, no smaller, or it becomes unreadable.\nShow a scroll affordance: fade the frame's right edge out over 24px with a mask-image (§10.2), which hints that more code exists to the right. It paints no gradient, so §3's single permitted gradient stays the hero radial.\nLine numbers stay but the gutter narrows to pr-2. Do not drop them; they anchor horizontal scrolling.\nConsider collapsing long hero code to its most important 6–8 lines on mobile, with a \"show full\" affordance, rather than a giant scroll region.\nThe rest of the page: single column below md, feature grid collapses 3 → 2 → 1, section padding drops ~40%, install command stays one line and scrolls if needed.\nTouch targets 44×44px minimum, especially the copy button.\nTest at 375, 640, 768, 1024, 1280, 1536. Verify a real code sample horizontally scrolls cleanly at 375 without breaking the layout.\n15. Accessibility\nDark-mode contrast is the main risk. Verify every text tier against its background: text-secondary #9BA1AC on bg-base #0A0B0D is 7.58:1 (passes AAA); text-tertiary #7B818B is 5.02:1 on bg-base, 4.78:1 on bg-surface and 4.53:1 on bg-elevated, so it passes AA on every layer. (The common choice #6B7280 is only 4.07:1 on bg-base and 3.88:1 on bg-surface: it fails AA for normal text at any size.)\nSyntax colours must clear 4.5:1 on `bg-surface`. Comments are the danger case: the popular #5C6370 is 3.10:1 and fails, which is why the palette uses #7C8494 (4.99:1). Lighten a failing comment rather than shipping unreadable code.\nLine numbers are decorative. text-disabled #454B54 is 2.13:1 on bg-surface, acceptable only because the numbers are select-none and aria-hidden; never use that tier for anything a reader must read.\nNever invert to pure-black-on-pure-white for light mode. A true inversion produces #FFFFFF glare and #000000 text that vibrates; re-derive light mode with #F7F8FA surfaces and #1A1C20 text, and re-pick syntax colours that pass on light.\nCode blocks are real <pre><code> with a lang attribute; the copy button has an aria-label; the copied state is announced (aria-live=\"polite\").\nFocus rings are visible: ring-2 ring-syntax-func offset 2px. Do not remove them on the dark canvas \"because they clash\".\nFull prefers-reduced-motion: type-on becomes instant full text, fades become static, tab switches are immediate.\nDo not convey status by syntax colour alone; pair syntax-error with an icon or the word error.\n16. Performance\nHighlight code at build time, not runtime. Shiki/Prism in the build; ship pre-highlighted HTML. A runtime highlighter blocks the main thread and re-tokenises on every render.\nBudget: LCP < 2.0s, CLS < 0.05, JS < 150KB on the landing route. The hero is text (code), so LCP should be trivially fast. Do not sabotage it with a heavy above-the-fold animation library.\nSubset both fonts. A mono + sans pair in the needed weights is < 120KB combined. font-display: swap with metric-matched fallbacks so the code block does not reflow on font load (which would shift every line number).\nReserve code-block height to prevent CLS when tabs switch or highlighting hydrates. Set an explicit min-height matching the rendered line count.\nOnly animate transform and opacity; the type-on uses opacity/clip, not width.\nLazy-load below-the-fold sections and any embedded live demo (next/dynamic).\n17. Implementation notes\n\nTailwind v4 theme tokens:\n\n@theme {\n  --color-bg-base:      #0A0B0D;\n  --color-bg-surface:   #101216;\n  --color-bg-elevated:  #16181D;\n  --color-border-subtle:#1E2127;\n  --color-border-strong:#2A2E37;\n  --color-text-primary: #E6E8EB;\n  --color-text-secondary:#9BA1AC;\n  --color-text-tertiary:#7B818B;\n\n  --color-kw:    #C792EA;\n  --color-str:   #C3E88D;\n  --color-fn:    #82AAFF;\n  --color-num:   #F78C6C;\n  --color-const: #FFCB6B;\n  --color-err:   #F07178;\n  --color-cmt:   #7C8494;\n\n  --font-sans: \"Inter\", system-ui, sans-serif;\n  --font-mono: \"JetBrains Mono\", ui-monospace, monospace;\n}\n\nCode-block shell with chrome, line numbers, and copy affordance:\n\n<figure className=\"overflow-hidden rounded-lg border border-[#1E2127] bg-[#101216]\">\n  <figcaption className=\"flex items-center gap-2 border-b border-[#1E2127] px-4 py-2.5\">\n    <span className=\"font-mono text-[13px] text-[#9BA1AC]\">stream.ts</span>\n    <span className=\"ml-auto font-mono text-[12px] text-[#7B818B]\">TypeScript</span>\n    <button aria-label=\"Copy code\" className=\"text-[#7B818B] transition-colors hover:text-[#9BA1AC]\">\n      {/* copy → check */}\n    </button>\n  </figcaption>\n  <pre className=\"overflow-x-auto p-4 text-[14px] leading-[1.6]\">\n    <code className=\"font-mono\">\n      <span className=\"select-none pr-4 text-[#454B54]\">1</span>\n      <span className=\"text-[#C792EA]\">import</span>{\" \"}\n      <span className=\"text-[#E6E8EB]\">{\"{ stream }\"}</span>{\" \"}\n      <span className=\"text-[#C792EA]\">from</span>{\" \"}\n      <span className=\"text-[#C3E88D]\">\"your-tool\"</span>\n      {/* ...real, compiling usage */}\n    </code>\n  </pre>\n</figure>\n\nMobile horizontal-scroll affordance (a mask, so no gradient is painted):\n\n<pre className=\"overflow-x-auto [mask-image:linear-gradient(to_left,transparent,#000_24px)] md:[mask-image:none]\">\n</pre>\n18. Pairs well with React Bits Pro (optional)\n\nYou do not need React Bits Pro to use this skill. Build the code block, terminal, and install pattern from scratch if the project has nothing installed. If the @reactbits-pro and @reactbits-starter registries are configured, these accelerate the build without fighting the aesthetic:\n\n@reactbits-starter/code-block-tw: a syntax-highlighted block with copy affordance; restyle its chrome to the §6 filename-tab pattern and the §3 palette.\n@reactbits-starter/typewriter-tw: a one-time terminal type-on (§7). Disable looping and set a realistic per-token speed.\n@reactbits-pro/hero-6, @reactbits-pro/features-4: dense, near-compliant dev-tool shells. Strip any gradient background and coloured icon tiles before use.\n\nIgnore this section entirely if the registries are not configured. Never add a dependency on them, and never let a pre-built block reintroduce a hero gradient, fake code, or monospace body copy.\n\n19. Self-verification loop\n\nRe-read the rendered output and check every item. If any fails, fix it and run the loop again. Do not report completion with known failures.\n\nCode and terminal\n\n[ ] The hero code compiles and demonstrates the real API, not pseudocode.\n[ ] Syntax highlighting is real and correctly tokenised, using the §3 palette.\n[ ] Every code block has a working copy button; line numbers are select-none.\n[ ] The terminal distinguishes input from output; nothing loops.\n[ ] Hero code is 8–16 lines, not a wall, not a toy.\n\nColour and surface\n\n[ ] Canvas is #0A0B0D, not #000000; text is #E6E8EB, not #FFFFFF.\n[ ] Depth comes from layered surfaces + hairlines, not shadows.\n[ ] The only accents are syntax-palette colours; one leads the UI.\n[ ] No hero gradient, aurora, mesh, blob, or pulsing glow exists.\n\nTypography\n\n[ ] Body copy, headlines, and buttons are sans; monospace only marks code-adjacent content.\n[ ] Two families total (one sans, one mono). No font-extrabold.\n[ ] Code is set at leading-[1.6], not leading-tight.\n\nComposition\n\n[ ] No fabricated dashboard screenshot, no 3D-tilted browser frame.\n[ ] Feature claims carry code/config evidence; benchmarks live in a real table.\n[ ] No section could appear unchanged on a generic PM SaaS page.\n\nStructure (§2.1, §10.1, §12.1)\n\n[ ] List the sections in order and name each one's shape. No two adjacent sections share a shape, and no shape appears three times.\n[ ] Section headers are asymmetric: headline left, description right, numbered index line. Not a centred stack repeated down the page.\n[ ] At least one headline is two-tone within a single text block.\n[ ] Every frame uses the same outer/inner pair, and the inner radius equals outer − gap exactly.\n[ ] Any surface that ends mid-content masks out rather than cutting off, and the fade is mask-image, so computed background-image gradients are still zero.\n[ ] Figures are computed from the numbers printed beside them, siblings have equal line counts, and nothing is isometric line art.\n[ ] Quantities are hairline rules in ch-wide tracks. Zoom to 400% and confirm no notched joins or stepped block edges anywhere in a figure.\n\nMotion\n\n[ ] Nothing loops, shimmers, or counts up. Copy feedback is crisp.\n[ ] prefers-reduced-motion renders a fully static, complete page.\n\nAnti-patterns (§13)\n\n[ ] Re-read the full list against the page. Zero hits.\n[ ] Specifically confirm: no purple-cyan gradient, no fake code, no mono body copy, no shadow-based elevation, no dashboard hero.\n\nResponsive, a11y, performance\n\n[ ] At 375, a real code sample scrolls horizontally cleanly with a fade affordance; it does not reflow or break the layout.\n[ ] Every text tier and syntax colour passes 4.5:1 on its background; comment colour verified.\n[ ] Light mode (if present) is re-derived, not a pure inversion.\n[ ] Code highlighted at build time; code-block height reserved to protect CLS.\n\nDeveloper smell test\n\n[ ] Would an engineer who reads code for a living trust this page, or close it in two seconds? If the code is fake or the monospace is everywhere, they close it.\nPairs with\nDeveloper Tool\nPrompt\nSaaS Landing Page\nPrompt\nSaaS Homepage\nRecipe\n\nv1.2.0·Raised text-tertiary to #7B818B and syntax-comment to #7C8494, because the previous values failed AA (§3, §15, §17). Reconciled headline weights (§2.3, §5), sized code to its frame and required figures and code to agree (§6), and made the mobile scroll fade a mask (§14). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted.",
+ "pres": [
+  "<h1 class=\"text-[56px] font-medium tracking-[-0.03em] leading-[1.05]\">\n  Search that runs inside your process.\n  <span class=\"text-[#9BA1AC]\">Full-text and vector in one file you open,\n  query, and ship with the app.</span>\n</h1>",
+  "Dark (primary design)\n  bg-base        #0A0B0D   canvas: the deepest layer\n  bg-surface     #101216   raised surfaces (code blocks, cards-that-arent-cards)\n  bg-elevated    #16181D   nav on scroll, popovers, the highest layer\n  border-subtle  #1E2127   hairlines between sections and rows\n  border-strong  #2A2E37   focused inputs, active tabs, emphasised dividers\n  text-primary   #E6E8EB   headings and primary copy\n  text-secondary #9BA1AC   body copy, descriptions\n  text-tertiary  #7B818B   captions, metadata, inactive\n  text-disabled  #454B54   disabled, placeholder\n\nSyntax palette (the ONLY accent colours, used in code AND UI)\n  syntax-keyword  #C792EA   keywords, primary action accent\n  syntax-string   #C3E88D   strings, success state\n  syntax-func     #82AAFF   functions, links\n  syntax-number   #F78C6C   numbers, warnings\n  syntax-comment  #7C8494   comments (4.99:1 on bg-surface)\n  syntax-const    #FFCB6B   constants, highlights\n  syntax-error    #F07178   errors, destructive",
+  "<div className=\"flex items-center gap-3 rounded-lg border border-[#1E2127] bg-[#101216] px-4 py-3 font-mono text-[13px]\">\n  <span className=\"select-none text-[#7B818B]\">$</span>\n  <code className=\"text-[#E6E8EB]\">npm install your-tool</code>\n  <button\n    aria-label=\"Copy install command\"\n    className=\"ml-auto text-[#7B818B] transition-colors hover:text-[#9BA1AC]\"\n  >\n    {/* copy icon → check on click */}\n  </button>\n</div>",
+  "<div class=\"rounded-[16px] border border-[#1E2127] bg-[#0D0E11] p-1\">\n  <div class=\"rounded-[12px] border border-[#1E2127] bg-[#101216] overflow-hidden\">\n    <!-- code block, terminal, table, diff -->\n  </div>\n</div>",
+  "mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);",
+  "<span style=\"display:inline-block;width:12ch;vertical-align:middle\">\n  <span style=\"display:block;width:64%;height:1px;background:#6E7681\"></span>\n</span>",
+  "OFFSET     EXTENT         SEGMENT   STATE\n0x000200   ___________    seg.0000  sealed\n0x04a180   _______        seg.0001  sealed\n0x0c9a80   __             seg.0004  open      <- accent, 1px, syntax-func",
+  "@theme {\n  --color-bg-base:      #0A0B0D;\n  --color-bg-surface:   #101216;\n  --color-bg-elevated:  #16181D;\n  --color-border-subtle:#1E2127;\n  --color-border-strong:#2A2E37;\n  --color-text-primary: #E6E8EB;\n  --color-text-secondary:#9BA1AC;\n  --color-text-tertiary:#7B818B;\n\n  --color-kw:    #C792EA;\n  --color-str:   #C3E88D;\n  --color-fn:    #82AAFF;\n  --color-num:   #F78C6C;\n  --color-const: #FFCB6B;\n  --color-err:   #F07178;\n  --color-cmt:   #7C8494;\n\n  --font-sans: \"Inter\", system-ui, sans-serif;\n  --font-mono: \"JetBrains Mono\", ui-monospace, monospace;\n}",
+  "<figure className=\"overflow-hidden rounded-lg border border-[#1E2127] bg-[#101216]\">\n  <figcaption className=\"flex items-center gap-2 border-b border-[#1E2127] px-4 py-2.5\">\n    <span className=\"font-mono text-[13px] text-[#9BA1AC]\">stream.ts</span>\n    <span className=\"ml-auto font-mono text-[12px] text-[#7B818B]\">TypeScript</span>\n    <button aria-label=\"Copy code\" className=\"text-[#7B818B] transition-colors hover:text-[#9BA1AC]\">\n      {/* copy → check */}\n    </button>\n  </figcaption>\n  <pre className=\"overflow-x-auto p-4 text-[14px] leading-[1.6]\">\n    <code className=\"font-mono\">\n      <span className=\"select-none pr-4 text-[#454B54]\">1</span>\n      <span className=\"text-[#C792EA]\">import</span>{\" \"}\n      <span className=\"text-[#E6E8EB]\">{\"{ stream }\"}</span>{\" \"}\n      <span className=\"text-[#C792EA]\">from</span>{\" \"}\n      <span className=\"text-[#C3E88D]\">\"your-tool\"</span>\n      {/* ...real, compiling usage */}\n    </code>\n  </pre>\n</figure>",
+  "<pre className=\"overflow-x-auto [mask-image:linear-gradient(to_left,transparent,#000_24px)] md:[mask-image:none]\">\n</pre>"
+ ],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Terminal Dark"
+  },
+  {
+   "tag": "p",
+   "text": "Free, no licence required"
+  },
+  {
+   "tag": "p",
+   "text": "Build developer-tool landing pages that read as software: dark-first surfaces, real compiling code as the hero, terminal motifs, hairline borders, and syntax as palette."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "Screenshots of a real page Claude Opus 5.5 at Max effort built by following Terminal Dark. A live build, not a mockup."
+  },
+  {
+   "tag": "li",
+   "text": "Real code as the hero, sized to fit its frame"
+  },
+  {
+   "tag": "li",
+   "text": "The migration: thirty lines of bookkeeping against the same sixteen-line file"
+  },
+  {
+   "tag": "li",
+   "text": "A report drawn in the character cell: the bars are the numbers"
+  },
+  {
+   "tag": "p",
+   "text": "Skill·Technical·19 sections·5,881 words·v1.2.0"
+  },
+  {
+   "tag": "p",
+   "text": "A landing-page system for developer tools that makes the page feel like the product it is selling. The tool lives in a terminal, an editor, a dark IDE, so the page is dark, precise, monospaced where it counts, and built around real code. It respects a developer's time and assumes technical literacy. Nothing is dumbed down, nothing glows, nothing is fake."
+  },
+  {
+   "tag": "p",
+   "text": "The failure mode you are guarding against is the \"developer\" page that is a light SaaS template with dark: variants bolted on. That page has a glowing purple-to-cyan hero gradient, a \"code snippet\" that does not compile and demonstrates nothing, body copy set in monospace because monospace \"looks technical\", pastel feature cards with soft shadows, and a hero screenshot of a dashboard nobody asked for. A real developer closes that tab in two seconds because it was obviously made by someone who has never shipped code. Everything below exists to pass the scrutiny of a reader who reads code for a living."
+  },
+  {
+   "tag": "code",
+   "text": "dark:"
+  },
+  {
+   "tag": "p",
+   "text": "Design dark-first. Light mode is optional and secondary. Read the anti-patterns (§13) before you write a line, then build the colour system first; every other rule depends on it."
+  },
+  {
+   "tag": "h2",
+   "text": "1. The core idea"
+  },
+  {
+   "tag": "p",
+   "text": "A developer-tool page earns trust by demonstrating, not describing. The hero is not a value proposition over a gradient; it is the actual command you run or the actual code you write, shown exactly as it appears in a terminal or editor. Three consequences drive every other rule:"
+  },
+  {
+   "tag": "li",
+   "text": "Real code is the hero visual. The most persuasive element on the page is a code block that compiles and does something a developer recognises. It replaces the hero illustration entirely."
+  },
+  {
+   "tag": "li",
+   "text": "Dark is the design, not a toggle. Surfaces, borders, text tiers and syntax colours are chosen together for a dark canvas. Light mode, if it exists, is a separate re-derivation, never an inversion."
+  },
+  {
+   "tag": "li",
+   "text": "Density is respect. Developers scan fast and hate marketing padding. Sections are information-dense: tight line-height, real specifics, no airy hero with three words and a button floating in 90vh of nothing."
+  },
+  {
+   "tag": "h2",
+   "text": "2. Page architecture"
+  },
+  {
+   "tag": "p",
+   "text": "The canonical order for a developer-tool landing page. Adapt the middle; keep the ends."
+  },
+  {
+   "tag": "table",
+   "text": "#\tSection\tPurpose\n1\tNav\tWordmark, docs/pricing/GitHub links, star count, one action. 56–64px, hairline bottom border.\n2\tHero\tOne-line claim, a real code block or terminal as the visual, install command, two actions.\n3\tInstall / quickstart\tThe copy-paste command block that gets the reader running in one line.\n4\tHow it works\t2–3 real code examples showing the actual API, not marketing bullets.\n5\tFeature grid\tDense grid of capabilities, each with a one-line code or config sample.\n6\tTerminal / diff demo\tA credible terminal session or a diff showing before/after.\n7\tPerformance / specs\tNumbers: benchmarks, bundle size, latency. A dense table, not cards.\n8\tSocial proof\tGitHub stars, real logos of companies using it, a genuine testimonial with a name and a repo.\n9\tPricing / open-source\tTiers, or \"free and open source\" with a sponsor link.\n10\tCTA\tRestate the install command. Docs link. gh / npm badge.\n11\tFooter\tDense sitemap, dark, monospace metadata (version, license, commit hash)."
+  },
+  {
+   "tag": "code",
+   "text": "56–64px"
+  },
+  {
+   "tag": "code",
+   "text": "gh"
+  },
+  {
+   "tag": "p",
+   "text": "Rule of thumb: if a section could appear unchanged on a project-management SaaS page, it does not belong here. Every section should show something a developer builds with."
+  },
+  {
+   "tag": "h3",
+   "text": "2.1 Vary the rhythm, or the page is a light template in a dark costume"
+  },
+  {
+   "tag": "p",
+   "text": "The most common failure is not a colour mistake, it is a skeleton mistake: nav, two-column hero, four-up stat strip, a uniform three-by-two card grid, a two-up, a table, a footer. That skeleton is the corporate landing page, and painting it #0A0B0D does not change what it is. A reader recognises the shape before they read a word."
+  },
+  {
+   "tag": "code",
+   "text": "#0A0B0D"
+  },
+  {
+   "tag": "p",
+   "text": "Break it deliberately:"
+  },
+  {
+   "tag": "li",
+   "text": "No two consecutive sections share a layout. A full-bleed product surface, then three columns split by rules, then a tabbed frame, then a split diff, then a definition list. Each one a different shape."
+  },
+  {
+   "tag": "li",
+   "text": "Do not repeat the same header block four times. If every section opens with an eyebrow, an h2 at the same size, and a centred paragraph, the page has one idea repeated, not five ideas."
+  },
+  {
+   "tag": "code",
+   "text": "h2"
+  },
+  {
+   "tag": "li",
+   "text": "Prefer one wide element over three equal ones. Three equal cards is the default a template reaches for; a single wide surface followed by an asymmetric row is not."
+  },
+  {
+   "tag": "h3",
+   "text": "2.2 The section header"
+  },
+  {
+   "tag": "p",
+   "text": "Sections do not open with a centred stack. They open asymmetrically, on the grid:"
+  },
+  {
+   "tag": "li",
+   "text": "Headline left, roughly col-span-6, h2 scale, tight tracking, two or three lines of real sentence."
+  },
+  {
+   "tag": "code",
+   "text": "col-span-6"
+  },
+  {
+   "tag": "code",
+   "text": "h2"
+  },
+  {
+   "tag": "li",
+   "text": "Description right, starting around col-start-8, body in text-secondary, two or three lines. It carries the detail the headline dropped."
+  },
+  {
+   "tag": "code",
+   "text": "col-start-8"
+  },
+  {
+   "tag": "code",
+   "text": "body"
+  },
+  {
+   "tag": "code",
+   "text": "text-secondary"
+  },
+  {
+   "tag": "li",
+   "text": "An index line under the description in code-sm text-tertiary: 2.0 Migrating →. Numbering the sections is a documentation habit, and it silently tells the reader the page has a structure."
+  },
+  {
+   "tag": "code",
+   "text": "code-sm text-tertiary"
+  },
+  {
+   "tag": "code",
+   "text": "2.0 Migrating →"
+  },
+  {
+   "tag": "p",
+   "text": "Centre a section header only if the section that follows is itself symmetric. In this style that is almost never true."
+  },
+  {
+   "tag": "h3",
+   "text": "2.3 The two-tone headline"
+  },
+  {
+   "tag": "p",
+   "text": "The hero and each major section headline is one sentence block in two colours: the lead clause in text-primary, the continuation in text-secondary, inside the same paragraph so it wraps as one shape."
+  },
+  {
+   "tag": "code",
+   "text": "text-primary"
+  },
+  {
+   "tag": "code",
+   "text": "text-secondary"
+  },
+  {
+   "tag": "pre",
+   "text": "<h1 class=\"text-[56px] font-medium tracking-[-0.03em] leading-[1.05]\">\n  Search that runs inside your process.\n  <span class=\"text-[#9BA1AC]\">Full-text and vector in one file you open,\n  query, and ship with the app.</span>\n</h1>"
+  },
+  {
+   "tag": "code",
+   "text": "<h1 class=\"text-[56px] font-medium tracking-[-0.03em] leading-[1.05]\">\n  Search that runs inside your process.\n  <span class=\"text-[#9BA1AC]\">Full-text and vector in one file you open,\n  query, and ship with the app.</span>\n</h1>"
+  },
+  {
+   "tag": "p",
+   "text": "This costs nothing, needs no decoration, and does the work a gradient or a glow is usually hired to do. Set a two-tone headline at 500, one step under the 600 ceiling in §5: the colour break already does the work that extra weight would."
+  },
+  {
+   "tag": "code",
+   "text": "500"
+  },
+  {
+   "tag": "code",
+   "text": "600"
+  },
+  {
+   "tag": "h2",
+   "text": "3. Colour system"
+  },
+  {
+   "tag": "p",
+   "text": "The palette is a dark layered system plus a syntax theme. Give the background depth through layered near-blacks, not through shadows. Every value below is exact."
+  },
+  {
+   "tag": "pre",
+   "text": "Dark (primary design)\n  bg-base        #0A0B0D   canvas: the deepest layer\n  bg-surface     #101216   raised surfaces (code blocks, cards-that-arent-cards)\n  bg-elevated    #16181D   nav on scroll, popovers, the highest layer\n  border-subtle  #1E2127   hairlines between sections and rows\n  border-strong  #2A2E37   focused inputs, active tabs, emphasised dividers\n  text-primary   #E6E8EB   headings and primary copy\n  text-secondary #9BA1AC   body copy, descriptions\n  text-tertiary  #7B818B   captions, metadata, inactive\n  text-disabled  #454B54   disabled, placeholder\n\nSyntax palette (the ONLY accent colours, used in code AND UI)\n  syntax-keyword  #C792EA   keywords, primary action accent\n  syntax-string   #C3E88D   strings, success state\n  syntax-func     #82AAFF   functions, links\n  syntax-number   #F78C6C   numbers, warnings\n  syntax-comment  #7C8494   comments (4.99:1 on bg-surface)\n  syntax-const    #FFCB6B   constants, highlights\n  syntax-error    #F07178   errors, destructive"
+  },
+  {
+   "tag": "code",
+   "text": "Dark (primary design)\n  bg-base        #0A0B0D   canvas: the deepest layer\n  bg-surface     #101216   raised surfaces (code blocks, cards-that-arent-cards)\n  bg-elevated    #16181D   nav on scroll, popovers, the highest layer\n  border-subtle  #1E2127   hairlines between sections and rows\n  border-strong  #2A2E37   focused inputs, active tabs, emphasised dividers\n  text-primary   #E6E8EB   headings and primary copy\n  text-secondary #9BA1AC   body copy, descriptions\n  text-tertiary  #7B818B   captions, metadata, inactive\n  text-disabled  #454B54   disabled, placeholder\n\nSyntax palette (the ONLY accent colours, used in code AND UI)\n  syntax-keyword  #C792EA   keywords, primary action accent\n  syntax-string   #C3E88D   strings, success state\n  syntax-func     #82AAFF   functions, links\n  syntax-number   #F78C6C   numbers, warnings\n  syntax-comment  #7C8494   comments (4.99:1 on bg-surface)\n  syntax-const    #FFCB6B   constants, highlights\n  syntax-error    #F07178   errors, destructive"
+  },
+  {
+   "tag": "p",
+   "text": "Hard rules:"
+  },
+  {
+   "tag": "li",
+   "text": "Depth comes from layers, not shadows. bg-base → bg-surface → bg-elevated are three near-blacks ~6px apart in lightness. A raised element is lighter than its parent, edged with a border-subtle hairline. Do not add shadow-lg."
+  },
+  {
+   "tag": "code",
+   "text": "bg-base"
+  },
+  {
+   "tag": "code",
+   "text": "bg-surface"
+  },
+  {
+   "tag": "code",
+   "text": "bg-elevated"
+  },
+  {
+   "tag": "code",
+   "text": "~6px"
+  },
+  {
+   "tag": "code",
+   "text": "border-subtle"
+  },
+  {
+   "tag": "code",
+   "text": "shadow-lg"
+  },
+  {
+   "tag": "li",
+   "text": "The syntax palette is the entire accent system. The purple used for keywords in the code block is the same purple on the primary button. There is no separate brand colour invented outside the theme. This coherence is the whole point."
+  },
+  {
+   "tag": "li",
+   "text": "Never `#000000` and never `#FFFFFF` for large surfaces. Pure black on pure white vibrates and reads as unstyled; the canvas is #0A0B0D, text is #E6E8EB."
+  },
+  {
+   "tag": "code",
+   "text": "#0A0B0D"
+  },
+  {
+   "tag": "code",
+   "text": "#E6E8EB"
+  },
+  {
+   "tag": "li",
+   "text": "One accent leads. Pick one syntax colour (usually syntax-keyword or syntax-func) as the primary UI accent. It carries links, the active tab, focus rings, and the one marked row in a figure. The others appear only inside actual code and status indicators."
+  },
+  {
+   "tag": "code",
+   "text": "syntax-keyword"
+  },
+  {
+   "tag": "code",
+   "text": "syntax-func"
+  },
+  {
+   "tag": "li",
+   "text": "The solid primary button is light, not accent-filled. bg-[#E6E8EB] with text-[#0A0B0D]: text-primary inverted onto the canvas colour. A large accent-filled rectangle is the loudest thing on a dark page, and once it exists the same colour can no longer do quiet work in links and figures without the page looking like it has two competing signals. Keeping the accent off the button is what lets it stay meaningful everywhere else. Secondary actions are a hairline border with text-primary."
+  },
+  {
+   "tag": "code",
+   "text": "bg-[#E6E8EB]"
+  },
+  {
+   "tag": "code",
+   "text": "text-[#0A0B0D]"
+  },
+  {
+   "tag": "code",
+   "text": "text-primary"
+  },
+  {
+   "tag": "li",
+   "text": "No gradients except one permitted use: a barely-visible radial <2% opacity behind the hero code block to lift it off the canvas. No purple-to-cyan anything."
+  },
+  {
+   "tag": "code",
+   "text": "<2%"
+  },
+  {
+   "tag": "h2",
+   "text": "4. Monospace: when it is right and when it is a mistake"
+  },
+  {
+   "tag": "p",
+   "text": "Monospace is a material, not a decoration. Using it everywhere is the single loudest \"fake developer page\" signal."
+  },
+  {
+   "tag": "p",
+   "text": "Use monospace for:"
+  },
+  {
+   "tag": "li",
+   "text": "Code, obviously: every code block, inline code, snippet, config."
+  },
+  {
+   "tag": "code",
+   "text": "code"
+  },
+  {
+   "tag": "li",
+   "text": "Terminal commands and their output."
+  },
+  {
+   "tag": "li",
+   "text": "Data that is literally code-adjacent: version numbers, commit hashes, file paths, package names, environment variables, key bindings, HTTP status codes."
+  },
+  {
+   "tag": "li",
+   "text": "Small technical labels where the tabular, fixed-width rhythm carries meaning (a latency figure, a byte size, a port number)."
+  },
+  {
+   "tag": "p",
+   "text": "Never use monospace for:"
+  },
+  {
+   "tag": "li",
+   "text": "Body copy, feature descriptions, paragraphs. Monospace at reading length is slow and exhausting; it screams costume."
+  },
+  {
+   "tag": "li",
+   "text": "Headlines and hero claims. A mono H1 is a cliché and reads as low-effort."
+  },
+  {
+   "tag": "li",
+   "text": "Buttons, nav links, marketing sentences."
+  },
+  {
+   "tag": "p",
+   "text": "The discipline: monospace marks something the reader could type or that the machine produced. If a human wrote it as prose, it is set in the sans UI face."
+  },
+  {
+   "tag": "h2",
+   "text": "5. Type scale"
+  },
+  {
+   "tag": "p",
+   "text": "Two families: a sans UI face for everything human-written and a mono code face for everything machine-adjacent. Never a third."
+  },
+  {
+   "tag": "table",
+   "text": "Token\tDesktop\tMobile\tFamily\tWeight\tLeading\tUse\nh1\tclamp(36px, 5vw, 60px)\t32px\tsans\t600\t1.05\tHero claim\nh2\tclamp(26px, 3vw, 38px)\t24px\tsans\t600\t1.15\tSection headlines\nh3\t20px\t18px\tsans\t500\t1.3\tFeature titles\nbody\t16px\t15px\tsans\t400\t1.6\tDescriptions, paragraphs\nsmall\t14px\t14px\tsans\t400\t1.5\tCaptions, meta labels\ncode\t14px\t13px\tmono\t400\t1.6\tCode blocks, snippets\ncode-sm\t13px\t12px\tmono\t400\t1.5\tInline code, install commands, badges"
+  },
+  {
+   "tag": "code",
+   "text": "h1"
+  },
+  {
+   "tag": "code",
+   "text": "clamp(36px, 5vw, 60px)"
+  },
+  {
+   "tag": "code",
+   "text": "32px"
+  },
+  {
+   "tag": "code",
+   "text": "1.05"
+  },
+  {
+   "tag": "code",
+   "text": "h2"
+  },
+  {
+   "tag": "code",
+   "text": "clamp(26px, 3vw, 38px)"
+  },
+  {
+   "tag": "code",
+   "text": "24px"
+  },
+  {
+   "tag": "code",
+   "text": "1.15"
+  },
+  {
+   "tag": "code",
+   "text": "h3"
+  },
+  {
+   "tag": "code",
+   "text": "20px"
+  },
+  {
+   "tag": "code",
+   "text": "18px"
+  },
+  {
+   "tag": "code",
+   "text": "1.3"
+  },
+  {
+   "tag": "code",
+   "text": "body"
+  },
+  {
+   "tag": "code",
+   "text": "16px"
+  },
+  {
+   "tag": "code",
+   "text": "15px"
+  },
+  {
+   "tag": "code",
+   "text": "1.6"
+  },
+  {
+   "tag": "code",
+   "text": "small"
+  },
+  {
+   "tag": "code",
+   "text": "14px"
+  },
+  {
+   "tag": "code",
+   "text": "14px"
+  },
+  {
+   "tag": "code",
+   "text": "1.5"
+  },
+  {
+   "tag": "code",
+   "text": "code"
+  },
+  {
+   "tag": "code",
+   "text": "14px"
+  },
+  {
+   "tag": "code",
+   "text": "13px"
+  },
+  {
+   "tag": "code",
+   "text": "1.6"
+  },
+  {
+   "tag": "code",
+   "text": "code-sm"
+  },
+  {
+   "tag": "code",
+   "text": "13px"
+  },
+  {
+   "tag": "code",
+   "text": "12px"
+  },
+  {
+   "tag": "code",
+   "text": "1.5"
+  },
+  {
+   "tag": "p",
+   "text": "Hard rules:"
+  },
+  {
+   "tag": "li",
+   "text": "Sans face: Inter, Geist, or IBM Plex Sans. Mono face: JetBrains Mono, Geist Mono, IBM Plex Mono, or Berkeley Mono. Pick one of each; never more."
+  },
+  {
+   "tag": "li",
+   "text": "Headlines are `font-semibold` (600) max. Developer aesthetics are precise, not loud. No font-extrabold display type."
+  },
+  {
+   "tag": "code",
+   "text": "font-extrabold"
+  },
+  {
+   "tag": "li",
+   "text": "Code uses a font with real ligatures off by default. Enable ligatures only if the demo audience expects them; many developers disable them, so do not rely on them for meaning."
+  },
+  {
+   "tag": "li",
+   "text": "Line-height for code is `1.6` so wrapped tokens and line numbers stay legible. Never set code at leading-tight. Dense code needs vertical air."
+  },
+  {
+   "tag": "code",
+   "text": "leading-tight"
+  },
+  {
+   "tag": "li",
+   "text": "Body copy caps at 70 characters (max-w-[70ch]); code blocks are as wide as the code demands, with horizontal scroll rather than reflow (see §6)."
+  },
+  {
+   "tag": "code",
+   "text": "max-w-[70ch]"
+  },
+  {
+   "tag": "h2",
+   "text": "6. Code blocks as the hero"
+  },
+  {
+   "tag": "p",
+   "text": "The code block is the most important element in this style. Get it right and the page is credible; get it wrong and nothing else saves it."
+  },
+  {
+   "tag": "p",
+   "text": "Framing and chrome:"
+  },
+  {
+   "tag": "li",
+   "text": "Wrap in bg-surface with a 1px border-subtle and rounded-lg (8px). No drop shadow. The border and the lighter surface provide separation."
+  },
+  {
+   "tag": "code",
+   "text": "bg-surface"
+  },
+  {
+   "tag": "code",
+   "text": "1px border-subtle"
+  },
+  {
+   "tag": "code",
+   "text": "rounded-lg"
+  },
+  {
+   "tag": "code",
+   "text": "8px"
+  },
+  {
+   "tag": "li",
+   "text": "A slim top chrome bar (36–40px) with either three window dots or, better, a filename tab (utils.ts) and a language label in code-sm text-tertiary. Prefer the filename tab; window dots are a cliché unless you are literally showing a terminal."
+  },
+  {
+   "tag": "code",
+   "text": "36–40px"
+  },
+  {
+   "tag": "code",
+   "text": "utils.ts"
+  },
+  {
+   "tag": "code",
+   "text": "code-sm text-tertiary"
+  },
+  {
+   "tag": "li",
+   "text": "A copy button top-right: an icon that swaps to a check on click, text-tertiary hover text-secondary. This is non-negotiable. A code block a developer cannot copy is broken."
+  },
+  {
+   "tag": "code",
+   "text": "text-tertiary"
+  },
+  {
+   "tag": "code",
+   "text": "text-secondary"
+  },
+  {
+   "tag": "li",
+   "text": "Line numbers in text-disabled, right-aligned in a pr-4 gutter, non-selectable (select-none) so copying grabs only the code."
+  },
+  {
+   "tag": "code",
+   "text": "text-disabled"
+  },
+  {
+   "tag": "code",
+   "text": "pr-4"
+  },
+  {
+   "tag": "code",
+   "text": "select-none"
+  },
+  {
+   "tag": "p",
+   "text": "Syntax highlighting:"
+  },
+  {
+   "tag": "li",
+   "text": "Real highlighting with the §3 syntax palette. Use Shiki or a highlighter at build time, not a runtime regex that mis-colours. Keywords syntax-keyword, strings syntax-string, functions syntax-func, comments syntax-comment, numbers syntax-number."
+  },
+  {
+   "tag": "code",
+   "text": "syntax-keyword"
+  },
+  {
+   "tag": "code",
+   "text": "syntax-string"
+  },
+  {
+   "tag": "code",
+   "text": "syntax-func"
+  },
+  {
+   "tag": "code",
+   "text": "syntax-comment"
+  },
+  {
+   "tag": "code",
+   "text": "syntax-number"
+  },
+  {
+   "tag": "li",
+   "text": "Never fake highlighting by hand-colouring random words. A developer spots incorrect tokenisation instantly."
+  },
+  {
+   "tag": "p",
+   "text": "What the code must actually do:"
+  },
+  {
+   "tag": "li",
+   "text": "It must compile and demonstrate the product's real API. Show the three lines that import the library, call its main function, and log a result. That is the actual developer experience, not pseudocode."
+  },
+  {
+   "tag": "li",
+   "text": "8–16 lines in the hero. Enough to show real usage, short enough to read at a glance. A 40-line hero code block is a wall; a 3-line one is a toy."
+  },
+  {
+   "tag": "li",
+   "text": "Size the code to its frame, never the other way round. Measure the longest line: JetBrains Mono at 13px is about 7.8px a character, so a 7-of-12 column at 1280 holds roughly 69 characters. Reformat the code (break the argument list, shorten a name) until it fits; a hero that scrolls or clips its first impression has failed. Side-by-side diffs need 12.5px and a narrow gutter, or a wider container."
+  },
+  {
+   "tag": "code",
+   "text": "13px"
+  },
+  {
+   "tag": "code",
+   "text": "7.8px"
+  },
+  {
+   "tag": "code",
+   "text": "12.5px"
+  },
+  {
+   "tag": "li",
+   "text": "Every figure and every code sample on the page agrees. The report lists the steps the code defines, the migration's \"after\" is the hero's file, the numbers in the benchmark table are the ones drawn in the figure. Developers cross-check."
+  },
+  {
+   "tag": "li",
+   "text": "Include one comment that adds insight (// streams tokens as they arrive), not a comment that narrates the obvious (// import the library)."
+  },
+  {
+   "tag": "code",
+   "text": "// streams tokens as they arrive"
+  },
+  {
+   "tag": "code",
+   "text": "// import the library"
+  },
+  {
+   "tag": "li",
+   "text": "If highlighting a changed line, use a border-l-2 border-syntax-func and a bg-syntax-func/5 row tint. Never a bright full-width highlight."
+  },
+  {
+   "tag": "code",
+   "text": "border-l-2 border-syntax-func"
+  },
+  {
+   "tag": "code",
+   "text": "bg-syntax-func/5"
+  },
+  {
+   "tag": "h2",
+   "text": "7. Terminal and command-line motifs"
+  },
+  {
+   "tag": "p",
+   "text": "A terminal block is credible only if it behaves like a terminal."
+  },
+  {
+   "tag": "li",
+   "text": "A real prompt glyph: use $ for shell, > for a REPL, or a styled user@host in text-tertiary, followed by the command in text-primary mono."
+  },
+  {
+   "tag": "code",
+   "text": "$"
+  },
+  {
+   "tag": "code",
+   "text": ">"
+  },
+  {
+   "tag": "code",
+   "text": "user@host"
+  },
+  {
+   "tag": "code",
+   "text": "text-tertiary"
+  },
+  {
+   "tag": "code",
+   "text": "text-primary"
+  },
+  {
+   "tag": "li",
+   "text": "Distinguish input from output. The typed command is text-primary; the output is text-secondary; success lines may take syntax-string, errors syntax-error. Never colour the whole block one flat green. That is a Hollywood terminal, not a real one."
+  },
+  {
+   "tag": "code",
+   "text": "text-primary"
+  },
+  {
+   "tag": "code",
+   "text": "text-secondary"
+  },
+  {
+   "tag": "code",
+   "text": "syntax-string"
+  },
+  {
+   "tag": "code",
+   "text": "syntax-error"
+  },
+  {
+   "tag": "li",
+   "text": "Do not animate a fake typing effect that loops. A one-time type-on when the block enters the viewport is acceptable; an infinite typing loop is a toy."
+  },
+  {
+   "tag": "li",
+   "text": "Keep it accurate: real flags, real output shapes, a real exit. If you show npm install output, show the plausible resolved/added summary, not invented ASCII art."
+  },
+  {
+   "tag": "code",
+   "text": "npm install"
+  },
+  {
+   "tag": "h2",
+   "text": "8. The install-command block"
+  },
+  {
+   "tag": "p",
+   "text": "The single most-copied element on a developer page. It deserves a dedicated pattern."
+  },
+  {
+   "tag": "pre",
+   "text": "<div className=\"flex items-center gap-3 rounded-lg border border-[#1E2127] bg-[#101216] px-4 py-3 font-mono text-[13px]\">\n  <span className=\"select-none text-[#7B818B]\">$</span>\n  <code className=\"text-[#E6E8EB]\">npm install your-tool</code>\n  <button\n    aria-label=\"Copy install command\"\n    className=\"ml-auto text-[#7B818B] transition-colors hover:text-[#9BA1AC]\"\n  >\n    {/* copy icon → check on click */}\n  </button>\n</div>"
+  },
+  {
+   "tag": "code",
+   "text": "<div className=\"flex items-center gap-3 rounded-lg border border-[#1E2127] bg-[#101216] px-4 py-3 font-mono text-[13px]\">\n  <span className=\"select-none text-[#7B818B]\">$</span>\n  <code className=\"text-[#E6E8EB]\">npm install your-tool</code>\n  <button\n    aria-label=\"Copy install command\"\n    className=\"ml-auto text-[#7B818B] transition-colors hover:text-[#9BA1AC]\"\n  >\n    {/* copy icon → check on click */}\n  </button>\n</div>"
+  },
+  {
+   "tag": "li",
+   "text": "One line, one command. The reader should copy it without reading past the end."
+  },
+  {
+   "tag": "li",
+   "text": "Offer a package-manager toggle (npm / pnpm / yarn / bun) as small tabs above the block if relevant, but default to the most common and keep it collapsed simple."
+  },
+  {
+   "tag": "code",
+   "text": "npm"
+  },
+  {
+   "tag": "code",
+   "text": "pnpm"
+  },
+  {
+   "tag": "code",
+   "text": "yarn"
+  },
+  {
+   "tag": "code",
+   "text": "bun"
+  },
+  {
+   "tag": "li",
+   "text": "The $ is select-none so a copy grabs the command only."
+  },
+  {
+   "tag": "code",
+   "text": "$"
+  },
+  {
+   "tag": "code",
+   "text": "select-none"
+  },
+  {
+   "tag": "li",
+   "text": "Confirm the copy visibly (icon swap + optional Copied tooltip). No toast library needed."
+  },
+  {
+   "tag": "code",
+   "text": "Copied"
+  },
+  {
+   "tag": "h2",
+   "text": "9. Feature sections: dense, not airy"
+  },
+  {
+   "tag": "p",
+   "text": "Developer features are proven with specifics, not adjectives."
+  },
+  {
+   "tag": "li",
+   "text": "Prefer vertical rules to boxed cards. Three columns separated by md:border-l border-subtle with md:pl-10 read as one continuous idea divided into parts. Three bordered rectangles read as three unrelated things a template put in a row. Use a boxed grid only when the cells genuinely are independent."
+  },
+  {
+   "tag": "code",
+   "text": "md:border-l border-subtle"
+  },
+  {
+   "tag": "code",
+   "text": "md:pl-10"
+  },
+  {
+   "tag": "li",
+   "text": "When a grid is right, keep it tight (grid md:grid-cols-2 lg:grid-cols-3, gap-px on a border-subtle background so the hairlines form the grid). Each cell: a small monochrome icon (stroke, text-secondary, not a filled coloured tile), an h3 title, one body line, and, as the key move, a one-line code or config sample in code-sm."
+  },
+  {
+   "tag": "code",
+   "text": "grid md:grid-cols-2 lg:grid-cols-3"
+  },
+  {
+   "tag": "code",
+   "text": "gap-px"
+  },
+  {
+   "tag": "code",
+   "text": "border-subtle"
+  },
+  {
+   "tag": "code",
+   "text": "text-secondary"
+  },
+  {
+   "tag": "code",
+   "text": "h3"
+  },
+  {
+   "tag": "code",
+   "text": "body"
+  },
+  {
+   "tag": "code",
+   "text": "code-sm"
+  },
+  {
+   "tag": "li",
+   "text": "A definition list beats a card grid for evidence. Term left, explanation and a one-line code sample right, rows separated by hairlines. It is denser, it is scannable, and it is a shape a marketing template never produces."
+  },
+  {
+   "tag": "li",
+   "text": "Every feature claim carries evidence. \"Type-safe\" is worthless; a two-line snippet showing the inferred type in a comment is proof."
+  },
+  {
+   "tag": "li",
+   "text": "Numbers get real treatment. A benchmark is a value in h2 sans with a small text-tertiary unit and a source note. Put comparative numbers in a real <table> with hairline rows, not in three glowing stat cards."
+  },
+  {
+   "tag": "code",
+   "text": "h2"
+  },
+  {
+   "tag": "code",
+   "text": "small text-tertiary"
+  },
+  {
+   "tag": "code",
+   "text": "<table>"
+  },
+  {
+   "tag": "li",
+   "text": "Density target: a feature section should let a developer evaluate the tool in one scroll. If it takes six full viewports to list six features, it is too airy."
+  },
+  {
+   "tag": "h2",
+   "text": "10. Borders and elevation in a dark UI"
+  },
+  {
+   "tag": "p",
+   "text": "This is where most dark pages fail. Shadows are a light-UI device; they are nearly invisible on #0A0B0D and, when made visible, look like grime."
+  },
+  {
+   "tag": "code",
+   "text": "#0A0B0D"
+  },
+  {
+   "tag": "li",
+   "text": "Separation comes from three things: a lighter surface layer, a hairline border, and negative space. In that order. Reach for a border before a shadow every time."
+  },
+  {
+   "tag": "li",
+   "text": "Hairlines are `1px` at `border-subtle` (`#1E2127`). They separate sections, table rows, card edges, and the nav. A hairline is the workhorse of dark UI depth."
+  },
+  {
+   "tag": "li",
+   "text": "Elevation = lightness, not shadow. A popover or dropdown is bg-elevated (#16181D), one step lighter than the surface behind it, with a border-strong edge. That lightness difference is the elevation cue."
+  },
+  {
+   "tag": "code",
+   "text": "bg-elevated"
+  },
+  {
+   "tag": "code",
+   "text": "#16181D"
+  },
+  {
+   "tag": "code",
+   "text": "border-strong"
+  },
+  {
+   "tag": "li",
+   "text": "If you must suggest a raised code block, a single inset top highlight (border-t border-white/[0.04]) reads as a subtle bevel far better than a drop shadow. Use sparingly."
+  },
+  {
+   "tag": "code",
+   "text": "border-t border-white/[0.04]"
+  },
+  {
+   "tag": "li",
+   "text": "The one permitted glow: a 1px accent ring (ring-1 ring-syntax-func/40) on a focused input or an active tab. That is a focus cue, not decoration, and it is the only place a syntax colour touches a border."
+  },
+  {
+   "tag": "code",
+   "text": "1px"
+  },
+  {
+   "tag": "code",
+   "text": "ring-1 ring-syntax-func/40"
+  },
+  {
+   "tag": "h3",
+   "text": "10.1 The double border"
+  },
+  {
+   "tag": "p",
+   "text": "Give the page exactly one structural motif and repeat it: an outer frame holding an inner surface, with a hairline on both and a 4px gap between them."
+  },
+  {
+   "tag": "code",
+   "text": "4px"
+  },
+  {
+   "tag": "pre",
+   "text": "<div class=\"rounded-[16px] border border-[#1E2127] bg-[#0D0E11] p-1\">\n  <div class=\"rounded-[12px] border border-[#1E2127] bg-[#101216] overflow-hidden\">\n    <!-- code block, terminal, table, diff -->\n  </div>\n</div>"
+  },
+  {
+   "tag": "code",
+   "text": "<div class=\"rounded-[16px] border border-[#1E2127] bg-[#0D0E11] p-1\">\n  <div class=\"rounded-[12px] border border-[#1E2127] bg-[#101216] overflow-hidden\">\n    <!-- code block, terminal, table, diff -->\n  </div>\n</div>"
+  },
+  {
+   "tag": "li",
+   "text": "Radii must be concentric: `inner = outer − gap`. 16 − 4 = 12. Eyeballing this produces a visible wobble in the corner where the two arcs disagree. The scale for this style is 16 outer frame, 12 inner surface, 10 nested panel, 8 buttons and inputs, 6 tabs and chips, 2 inline code."
+  },
+  {
+   "tag": "code",
+   "text": "16 − 4 = 12"
+  },
+  {
+   "tag": "code",
+   "text": "16"
+  },
+  {
+   "tag": "code",
+   "text": "12"
+  },
+  {
+   "tag": "code",
+   "text": "10"
+  },
+  {
+   "tag": "code",
+   "text": "8"
+  },
+  {
+   "tag": "code",
+   "text": "6"
+  },
+  {
+   "tag": "code",
+   "text": "2"
+  },
+  {
+   "tag": "li",
+   "text": "The frame is not a card. It wraps the things a developer looks into: the editor, the terminal, the diff, the benchmark table. Prose never gets a frame."
+  },
+  {
+   "tag": "li",
+   "text": "Every frame on the page uses the same pair. Two different frame treatments read as two different sites."
+  },
+  {
+   "tag": "h3",
+   "text": "10.2 Fade a surface out, do not cut it off"
+  },
+  {
+   "tag": "p",
+   "text": "A tall code block or product surface that ends mid-content should mask out, not stop at a hard edge:"
+  },
+  {
+   "tag": "pre",
+   "text": "mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);"
+  },
+  {
+   "tag": "code",
+   "text": "mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);"
+  },
+  {
+   "tag": "p",
+   "text": "This is mask-image, not background-image: no gradient is painted, so it does not violate the no-gradients rule, and it works identically on any background. It signals \"there is more of this\" without a fake scrollbar or a \"see more\" button."
+  },
+  {
+   "tag": "code",
+   "text": "mask-image"
+  },
+  {
+   "tag": "code",
+   "text": "background-image"
+  },
+  {
+   "tag": "h2",
+   "text": "11. Motion"
+  },
+  {
+   "tag": "p",
+   "text": "Motion is precise and functional, matching the aesthetic of a well-built tool."
+  },
+  {
+   "tag": "li",
+   "text": "Fade + short rise on view, once: opacity 0 → 1, y: 12px → 0, 400ms, ease-out. Never a dramatic slide."
+  },
+  {
+   "tag": "code",
+   "text": "opacity 0 → 1"
+  },
+  {
+   "tag": "code",
+   "text": "y: 12px → 0"
+  },
+  {
+   "tag": "code",
+   "text": "400ms"
+  },
+  {
+   "tag": "li",
+   "text": "Copy-button feedback: instant icon swap to a check, 150ms. This is the most important interaction on the page, so make it crisp."
+  },
+  {
+   "tag": "code",
+   "text": "150ms"
+  },
+  {
+   "tag": "li",
+   "text": "Type-on for a terminal or code block: acceptable once when it enters the viewport, at a realistic speed (~30ms per token, not per character-with-sound). Never looping."
+  },
+  {
+   "tag": "code",
+   "text": "~30ms"
+  },
+  {
+   "tag": "li",
+   "text": "Tab / package-manager switches: cross-fade the code content 150ms, no layout jump. Reserve the block height so switching tabs does not shift the page."
+  },
+  {
+   "tag": "code",
+   "text": "150ms"
+  },
+  {
+   "tag": "table",
+   "text": "Interaction\tDuration\tEasing\nFade-in on view\t400ms\tcubic-bezier(0.16, 1, 0.3, 1)\nCopy feedback\t150ms\tlinear\nTab cross-fade\t150ms\tease-out\nNav border on scroll\t200ms\tlinear"
+  },
+  {
+   "tag": "code",
+   "text": "400ms"
+  },
+  {
+   "tag": "code",
+   "text": "cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  {
+   "tag": "code",
+   "text": "150ms"
+  },
+  {
+   "tag": "code",
+   "text": "linear"
+  },
+  {
+   "tag": "code",
+   "text": "150ms"
+  },
+  {
+   "tag": "code",
+   "text": "ease-out"
+  },
+  {
+   "tag": "code",
+   "text": "200ms"
+  },
+  {
+   "tag": "code",
+   "text": "linear"
+  },
+  {
+   "tag": "p",
+   "text": "Never: glowing pulsing buttons, aurora/mesh backgrounds, floating particles, a looping fake terminal, gradient shimmer sweeping across text, count-up benchmark numbers, parallax on the hero code block, or a cursor trail. A developer tool that sparkles reads as unserious."
+  },
+  {
+   "tag": "h2",
+   "text": "12. Imagery and media"
+  },
+  {
+   "tag": "li",
+   "text": "The primary \"image\" is code, rendered as real highlighted text, not a screenshot of code. Selectable, copyable, crisp at every DPI. A PNG of a code editor is the amateur move."
+  },
+  {
+   "tag": "li",
+   "text": "If you show the product UI, show a real, dark, uncluttered screenshot or an actual embedded component, never a fabricated dashboard mockup with fake charts, and never a light-mode screenshot on a dark page."
+  },
+  {
+   "tag": "li",
+   "text": "No 3D-tilted browser frames, no floating device mockups at an angle. If a screenshot is needed, it sits straight-on in a bg-surface frame with a hairline border, matching the code-block chrome."
+  },
+  {
+   "tag": "code",
+   "text": "bg-surface"
+  },
+  {
+   "tag": "li",
+   "text": "Diagrams (architecture, data flow) are line diagrams in text-secondary strokes on the canvas. No gradient-filled boxes, no drop shadows, no clip-art icons."
+  },
+  {
+   "tag": "code",
+   "text": "text-secondary"
+  },
+  {
+   "tag": "h3",
+   "text": "12.1 Draw figures in the character cell"
+  },
+  {
+   "tag": "p",
+   "text": "The strongest figure in this style is not an illustration of the system, it is the system's own output: a <pre> whose columns are the tool's own fields, with the quantities drawn to scale beside them."
+  },
+  {
+   "tag": "code",
+   "text": "<pre>"
+  },
+  {
+   "tag": "p",
+   "text": "Draw the quantity as a 1px rule, not as block glyphs. █▉▊▋ looks like the obvious answer and is a trap: every partial cell has a different cap, the joins notch, and at any real line-height the run stacks into a chunky rectangle. It reads as a rendering artefact rather than as a chart. Use a hairline in a track measured in ch, which keeps the bar on the same character grid as the text without going through the font at all."
+  },
+  {
+   "tag": "code",
+   "text": "█▉▊▋"
+  },
+  {
+   "tag": "code",
+   "text": "ch"
+  },
+  {
+   "tag": "pre",
+   "text": "<span style=\"display:inline-block;width:12ch;vertical-align:middle\">\n  <span style=\"display:block;width:64%;height:1px;background:#6E7681\"></span>\n</span>"
+  },
+  {
+   "tag": "code",
+   "text": "<span style=\"display:inline-block;width:12ch;vertical-align:middle\">\n  <span style=\"display:block;width:64%;height:1px;background:#6E7681\"></span>\n</span>"
+  },
+  {
+   "tag": "pre",
+   "text": "OFFSET     EXTENT         SEGMENT   STATE\n0x000200   ___________    seg.0000  sealed\n0x04a180   _______        seg.0001  sealed\n0x0c9a80   __             seg.0004  open      <- accent, 1px, syntax-func"
+  },
+  {
+   "tag": "code",
+   "text": "OFFSET     EXTENT         SEGMENT   STATE\n0x000200   ___________    seg.0000  sealed\n0x04a180   _______        seg.0001  sealed\n0x0c9a80   __             seg.0004  open      <- accent, 1px, syntax-func"
+  },
+  {
+   "tag": "li",
+   "text": "Compute the width from the real value (v / max), with a small floor so a near-zero row still prints a mark. A figure with invented proportions is a drawing, and it will read as one."
+  },
+  {
+   "tag": "code",
+   "text": "v / max"
+  },
+  {
+   "tag": "li",
+   "text": "Colour by tier, not by category. Rules in a mid grey, labels in text-tertiary, and the accent on exactly the one row or marker that is the point."
+  },
+  {
+   "tag": "code",
+   "text": "text-tertiary"
+  },
+  {
+   "tag": "li",
+   "text": "Give sibling figures the same line count so their captions share a baseline. Pad with blank rows rather than letting one column run long, and set the container to a fixed height so the captions never drift apart."
+  },
+  {
+   "tag": "li",
+   "text": "Set the grid at 11px / 1.8. Tighter than that and the hairlines crowd; looser and the figure stops reading as one object."
+  },
+  {
+   "tag": "code",
+   "text": "11px / 1.8"
+  },
+  {
+   "tag": "li",
+   "text": "Reach for isometric line art only if the character cell genuinely cannot express the idea. Isometric cubes and stacked plates are the house style of several large developer-tool sites; using them makes the page look derivative even when it is well drawn."
+  },
+  {
+   "tag": "p",
+   "text": "Corner radius: follow the pair in §10.1. Never rounded-3xl on a technical surface, and never rounded-full on anything but an avatar or a status dot."
+  },
+  {
+   "tag": "code",
+   "text": "rounded-3xl"
+  },
+  {
+   "tag": "code",
+   "text": "rounded-full"
+  },
+  {
+   "tag": "h2",
+   "text": "13. Anti-patterns: what makes a page fail this style"
+  },
+  {
+   "tag": "p",
+   "text": "Each alone is enough to break the style. Most are agent defaults."
+  },
+  {
+   "tag": "p",
+   "text": "Colour and surface"
+  },
+  {
+   "tag": "li",
+   "text": "A glowing purple-to-cyan hero gradient (the single clearest \"fake dev page\" tell)."
+  },
+  {
+   "tag": "li",
+   "text": "Pure #000000 canvas or pure #FFFFFF surfaces: vibrating, unstyled contrast."
+  },
+  {
+   "tag": "code",
+   "text": "#000000"
+  },
+  {
+   "tag": "code",
+   "text": "#FFFFFF"
+  },
+  {
+   "tag": "li",
+   "text": "dark: variants bolted onto a light template instead of a dark-first design."
+  },
+  {
+   "tag": "code",
+   "text": "dark:"
+  },
+  {
+   "tag": "li",
+   "text": "Drop shadows for elevation on a dark canvas (invisible or grimy)."
+  },
+  {
+   "tag": "li",
+   "text": "A brand accent colour invented outside the syntax palette."
+  },
+  {
+   "tag": "li",
+   "text": "More than one leading accent; rainbow feature icons in coloured tiles."
+  },
+  {
+   "tag": "li",
+   "text": "Aurora, mesh, or animated-blob backgrounds behind the hero."
+  },
+  {
+   "tag": "li",
+   "text": "Neon glows pulsing on buttons or borders."
+  },
+  {
+   "tag": "p",
+   "text": "Code and terminal"
+  },
+  {
+   "tag": "li",
+   "text": "A hero \"code snippet\" that does not compile or demonstrates nothing real."
+  },
+  {
+   "tag": "li",
+   "text": "Pseudocode or lorem-ipsum-in-code instead of the actual API."
+  },
+  {
+   "tag": "li",
+   "text": "A screenshot PNG of code instead of real selectable, copyable text."
+  },
+  {
+   "tag": "li",
+   "text": "Hand-coloured fake syntax highlighting with wrong tokenisation."
+  },
+  {
+   "tag": "li",
+   "text": "A code block with no copy button."
+  },
+  {
+   "tag": "li",
+   "text": "A flat all-green Hollywood terminal with no input/output distinction."
+  },
+  {
+   "tag": "li",
+   "text": "An infinitely looping fake typing animation."
+  },
+  {
+   "tag": "li",
+   "text": "Line numbers that get selected and copied along with the code."
+  },
+  {
+   "tag": "li",
+   "text": "A 40-line wall of code in the hero, or a 3-line toy."
+  },
+  {
+   "tag": "p",
+   "text": "Typography"
+  },
+  {
+   "tag": "li",
+   "text": "Body copy, paragraphs, or descriptions set in monospace."
+  },
+  {
+   "tag": "li",
+   "text": "A monospace H1 / hero headline."
+  },
+  {
+   "tag": "li",
+   "text": "Buttons and nav links in monospace."
+  },
+  {
+   "tag": "li",
+   "text": "font-extrabold display headlines."
+  },
+  {
+   "tag": "code",
+   "text": "font-extrabold"
+  },
+  {
+   "tag": "li",
+   "text": "Code set at leading-tight with no vertical breathing room."
+  },
+  {
+   "tag": "code",
+   "text": "leading-tight"
+  },
+  {
+   "tag": "li",
+   "text": "Three or more type families."
+  },
+  {
+   "tag": "p",
+   "text": "Composition and content"
+  },
+  {
+   "tag": "li",
+   "text": "A hero screenshot of a dashboard nobody asked for."
+  },
+  {
+   "tag": "li",
+   "text": "Airy marketing hero: three words and a button in 90vh of emptiness."
+  },
+  {
+   "tag": "li",
+   "text": "Feature cards with pastel backgrounds and soft shadows."
+  },
+  {
+   "tag": "li",
+   "text": "A \"How it works\" 1-2-3 with circular step badges instead of real code."
+  },
+  {
+   "tag": "li",
+   "text": "Marketing-speak claims (\"supercharge\", \"seamless\", \"all-in-one\") with no code."
+  },
+  {
+   "tag": "li",
+   "text": "Benchmark numbers in three glowing stat cards instead of a real table."
+  },
+  {
+   "tag": "li",
+   "text": "A 3D-tilted browser mockup or floating device frame."
+  },
+  {
+   "tag": "li",
+   "text": "Fake company logos or invented testimonials without a name or repo."
+  },
+  {
+   "tag": "p",
+   "text": "Motion"
+  },
+  {
+   "tag": "li",
+   "text": "Count-up animations on benchmark numbers."
+  },
+  {
+   "tag": "li",
+   "text": "Gradient shimmer sweeping across the headline."
+  },
+  {
+   "tag": "li",
+   "text": "Parallax, particles, or a cursor trail on a tool that should feel fast."
+  },
+  {
+   "tag": "p",
+   "text": "Structure"
+  },
+  {
+   "tag": "li",
+   "text": "A corporate skeleton in dark paint: hero, stat strip, three-by-two card grid, two-up, table, footer, with a dark palette bolted on (§2.1)."
+  },
+  {
+   "tag": "li",
+   "text": "The same eyebrow-plus-h2-plus-paragraph header repeated at every section."
+  },
+  {
+   "tag": "code",
+   "text": "h2"
+  },
+  {
+   "tag": "li",
+   "text": "Centred section headers above asymmetric content."
+  },
+  {
+   "tag": "li",
+   "text": "Boxed cards where a vertical hairline rule would have done the same job (§9)."
+  },
+  {
+   "tag": "li",
+   "text": "Two different frame treatments on one page, or an inner radius that is not outer − gap (§10.1)."
+  },
+  {
+   "tag": "code",
+   "text": "outer − gap"
+  },
+  {
+   "tag": "li",
+   "text": "A surface that ends at a hard horizontal edge mid-content instead of masking out."
+  },
+  {
+   "tag": "li",
+   "text": "Isometric line-art figures, stacked plates, or floating cubes: the house style of several large developer-tool sites, and instantly recognisable as borrowed (§12.1)."
+  },
+  {
+   "tag": "li",
+   "text": "A bar or chart whose proportions were drawn rather than computed from the numbers beside it."
+  },
+  {
+   "tag": "li",
+   "text": "Bars built from block glyphs (█▉▊): notched joins, a different cap on every partial cell, and a chunky stacked mass. Draw a 1px rule in a ch-wide track instead (§12.1)."
+  },
+  {
+   "tag": "code",
+   "text": "█▉▊"
+  },
+  {
+   "tag": "code",
+   "text": "ch"
+  },
+  {
+   "tag": "h2",
+   "text": "14. Responsive behaviour: code on mobile is the hard problem"
+  },
+  {
+   "tag": "p",
+   "text": "Code blocks do not reflow, and forcing them to wrap destroys meaning. Solve this explicitly; do not hope."
+  },
+  {
+   "tag": "li",
+   "text": "Never reflow or soft-wrap code to fit narrow screens. Wrapped code changes indentation and reads as broken. Instead, the code block scrolls horizontally inside its frame (overflow-x-auto) with -webkit-overflow-scrolling: touch."
+  },
+  {
+   "tag": "code",
+   "text": "overflow-x-auto"
+  },
+  {
+   "tag": "code",
+   "text": "-webkit-overflow-scrolling: touch"
+  },
+  {
+   "tag": "li",
+   "text": "Drop code font size on mobile to 13px (code) / 12px (code-sm), one step down, no smaller, or it becomes unreadable."
+  },
+  {
+   "tag": "code",
+   "text": "13px"
+  },
+  {
+   "tag": "code",
+   "text": "code"
+  },
+  {
+   "tag": "code",
+   "text": "12px"
+  },
+  {
+   "tag": "code",
+   "text": "code-sm"
+  },
+  {
+   "tag": "li",
+   "text": "Show a scroll affordance: fade the frame's right edge out over 24px with a mask-image (§10.2), which hints that more code exists to the right. It paints no gradient, so §3's single permitted gradient stays the hero radial."
+  },
+  {
+   "tag": "code",
+   "text": "24px"
+  },
+  {
+   "tag": "code",
+   "text": "mask-image"
+  },
+  {
+   "tag": "li",
+   "text": "Line numbers stay but the gutter narrows to pr-2. Do not drop them; they anchor horizontal scrolling."
+  },
+  {
+   "tag": "code",
+   "text": "pr-2"
+  },
+  {
+   "tag": "li",
+   "text": "Consider collapsing long hero code to its most important 6–8 lines on mobile, with a \"show full\" affordance, rather than a giant scroll region."
+  },
+  {
+   "tag": "li",
+   "text": "The rest of the page: single column below md, feature grid collapses 3 → 2 → 1, section padding drops ~40%, install command stays one line and scrolls if needed."
+  },
+  {
+   "tag": "code",
+   "text": "md"
+  },
+  {
+   "tag": "code",
+   "text": "3 → 2 → 1"
+  },
+  {
+   "tag": "li",
+   "text": "Touch targets 44×44px minimum, especially the copy button."
+  },
+  {
+   "tag": "code",
+   "text": "44×44px"
+  },
+  {
+   "tag": "li",
+   "text": "Test at 375, 640, 768, 1024, 1280, 1536. Verify a real code sample horizontally scrolls cleanly at 375 without breaking the layout."
+  },
+  {
+   "tag": "h2",
+   "text": "15. Accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "Dark-mode contrast is the main risk. Verify every text tier against its background: text-secondary #9BA1AC on bg-base #0A0B0D is 7.58:1 (passes AAA); text-tertiary #7B818B is 5.02:1 on bg-base, 4.78:1 on bg-surface and 4.53:1 on bg-elevated, so it passes AA on every layer. (The common choice #6B7280 is only 4.07:1 on bg-base and 3.88:1 on bg-surface: it fails AA for normal text at any size.)"
+  },
+  {
+   "tag": "code",
+   "text": "text-secondary #9BA1AC"
+  },
+  {
+   "tag": "code",
+   "text": "bg-base #0A0B0D"
+  },
+  {
+   "tag": "code",
+   "text": "7.58:1"
+  },
+  {
+   "tag": "code",
+   "text": "text-tertiary #7B818B"
+  },
+  {
+   "tag": "code",
+   "text": "5.02:1"
+  },
+  {
+   "tag": "code",
+   "text": "bg-base"
+  },
+  {
+   "tag": "code",
+   "text": "4.78:1"
+  },
+  {
+   "tag": "code",
+   "text": "bg-surface"
+  },
+  {
+   "tag": "code",
+   "text": "4.53:1"
+  },
+  {
+   "tag": "code",
+   "text": "bg-elevated"
+  },
+  {
+   "tag": "code",
+   "text": "#6B7280"
+  },
+  {
+   "tag": "code",
+   "text": "4.07:1"
+  },
+  {
+   "tag": "code",
+   "text": "bg-base"
+  },
+  {
+   "tag": "code",
+   "text": "3.88:1"
+  },
+  {
+   "tag": "code",
+   "text": "bg-surface"
+  },
+  {
+   "tag": "li",
+   "text": "Syntax colours must clear 4.5:1 on `bg-surface`. Comments are the danger case: the popular #5C6370 is 3.10:1 and fails, which is why the palette uses #7C8494 (4.99:1). Lighten a failing comment rather than shipping unreadable code."
+  },
+  {
+   "tag": "code",
+   "text": "#5C6370"
+  },
+  {
+   "tag": "code",
+   "text": "3.10:1"
+  },
+  {
+   "tag": "code",
+   "text": "#7C8494"
+  },
+  {
+   "tag": "code",
+   "text": "4.99:1"
+  },
+  {
+   "tag": "li",
+   "text": "Line numbers are decorative. text-disabled #454B54 is 2.13:1 on bg-surface, acceptable only because the numbers are select-none and aria-hidden; never use that tier for anything a reader must read."
+  },
+  {
+   "tag": "code",
+   "text": "text-disabled #454B54"
+  },
+  {
+   "tag": "code",
+   "text": "2.13:1"
+  },
+  {
+   "tag": "code",
+   "text": "bg-surface"
+  },
+  {
+   "tag": "code",
+   "text": "select-none"
+  },
+  {
+   "tag": "code",
+   "text": "aria-hidden"
+  },
+  {
+   "tag": "li",
+   "text": "Never invert to pure-black-on-pure-white for light mode. A true inversion produces #FFFFFF glare and #000000 text that vibrates; re-derive light mode with #F7F8FA surfaces and #1A1C20 text, and re-pick syntax colours that pass on light."
+  },
+  {
+   "tag": "code",
+   "text": "#FFFFFF"
+  },
+  {
+   "tag": "code",
+   "text": "#000000"
+  },
+  {
+   "tag": "code",
+   "text": "#F7F8FA"
+  },
+  {
+   "tag": "code",
+   "text": "#1A1C20"
+  },
+  {
+   "tag": "li",
+   "text": "Code blocks are real <pre><code> with a lang attribute; the copy button has an aria-label; the copied state is announced (aria-live=\"polite\")."
+  },
+  {
+   "tag": "code",
+   "text": "<pre><code>"
+  },
+  {
+   "tag": "code",
+   "text": "lang"
+  },
+  {
+   "tag": "code",
+   "text": "aria-label"
+  },
+  {
+   "tag": "code",
+   "text": "aria-live=\"polite\""
+  },
+  {
+   "tag": "li",
+   "text": "Focus rings are visible: ring-2 ring-syntax-func offset 2px. Do not remove them on the dark canvas \"because they clash\"."
+  },
+  {
+   "tag": "code",
+   "text": "ring-2 ring-syntax-func"
+  },
+  {
+   "tag": "code",
+   "text": "2px"
+  },
+  {
+   "tag": "li",
+   "text": "Full prefers-reduced-motion: type-on becomes instant full text, fades become static, tab switches are immediate."
+  },
+  {
+   "tag": "code",
+   "text": "prefers-reduced-motion"
+  },
+  {
+   "tag": "li",
+   "text": "Do not convey status by syntax colour alone; pair syntax-error with an icon or the word error."
+  },
+  {
+   "tag": "code",
+   "text": "syntax-error"
+  },
+  {
+   "tag": "code",
+   "text": "error"
+  },
+  {
+   "tag": "h2",
+   "text": "16. Performance"
+  },
+  {
+   "tag": "li",
+   "text": "Highlight code at build time, not runtime. Shiki/Prism in the build; ship pre-highlighted HTML. A runtime highlighter blocks the main thread and re-tokenises on every render."
+  },
+  {
+   "tag": "li",
+   "text": "Budget: LCP < 2.0s, CLS < 0.05, JS < 150KB on the landing route. The hero is text (code), so LCP should be trivially fast. Do not sabotage it with a heavy above-the-fold animation library."
+  },
+  {
+   "tag": "li",
+   "text": "Subset both fonts. A mono + sans pair in the needed weights is < 120KB combined. font-display: swap with metric-matched fallbacks so the code block does not reflow on font load (which would shift every line number)."
+  },
+  {
+   "tag": "code",
+   "text": "< 120KB"
+  },
+  {
+   "tag": "code",
+   "text": "font-display: swap"
+  },
+  {
+   "tag": "li",
+   "text": "Reserve code-block height to prevent CLS when tabs switch or highlighting hydrates. Set an explicit min-height matching the rendered line count."
+  },
+  {
+   "tag": "code",
+   "text": "min-height"
+  },
+  {
+   "tag": "li",
+   "text": "Only animate transform and opacity; the type-on uses opacity/clip, not width."
+  },
+  {
+   "tag": "code",
+   "text": "transform"
+  },
+  {
+   "tag": "code",
+   "text": "opacity"
+  },
+  {
+   "tag": "code",
+   "text": "opacity"
+  },
+  {
+   "tag": "code",
+   "text": "clip"
+  },
+  {
+   "tag": "li",
+   "text": "Lazy-load below-the-fold sections and any embedded live demo (next/dynamic)."
+  },
+  {
+   "tag": "code",
+   "text": "next/dynamic"
+  },
+  {
+   "tag": "h2",
+   "text": "17. Implementation notes"
+  },
+  {
+   "tag": "p",
+   "text": "Tailwind v4 theme tokens:"
+  },
+  {
+   "tag": "pre",
+   "text": "@theme {\n  --color-bg-base:      #0A0B0D;\n  --color-bg-surface:   #101216;\n  --color-bg-elevated:  #16181D;\n  --color-border-subtle:#1E2127;\n  --color-border-strong:#2A2E37;\n  --color-text-primary: #E6E8EB;\n  --color-text-secondary:#9BA1AC;\n  --color-text-tertiary:#7B818B;\n\n  --color-kw:    #C792EA;\n  --color-str:   #C3E88D;\n  --color-fn:    #82AAFF;\n  --color-num:   #F78C6C;\n  --color-const: #FFCB6B;\n  --color-err:   #F07178;\n  --color-cmt:   #7C8494;\n\n  --font-sans: \"Inter\", system-ui, sans-serif;\n  --font-mono: \"JetBrains Mono\", ui-monospace, monospace;\n}"
+  },
+  {
+   "tag": "code",
+   "text": "@theme {\n  --color-bg-base:      #0A0B0D;\n  --color-bg-surface:   #101216;\n  --color-bg-elevated:  #16181D;\n  --color-border-subtle:#1E2127;\n  --color-border-strong:#2A2E37;\n  --color-text-primary: #E6E8EB;\n  --color-text-secondary:#9BA1AC;\n  --color-text-tertiary:#7B818B;\n\n  --color-kw:    #C792EA;\n  --color-str:   #C3E88D;\n  --color-fn:    #82AAFF;\n  --color-num:   #F78C6C;\n  --color-const: #FFCB6B;\n  --color-err:   #F07178;\n  --color-cmt:   #7C8494;\n\n  --font-sans: \"Inter\", system-ui, sans-serif;\n  --font-mono: \"JetBrains Mono\", ui-monospace, monospace;\n}"
+  },
+  {
+   "tag": "p",
+   "text": "Code-block shell with chrome, line numbers, and copy affordance:"
+  },
+  {
+   "tag": "pre",
+   "text": "<figure className=\"overflow-hidden rounded-lg border border-[#1E2127] bg-[#101216]\">\n  <figcaption className=\"flex items-center gap-2 border-b border-[#1E2127] px-4 py-2.5\">\n    <span className=\"font-mono text-[13px] text-[#9BA1AC]\">stream.ts</span>\n    <span className=\"ml-auto font-mono text-[12px] text-[#7B818B]\">TypeScript</span>\n    <button aria-label=\"Copy code\" className=\"text-[#7B818B] transition-colors hover:text-[#9BA1AC]\">\n      {/* copy → check */}\n    </button>\n  </figcaption>\n  <pre className=\"overflow-x-auto p-4 text-[14px] leading-[1.6]\">\n    <code className=\"font-mono\">\n      <span className=\"select-none pr-4 text-[#454B54]\">1</span>\n      <span className=\"text-[#C792EA]\">import</span>{\" \"}\n      <span className=\"text-[#E6E8EB]\">{\"{ stream }\"}</span>{\" \"}\n      <span className=\"text-[#C792EA]\">from</span>{\" \"}\n      <span className=\"text-[#C3E88D]\">\"your-tool\"</span>\n      {/* ...real, compiling usage */}\n    </code>\n  </pre>\n</figure>"
+  },
+  {
+   "tag": "code",
+   "text": "<figure className=\"overflow-hidden rounded-lg border border-[#1E2127] bg-[#101216]\">\n  <figcaption className=\"flex items-center gap-2 border-b border-[#1E2127] px-4 py-2.5\">\n    <span className=\"font-mono text-[13px] text-[#9BA1AC]\">stream.ts</span>\n    <span className=\"ml-auto font-mono text-[12px] text-[#7B818B]\">TypeScript</span>\n    <button aria-label=\"Copy code\" className=\"text-[#7B818B] transition-colors hover:text-[#9BA1AC]\">\n      {/* copy → check */}\n    </button>\n  </figcaption>\n  <pre className=\"overflow-x-auto p-4 text-[14px] leading-[1.6]\">\n    <code className=\"font-mono\">\n      <span className=\"select-none pr-4 text-[#454B54]\">1</span>\n      <span className=\"text-[#C792EA]\">import</span>{\" \"}\n      <span className=\"text-[#E6E8EB]\">{\"{ stream }\"}</span>{\" \"}\n      <span className=\"text-[#C792EA]\">from</span>{\" \"}\n      <span className=\"text-[#C3E88D]\">\"your-tool\"</span>\n      {/* ...real, compiling usage */}\n    </code>\n  </pre>\n</figure>"
+  },
+  {
+   "tag": "p",
+   "text": "Mobile horizontal-scroll affordance (a mask, so no gradient is painted):"
+  },
+  {
+   "tag": "pre",
+   "text": "<pre className=\"overflow-x-auto [mask-image:linear-gradient(to_left,transparent,#000_24px)] md:[mask-image:none]\">\n</pre>"
+  },
+  {
+   "tag": "code",
+   "text": "<pre className=\"overflow-x-auto [mask-image:linear-gradient(to_left,transparent,#000_24px)] md:[mask-image:none]\">\n</pre>"
+  },
+  {
+   "tag": "h2",
+   "text": "18. Pairs well with React Bits Pro (optional)"
+  },
+  {
+   "tag": "p",
+   "text": "You do not need React Bits Pro to use this skill. Build the code block, terminal, and install pattern from scratch if the project has nothing installed. If the @reactbits-pro and @reactbits-starter registries are configured, these accelerate the build without fighting the aesthetic:"
+  },
+  {
+   "tag": "code",
+   "text": "@reactbits-pro"
+  },
+  {
+   "tag": "code",
+   "text": "@reactbits-starter"
+  },
+  {
+   "tag": "li",
+   "text": "@reactbits-starter/code-block-tw: a syntax-highlighted block with copy affordance; restyle its chrome to the §6 filename-tab pattern and the §3 palette."
+  },
+  {
+   "tag": "code",
+   "text": "@reactbits-starter/code-block-tw"
+  },
+  {
+   "tag": "li",
+   "text": "@reactbits-starter/typewriter-tw: a one-time terminal type-on (§7). Disable looping and set a realistic per-token speed."
+  },
+  {
+   "tag": "code",
+   "text": "@reactbits-starter/typewriter-tw"
+  },
+  {
+   "tag": "li",
+   "text": "@reactbits-pro/hero-6, @reactbits-pro/features-4: dense, near-compliant dev-tool shells. Strip any gradient background and coloured icon tiles before use."
+  },
+  {
+   "tag": "code",
+   "text": "@reactbits-pro/hero-6"
+  },
+  {
+   "tag": "code",
+   "text": "@reactbits-pro/features-4"
+  },
+  {
+   "tag": "p",
+   "text": "Ignore this section entirely if the registries are not configured. Never add a dependency on them, and never let a pre-built block reintroduce a hero gradient, fake code, or monospace body copy."
+  },
+  {
+   "tag": "h2",
+   "text": "19. Self-verification loop"
+  },
+  {
+   "tag": "p",
+   "text": "Re-read the rendered output and check every item. If any fails, fix it and run the loop again. Do not report completion with known failures."
+  },
+  {
+   "tag": "p",
+   "text": "Code and terminal"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] The hero code compiles and demonstrates the real API, not pseudocode."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Syntax highlighting is real and correctly tokenised, using the §3 palette."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Every code block has a working copy button; line numbers are select-none."
+  },
+  {
+   "tag": "code",
+   "text": "select-none"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] The terminal distinguishes input from output; nothing loops."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Hero code is 8–16 lines, not a wall, not a toy."
+  },
+  {
+   "tag": "p",
+   "text": "Colour and surface"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Canvas is #0A0B0D, not #000000; text is #E6E8EB, not #FFFFFF."
+  },
+  {
+   "tag": "code",
+   "text": "#0A0B0D"
+  },
+  {
+   "tag": "code",
+   "text": "#000000"
+  },
+  {
+   "tag": "code",
+   "text": "#E6E8EB"
+  },
+  {
+   "tag": "code",
+   "text": "#FFFFFF"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Depth comes from layered surfaces + hairlines, not shadows."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] The only accents are syntax-palette colours; one leads the UI."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] No hero gradient, aurora, mesh, blob, or pulsing glow exists."
+  },
+  {
+   "tag": "p",
+   "text": "Typography"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Body copy, headlines, and buttons are sans; monospace only marks code-adjacent content."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Two families total (one sans, one mono). No font-extrabold."
+  },
+  {
+   "tag": "code",
+   "text": "font-extrabold"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Code is set at leading-[1.6], not leading-tight."
+  },
+  {
+   "tag": "code",
+   "text": "leading-[1.6]"
+  },
+  {
+   "tag": "code",
+   "text": "leading-tight"
+  },
+  {
+   "tag": "p",
+   "text": "Composition"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] No fabricated dashboard screenshot, no 3D-tilted browser frame."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Feature claims carry code/config evidence; benchmarks live in a real table."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] No section could appear unchanged on a generic PM SaaS page."
+  },
+  {
+   "tag": "p",
+   "text": "Structure (§2.1, §10.1, §12.1)"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] List the sections in order and name each one's shape. No two adjacent sections share a shape, and no shape appears three times."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Section headers are asymmetric: headline left, description right, numbered index line. Not a centred stack repeated down the page."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] At least one headline is two-tone within a single text block."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Every frame uses the same outer/inner pair, and the inner radius equals outer − gap exactly."
+  },
+  {
+   "tag": "code",
+   "text": "outer − gap"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Any surface that ends mid-content masks out rather than cutting off, and the fade is mask-image, so computed background-image gradients are still zero."
+  },
+  {
+   "tag": "code",
+   "text": "mask-image"
+  },
+  {
+   "tag": "code",
+   "text": "background-image"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Figures are computed from the numbers printed beside them, siblings have equal line counts, and nothing is isometric line art."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Quantities are hairline rules in ch-wide tracks. Zoom to 400% and confirm no notched joins or stepped block edges anywhere in a figure."
+  },
+  {
+   "tag": "code",
+   "text": "ch"
+  },
+  {
+   "tag": "p",
+   "text": "Motion"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Nothing loops, shimmers, or counts up. Copy feedback is crisp."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] prefers-reduced-motion renders a fully static, complete page."
+  },
+  {
+   "tag": "code",
+   "text": "prefers-reduced-motion"
+  },
+  {
+   "tag": "p",
+   "text": "Anti-patterns (§13)"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Re-read the full list against the page. Zero hits."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Specifically confirm: no purple-cyan gradient, no fake code, no mono body copy, no shadow-based elevation, no dashboard hero."
+  },
+  {
+   "tag": "p",
+   "text": "Responsive, a11y, performance"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] At 375, a real code sample scrolls horizontally cleanly with a fade affordance; it does not reflow or break the layout."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Every text tier and syntax colour passes 4.5:1 on its background; comment colour verified."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Light mode (if present) is re-derived, not a pure inversion."
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Code highlighted at build time; code-block height reserved to protect CLS."
+  },
+  {
+   "tag": "p",
+   "text": "Developer smell test"
+  },
+  {
+   "tag": "li",
+   "text": "[ ] Would an engineer who reads code for a living trust this page, or close it in two seconds? If the code is fake or the monospace is everywhere, they close it."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Developer Tool\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Landing Page\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.2.0·Raised text-tertiary to #7B818B and syntax-comment to #7C8494, because the previous values failed AA (§3, §15, §17). Reconciled headline weights (§2.3, §5), sized code to its frame and required figures and code to agree (§6), and made the mobile scroll fade a mask (§14). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted."
+  }
+ ],
+ "html": 146146
+}

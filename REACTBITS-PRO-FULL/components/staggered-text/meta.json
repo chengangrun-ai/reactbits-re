@@ -1,0 +1,10 @@
+{
+  "name": "Staggered Text",
+  "slug": "staggered-text",
+  "description": "Text that staggers in by letter, word or line",
+  "tags": [
+    "animation",
+    "text"
+  ],
+  "tier": "starter"
+}

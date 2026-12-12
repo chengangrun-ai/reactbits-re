@@ -1,0 +1,16 @@
+{
+  "name": "Astral Shell",
+  "slug": "astral-shell",
+  "description": "A slowly turning globe of connected stars",
+  "tags": [
+    "background",
+    "webgl",
+    "3d",
+    "particles",
+    "network",
+    "globe",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

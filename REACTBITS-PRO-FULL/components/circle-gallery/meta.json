@@ -1,0 +1,11 @@
+{
+  "name": "Circle Gallery",
+  "slug": "circle-gallery",
+  "description": "A draggable circle of images that spins with inertia",
+  "tags": [
+    "gallery",
+    "animation",
+    "ui"
+  ],
+  "tier": "starter"
+}

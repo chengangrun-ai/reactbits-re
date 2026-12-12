@@ -1,0 +1,462 @@
+{
+  "base": "https://rbp-minimal-template.vercel.app",
+  "count": 62,
+  "ok": [
+    {
+      "url": "https://rbp-minimal-template.vercel.app/",
+      "path": "sites\\minimal\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 55721
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/media/797e433ab948586e-s.p.dbea232f.woff2",
+      "path": "sites\\minimal\\_next\\static\\media\\797e433ab948586e-s.p.dbea232f.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 31288
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "path": "sites\\minimal\\_next\\static\\media\\caa3a2e1cccd8315-s.p.853070df.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 28388
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/d15f60878621c72c.css",
+      "path": "sites\\minimal\\_next\\static\\chunks\\d15f60878621c72c.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 41149
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/0813c03bc9df66c8.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\0813c03bc9df66c8.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 18114
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/aa0a7c5c022cbeb9.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\aa0a7c5c022cbeb9.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 38924
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/30ea11065999f7ac.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\30ea11065999f7ac.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224520
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/ed432eccdaca5a7e.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\ed432eccdaca5a7e.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 118418
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/turbopack-8b394e01933898ae.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\turbopack-8b394e01933898ae.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10689
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/59afb024939187d3.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\59afb024939187d3.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 129727
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/59fa7d3525fdf3a1.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\59fa7d3525fdf3a1.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 46472
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/7340adf74ff47ec0.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\7340adf74ff47ec0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30717
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/75ef99e1d5fd951d.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\75ef99e1d5fd951d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 952882
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/static/chunks/a6dad97d9634a72d.js",
+      "path": "sites\\minimal\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Farticle-summary.webp&w=384&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.cfee198e62.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 5534
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Farticle-summary.webp&w=640&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.409485b8e3.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 13602
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Farticle-summary.webp&w=750&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.3d8b51aaf2.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 18926
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Farticle-summary.webp&w=828&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.1293e02529.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 22085
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Farticle-summary.webp&w=1080&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.47c0291a44.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 44713
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Farticle-summary.webp&w=1200&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.fd3fdccee8.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 44713
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Farticle-summary.webp&w=1920&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.6786202dd3.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 44713
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Farticle-summary.webp&w=2048&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.0db048d2a3.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 44713
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Farticle-summary.webp&w=3840&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.0ab1b5c295.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 44713
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fresearch-papers.webp&w=384&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.1b0976c76b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 5015
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fresearch-papers.webp&w=640&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.50c27de658.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 13520
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fresearch-papers.webp&w=750&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.d8cd957ef0.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 18994
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fresearch-papers.webp&w=828&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.29a8e5beae.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 22429
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fresearch-papers.webp&w=1080&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.8d68503da3.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 47307
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fresearch-papers.webp&w=1200&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.dfa2b540bf.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 47307
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fresearch-papers.webp&w=1920&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.be55033e52.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 47307
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fresearch-papers.webp&w=2048&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.c2bb6d8fa4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 47307
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fresearch-papers.webp&w=3840&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.02046a192f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 47307
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fbook-summary.webp&w=384&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.540c2d7649.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 4728
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fbook-summary.webp&w=640&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.b9bf6dbfc1.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 12815
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fbook-summary.webp&w=750&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.4ca23fd057.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 18214
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fbook-summary.webp&w=828&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.699cb6174f.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 21589
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fbook-summary.webp&w=1080&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.8ca52d6187.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 46444
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fbook-summary.webp&w=1200&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.e66a8fa3f9.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 46444
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fbook-summary.webp&w=1920&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.d2706811dd.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 46444
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fbook-summary.webp&w=2048&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.f2aae2aa86.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 46444
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/_next/image?url=%2Fimg%2Fbook-summary.webp&w=3840&q=75",
+      "path": "sites\\minimal\\_next\\image\\index.html.05531530f4.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 46444
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/favicon-16x16.png",
+      "path": "sites\\minimal\\favicon-16x16.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22638
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/favicon.ico?favicon.0b3bf435.ico",
+      "path": "sites\\minimal\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/favicon.ico",
+      "path": "sites\\minimal\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/apple-icon.png",
+      "path": "sites\\minimal\\apple-icon.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22638
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/favicon.ico?favicon.0b3bf435.ico\\",
+      "path": "sites\\minimal\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/site.webmanifest",
+      "path": "sites\\minimal\\site.webmanifest",
+      "status": 200,
+      "ct": "application/manifest+json; charset=utf-8",
+      "size": 612
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/article-summary.webp",
+      "path": "sites\\minimal\\img\\article-summary.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 48860
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/research-papers.webp",
+      "path": "sites\\minimal\\img\\research-papers.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 56956
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/book-summary.webp",
+      "path": "sites\\minimal\\img\\book-summary.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 56870
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/chrome-extension.webp",
+      "path": "sites\\minimal\\img\\chrome-extension.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 58602
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/safari-extension.webp",
+      "path": "sites\\minimal\\img\\safari-extension.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 58858
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/api-access.webp",
+      "path": "sites\\minimal\\img\\api-access.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 54350
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/video-summary.webp",
+      "path": "sites\\minimal\\img\\video-summary.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 53670
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/podcast-summary.webp",
+      "path": "sites\\minimal\\img\\podcast-summary.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 57850
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/pdf-summary.webp",
+      "path": "sites\\minimal\\img\\pdf-summary.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 60718
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/social-threads.webp",
+      "path": "sites\\minimal\\img\\social-threads.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 54968
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/img/email-digest.webp",
+      "path": "sites\\minimal\\img\\email-digest.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 59296
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/icon-192.png",
+      "path": "sites\\minimal\\icon-192.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22638
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/icon-512.png",
+      "path": "sites\\minimal\\icon-512.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22638
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/icon-maskable.png",
+      "path": "sites\\minimal\\icon-maskable.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22638
+    }
+  ],
+  "bad": [
+    {
+      "url": "https://rbp-minimal-template.vercel.app/favicon-16x16.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/apple-icon.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/icon-192.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/icon-512.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-minimal-template.vercel.app/icon-maskable.png",
+      "status": 404
+    }
+  ]
+}

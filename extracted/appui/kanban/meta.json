@@ -1,0 +1,52 @@
+{
+  "slug": "kanban",
+  "kind": "appui",
+  "name": "Kanban",
+  "description": "Drag and drop boards",
+  "tags": [
+    "kanban",
+    "board",
+    "drag and drop",
+    "sortable",
+    "columns",
+    "swimlane",
+    "backlog",
+    "sprint",
+    "task",
+    "project"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Kanban 1",
+      "slug": "kanban-1",
+      "description": "Drag and drop board with WIP limits"
+    },
+    {
+      "name": "Kanban 2",
+      "slug": "kanban-2",
+      "description": "Swimlane board with collapsible lanes"
+    },
+    {
+      "name": "Kanban 3",
+      "slug": "kanban-3",
+      "description": "Regroupable board by status or owner"
+    },
+    {
+      "name": "Kanban 4",
+      "slug": "kanban-4",
+      "description": "Board with a card detail side panel"
+    },
+    {
+      "name": "Kanban 5",
+      "slug": "kanban-5",
+      "description": "Sprint board with capacity meters"
+    },
+    {
+      "name": "Kanban 6",
+      "slug": "kanban-6",
+      "description": "Compact task board for small screens"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Pond Image",
+  "slug": "pond-image",
+  "description": "A photo you can stir like liquid",
+  "tags": [
+    "image",
+    "liquid",
+    "fluid",
+    "distortion",
+    "webgl",
+    "shader",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

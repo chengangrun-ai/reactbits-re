@@ -1,0 +1,15 @@
+{
+  "name": "Mesh Lettering",
+  "slug": "mesh-lettering",
+  "description": "A headline cut from silk that ripples in a slow breeze and billows at your touch",
+  "tags": [
+    "text",
+    "animation",
+    "interactive",
+    "cloth",
+    "3d",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

@@ -1,0 +1,144 @@
+{
+ "title": "Fintech Prompt | React Bits Pro",
+ "text": "Agent Kit\nFintech\nSave\n\nBuild a financial product page where trust is the design problem: licensing, deposit protection, security, fee transparency, and required risk disclosures placed to convert.\n\nOne section, three design skills\n\nThe same hero and navigation, written to the Fintech prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks.\n\n1Rendered through skill-corporate-trust\n2Rendered through skill-apple-minimal\n3Rendered through skill-neobrutalism\n\nPrompt·Finance·15 sections·3,138 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/prompt-fintech\n\nA fintech page has a problem no SaaS page has: the visitor is being asked to move money, and the internet has trained them to assume any slick money app is a scam. Trust is not a section. It is the whole design brief. Get the disclosures, the licensing, and the fee transparency wrong and the page reads as fraud no matter how good the visuals are.\n\nThis prompt covers the trust ladder specific to money (licensing, regulator registration, deposit protection, custody, audits, security architecture), the required legal disclosures and risk warnings and how to place them without wrecking the page, fee and APR transparency, how a consumer fintech page diverges from an API/infrastructure page, KYC expectation-setting, financial-grade social proof, incumbent comparison, and the specific tics that make a fintech page read as a scam.\n\nWhat is inside\n1. Before you write anything\n2. Primary objective\n3. The trust ladder for money\n4. Required disclosures and risk warnings\n5. Fee transparency\n6. Rate and APR presentation\n7. Onboarding and KYC expectation-setting\n8. Consumer vs infrastructure fintech\n9. The security section\n10. Social proof that works for money\n11. Comparison against incumbents\n12. Responsive priorities\n13. Accessibility\n14. Common mistakes that make a fintech page read as a scam\n15. Completion checklist\nFintech is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit.\n\nSee plans\nI already have a license\nPairs with\nCorporate Trust\nSkill\nSwiss Grid\nSkill\nSaaS Homepage\nRecipe\n\nv1.1.0·Added joint-account deposit protection (§3), the disclosure band under the hero (§4) and the exact worked example for deposits (§6). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Fintech"
+  },
+  {
+   "tag": "p",
+   "text": "Build a financial product page where trust is the design problem: licensing, deposit protection, security, fee transparency, and required risk disclosures placed to convert."
+  },
+  {
+   "tag": "h2",
+   "text": "One section, three design skills"
+  },
+  {
+   "tag": "p",
+   "text": "The same hero and navigation, written to the Fintech prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks."
+  },
+  {
+   "tag": "li",
+   "text": "1Rendered through skill-corporate-trust"
+  },
+  {
+   "tag": "li",
+   "text": "2Rendered through skill-apple-minimal"
+  },
+  {
+   "tag": "li",
+   "text": "3Rendered through skill-neobrutalism"
+  },
+  {
+   "tag": "p",
+   "text": "Prompt·Finance·15 sections·3,138 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "A fintech page has a problem no SaaS page has: the visitor is being asked to move money, and the internet has trained them to assume any slick money app is a scam. Trust is not a section. It is the whole design brief. Get the disclosures, the licensing, and the fee transparency wrong and the page reads as fraud no matter how good the visuals are."
+  },
+  {
+   "tag": "p",
+   "text": "This prompt covers the trust ladder specific to money (licensing, regulator registration, deposit protection, custody, audits, security architecture), the required legal disclosures and risk warnings and how to place them without wrecking the page, fee and APR transparency, how a consumer fintech page diverges from an API/infrastructure page, KYC expectation-setting, financial-grade social proof, incumbent comparison, and the specific tics that make a fintech page read as a scam."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. Before you write anything"
+  },
+  {
+   "tag": "li",
+   "text": "2. Primary objective"
+  },
+  {
+   "tag": "li",
+   "text": "3. The trust ladder for money"
+  },
+  {
+   "tag": "li",
+   "text": "4. Required disclosures and risk warnings"
+  },
+  {
+   "tag": "li",
+   "text": "5. Fee transparency"
+  },
+  {
+   "tag": "li",
+   "text": "6. Rate and APR presentation"
+  },
+  {
+   "tag": "li",
+   "text": "7. Onboarding and KYC expectation-setting"
+  },
+  {
+   "tag": "li",
+   "text": "8. Consumer vs infrastructure fintech"
+  },
+  {
+   "tag": "li",
+   "text": "9. The security section"
+  },
+  {
+   "tag": "li",
+   "text": "10. Social proof that works for money"
+  },
+  {
+   "tag": "li",
+   "text": "11. Comparison against incumbents"
+  },
+  {
+   "tag": "li",
+   "text": "12. Responsive priorities"
+  },
+  {
+   "tag": "li",
+   "text": "13. Accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "14. Common mistakes that make a fintech page read as a scam"
+  },
+  {
+   "tag": "li",
+   "text": "15. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "Fintech is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Corporate Trust\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Swiss Grid\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Added joint-account deposit protection (§3), the disclosure band under the hero (§4) and the exact worked example for deposits (§6). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted."
+  }
+ ],
+ "html": 14355
+}

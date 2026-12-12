@@ -1,0 +1,15 @@
+{
+  "name": "Depth Image",
+  "slug": "depth-image",
+  "description": "A photo relit with depth by a light that follows the cursor",
+  "tags": [
+    "image",
+    "shader",
+    "webgl",
+    "lighting",
+    "3d",
+    "depth",
+    "interactive"
+  ],
+  "tier": "starter"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Horizon Bloom",
+  "slug": "horizon-bloom",
+  "description": "A sunrise breaking over the glowing edge of a dark planet",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "light",
+    "space",
+    "interactive",
+    "horizon"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

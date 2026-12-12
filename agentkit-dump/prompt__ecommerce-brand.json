@@ -1,0 +1,148 @@
+{
+ "title": "Ecommerce Brand Prompt | React Bits Pro",
+ "text": "Agent Kit\nEcommerce Brand\nSave\n\nBuild a DTC product page where every unanswered question is a lost sale: hero shot, product story, sizing, variants, shipping and returns as conversion levers, honest reviews, and a mobile-first sticky add-to-cart.\n\nOne section, three design skills\n\nThe same hero and navigation, written to the Ecommerce Brand prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks.\n\n1Rendered through skill-luxury-serif\n2Rendered through skill-playful-motion\n3Rendered through skill-editorial\n\nPrompt·Commerce·16 sections·2,706 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/prompt-ecommerce-brand\n\nA DTC product page has one job: turn a curious visitor into a buyer before a single unanswered question sends them away. Most agent-built store pages fail the same way: a hero shot that hides the product, no answer to \"will it fit me\", shipping and returns buried in the footer, and manufactured urgency that screams dropshipping.\n\nThis prompt defines the hero shot requirements, the origin-and-values story DTC brands lead with, product detail and sizing done credibly, variant selection, shipping and returns as conversion levers, honest handling of a low review count, subscription and bundle patterns, substantiated sustainability claims, the honest line on scarcity, sticky add-to-cart behaviour, mobile-first priorities, and 30 mistakes that make a page feel like a dropshipping store.\n\nWhat is inside\n1. Before you write anything\n2. Primary objective\n3. User journey\n4. The hero product shot\n5. Product story and values\n6. Product detail and sizing\n7. Reviews, UGC and honest social proof\n8. Price and value justification\n9. Shipping, returns and delivery transparency\n10. Variants, subscriptions and bundles\n11. Sustainability and ethical claims\n12. Urgency and scarcity: the honest line\n13. Add-to-cart and sticky behaviour\n14. Mobile-first priorities and accessibility\n15. Common mistakes to avoid\n16. Completion checklist\nEcommerce Brand is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit.\n\nSee plans\nI already have a license\nPairs with\nLuxury Serif\nSkill\nPlayful Motion\nSkill\nProduct Launch Page\nRecipe\n\nv1.1.0·Added the fit line inside the size picker (§6), the honest bundle anchor (§8), and sold-out colours that are struck rather than faded (§10). Showcase rebuilt by Claude Opus 5.5 at Max effort, now through luxury-serif, playful-motion and editorial.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Ecommerce Brand"
+  },
+  {
+   "tag": "p",
+   "text": "Build a DTC product page where every unanswered question is a lost sale: hero shot, product story, sizing, variants, shipping and returns as conversion levers, honest reviews, and a mobile-first sticky add-to-cart."
+  },
+  {
+   "tag": "h2",
+   "text": "One section, three design skills"
+  },
+  {
+   "tag": "p",
+   "text": "The same hero and navigation, written to the Ecommerce Brand prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks."
+  },
+  {
+   "tag": "li",
+   "text": "1Rendered through skill-luxury-serif"
+  },
+  {
+   "tag": "li",
+   "text": "2Rendered through skill-playful-motion"
+  },
+  {
+   "tag": "li",
+   "text": "3Rendered through skill-editorial"
+  },
+  {
+   "tag": "p",
+   "text": "Prompt·Commerce·16 sections·2,706 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "A DTC product page has one job: turn a curious visitor into a buyer before a single unanswered question sends them away. Most agent-built store pages fail the same way: a hero shot that hides the product, no answer to \"will it fit me\", shipping and returns buried in the footer, and manufactured urgency that screams dropshipping."
+  },
+  {
+   "tag": "p",
+   "text": "This prompt defines the hero shot requirements, the origin-and-values story DTC brands lead with, product detail and sizing done credibly, variant selection, shipping and returns as conversion levers, honest handling of a low review count, subscription and bundle patterns, substantiated sustainability claims, the honest line on scarcity, sticky add-to-cart behaviour, mobile-first priorities, and 30 mistakes that make a page feel like a dropshipping store."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. Before you write anything"
+  },
+  {
+   "tag": "li",
+   "text": "2. Primary objective"
+  },
+  {
+   "tag": "li",
+   "text": "3. User journey"
+  },
+  {
+   "tag": "li",
+   "text": "4. The hero product shot"
+  },
+  {
+   "tag": "li",
+   "text": "5. Product story and values"
+  },
+  {
+   "tag": "li",
+   "text": "6. Product detail and sizing"
+  },
+  {
+   "tag": "li",
+   "text": "7. Reviews, UGC and honest social proof"
+  },
+  {
+   "tag": "li",
+   "text": "8. Price and value justification"
+  },
+  {
+   "tag": "li",
+   "text": "9. Shipping, returns and delivery transparency"
+  },
+  {
+   "tag": "li",
+   "text": "10. Variants, subscriptions and bundles"
+  },
+  {
+   "tag": "li",
+   "text": "11. Sustainability and ethical claims"
+  },
+  {
+   "tag": "li",
+   "text": "12. Urgency and scarcity: the honest line"
+  },
+  {
+   "tag": "li",
+   "text": "13. Add-to-cart and sticky behaviour"
+  },
+  {
+   "tag": "li",
+   "text": "14. Mobile-first priorities and accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "15. Common mistakes to avoid"
+  },
+  {
+   "tag": "li",
+   "text": "16. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "Ecommerce Brand is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Luxury Serif\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Playful Motion\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Product Launch Page\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Added the fit line inside the size picker (§6), the honest bundle anchor (§8), and sold-out colours that are struck rather than faded (§10). Showcase rebuilt by Claude Opus 5.5 at Max effort, now through luxury-serif, playful-motion and editorial."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted."
+  }
+ ],
+ "html": 14574
+}

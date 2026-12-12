@@ -1,0 +1,11 @@
+{
+  "name": "Rotating Stars",
+  "slug": "rotating-stars",
+  "description": "Star trails spinning in circles",
+  "tags": [
+    "animation",
+    "particles",
+    "background"
+  ],
+  "tier": "starter"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Orbital Type",
+  "slug": "orbital-type",
+  "description": "A turning globe wrapped in rings of text you can spin by hand",
+  "tags": [
+    "text",
+    "animation",
+    "globe",
+    "3d",
+    "interactive",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

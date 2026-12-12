@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-27",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 27",
+  "description": "Multiplayer canvas with named cursors",
+  "role": "section",
+  "exportName": "Bento27",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-27.tsx",
+  "category": "bento",
+  "moduleId": "22796"
+}

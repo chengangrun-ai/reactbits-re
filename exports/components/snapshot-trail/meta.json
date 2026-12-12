@@ -1,0 +1,15 @@
+{
+  "name": "Snapshot Trail",
+  "slug": "snapshot-trail",
+  "description": "A cursor trail of photos that lean, toss and settle like prints",
+  "tags": [
+    "interactive",
+    "cursor",
+    "images",
+    "gallery",
+    "webgl",
+    "3d"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

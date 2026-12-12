@@ -1,0 +1,14 @@
+{
+  "name": "Grid Rise",
+  "slug": "grid-rise",
+  "description": "A field of tiles that rises and ripples under the cursor",
+  "tags": [
+    "background",
+    "shader",
+    "grid",
+    "cursor",
+    "webgl",
+    "interactive"
+  ],
+  "tier": "starter"
+}

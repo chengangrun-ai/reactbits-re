@@ -1,0 +1,15 @@
+{
+  "name": "Depth Ribbon",
+  "slug": "depth-ribbon",
+  "description": "A ribbon of images winding through 3D space",
+  "tags": [
+    "gallery",
+    "images",
+    "3d",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

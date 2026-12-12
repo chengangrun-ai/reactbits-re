@@ -1,0 +1,46 @@
+{
+  "slug": "mobile",
+  "kind": "appui",
+  "name": "Mobile",
+  "description": "Mobile tab bars, docks and sheets",
+  "tags": [
+    "mobile",
+    "navigation",
+    "tab bar",
+    "bottom bar",
+    "bottom sheet",
+    "floating action button",
+    "dock",
+    "drawer",
+    "touch"
+  ],
+  "tier": "pro",
+  "category": "Navigation",
+  "variants": [
+    {
+      "name": "Mobile 1",
+      "slug": "mobile-1",
+      "description": "Five-tab bottom bar with badges"
+    },
+    {
+      "name": "Mobile 2",
+      "slug": "mobile-2",
+      "description": "Action button that fans out actions"
+    },
+    {
+      "name": "Mobile 3",
+      "slug": "mobile-3",
+      "description": "Dock that morphs into a search field"
+    },
+    {
+      "name": "Mobile 4",
+      "slug": "mobile-4",
+      "description": "Bottom bar with a navigation sheet"
+    },
+    {
+      "name": "Mobile 5",
+      "slug": "mobile-5",
+      "description": "Top bar with a full-screen menu"
+    }
+  ]
+}

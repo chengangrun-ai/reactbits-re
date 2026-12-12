@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-25",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 25",
+  "description": "File drop that converts into chips",
+  "role": "section",
+  "exportName": "Bento25",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-25.tsx",
+  "category": "bento",
+  "moduleId": "51938"
+}

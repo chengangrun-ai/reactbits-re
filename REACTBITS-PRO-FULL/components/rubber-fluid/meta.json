@@ -1,0 +1,12 @@
+{
+  "name": "Rubber Fluid",
+  "slug": "rubber-fluid",
+  "description": "Glossy rubber folds of color drifting slowly",
+  "tags": [
+    "shader",
+    "background",
+    "fluid",
+    "interactive"
+  ],
+  "tier": "starter"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Spectral Clouds",
+  "slug": "spectral-clouds",
+  "description": "Soft clouds lit by drifting spectral color",
+  "tags": [
+    "background",
+    "shader",
+    "clouds",
+    "volumetric",
+    "webgl",
+    "ambient"
+  ],
+  "tier": "starter"
+}

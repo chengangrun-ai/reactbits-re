@@ -1,0 +1,14 @@
+{
+  "name": "Cipher Reveal",
+  "slug": "cipher-reveal",
+  "description": "A headline that decodes out of scrambled characters",
+  "tags": [
+    "text",
+    "animation",
+    "reveal",
+    "scramble",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

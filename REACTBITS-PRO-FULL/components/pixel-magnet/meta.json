@@ -1,0 +1,14 @@
+{
+  "name": "Pixel Magnet",
+  "slug": "pixel-magnet",
+  "description": "A swarm of pixels that follows the cursor",
+  "tags": [
+    "cursor",
+    "pixel",
+    "interactive",
+    "shader",
+    "webgl",
+    "trail"
+  ],
+  "tier": "starter"
+}

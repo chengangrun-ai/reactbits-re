@@ -1,0 +1,15 @@
+{
+  "name": "Prism Carousel",
+  "slug": "prism-carousel",
+  "description": "A coverflow that sweeps color into each new image",
+  "tags": [
+    "gallery",
+    "images",
+    "carousel",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

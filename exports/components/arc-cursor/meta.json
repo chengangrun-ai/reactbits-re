@@ -1,0 +1,15 @@
+{
+  "name": "Arc Cursor",
+  "slug": "arc-cursor",
+  "description": "A crackling electric arc that trails the cursor",
+  "tags": [
+    "cursor",
+    "lightning",
+    "electric",
+    "trail",
+    "webgl",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

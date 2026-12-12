@@ -1,0 +1,13 @@
+{
+  "name": "Color Loops",
+  "slug": "color-loops",
+  "description": "Concentric rings of color looping out from a center",
+  "tags": [
+    "animation",
+    "effect",
+    "background",
+    "shader",
+    "interactive"
+  ],
+  "tier": "starter"
+}

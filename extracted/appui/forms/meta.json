@@ -1,0 +1,78 @@
+{
+  "slug": "forms",
+  "kind": "appui",
+  "name": "Forms",
+  "description": "Forms for creating and editing records",
+  "tags": [
+    "form",
+    "input",
+    "validation",
+    "fields",
+    "submit",
+    "record"
+  ],
+  "tier": "pro",
+  "category": "Forms",
+  "variants": [
+    {
+      "name": "Forms 1",
+      "slug": "forms-1",
+      "description": "Record form with a completion meter"
+    },
+    {
+      "name": "Forms 2",
+      "slug": "forms-2",
+      "description": "Two-column form with radio cards"
+    },
+    {
+      "name": "Forms 3",
+      "slug": "forms-3",
+      "description": "Booking form with a line items table"
+    },
+    {
+      "name": "Forms 4",
+      "slug": "forms-4",
+      "description": "Inline edit property panel"
+    },
+    {
+      "name": "Forms 5",
+      "slug": "forms-5",
+      "description": "Provisioning form with live checks"
+    },
+    {
+      "name": "Forms 6",
+      "slug": "forms-6",
+      "description": "Checkout form with an order summary"
+    },
+    {
+      "name": "Forms 7",
+      "slug": "forms-7",
+      "description": "Application form with a dropzone"
+    },
+    {
+      "name": "Forms 8",
+      "slug": "forms-8",
+      "description": "Rule builder with a live test"
+    },
+    {
+      "name": "Forms 9",
+      "slug": "forms-9",
+      "description": "Opening hours with per-day intervals"
+    },
+    {
+      "name": "Forms 10",
+      "slug": "forms-10",
+      "description": "Guest survey with a 0 to 10 scale"
+    },
+    {
+      "name": "Forms 11",
+      "slug": "forms-11",
+      "description": "Create environment dialog"
+    },
+    {
+      "name": "Forms 12",
+      "slug": "forms-12",
+      "description": "Quote review with a premium summary"
+    }
+  ]
+}

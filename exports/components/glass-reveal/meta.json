@@ -1,0 +1,14 @@
+{
+  "name": "Glass Reveal",
+  "slug": "glass-reveal",
+  "description": "A glass lens that reveals one image through another",
+  "tags": [
+    "lens",
+    "reveal",
+    "webgl",
+    "shader",
+    "images",
+    "interactive"
+  ],
+  "tier": "starter"
+}

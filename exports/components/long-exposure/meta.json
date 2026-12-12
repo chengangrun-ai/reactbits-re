@@ -1,0 +1,14 @@
+{
+  "name": "Long Exposure",
+  "slug": "long-exposure",
+  "description": "Light trails streaming along a road at night",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "light",
+    "trails",
+    "glow"
+  ],
+  "tier": "starter"
+}

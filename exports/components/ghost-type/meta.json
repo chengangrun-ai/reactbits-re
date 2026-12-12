@@ -1,0 +1,14 @@
+{
+  "name": "Ghost Type",
+  "slug": "ghost-type",
+  "description": "A headline that writes itself with AI-style ghost completions",
+  "tags": [
+    "text",
+    "animation",
+    "typing",
+    "ai",
+    "headline"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

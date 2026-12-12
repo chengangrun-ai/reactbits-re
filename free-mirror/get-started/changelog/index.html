@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script id="rb-boot-script">
+      (() => {
+        const root = document.documentElement;
+        let theme = 'dark';
+        try {
+          if (localStorage.getItem('react-bits-theme') === 'light') theme = 'light';
+        } catch {}
+        root.setAttribute('data-theme', theme);
+        root.setAttribute('data-rb-boot', '');
+
+        const finish = () => {
+          clearTimeout(deadline);
+          root.removeAttribute('data-rb-boot');
+          document.getElementById('rb-boot-loader')?.remove();
+          window.removeEventListener('pageshow', onPageShow);
+          delete window.__RB_FINISH_BOOT__;
+        };
+        const onPageShow = event => {
+          if (event.persisted) finish();
+        };
+        const deadline = setTimeout(finish, 10000);
+        window.__RB_FINISH_BOOT__ = finish;
+        window.addEventListener('pageshow', onPageShow);
+      })();
+    </script>
+    <style id="rb-boot-style">
+      :root {
+        --rb-boot-bg: #120f17;
+        --rb-boot-ink: #fff;
+        background: var(--rb-boot-bg);
+      }
+      :root[data-theme='light'] {
+        --rb-boot-bg: #fff;
+        --rb-boot-ink: #27272a;
+      }
+      #rb-boot-loader {
+        display: none;
+      }
+      html[data-rb-boot],
+      html[data-rb-boot] body {
+        overflow: hidden;
+      }
+      html[data-rb-boot] #root {
+        visibility: hidden;
+      }
+      html[data-rb-boot] #rb-boot-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--rb-boot-bg);
+      }
+      #rb-boot-loader svg {
+        width: 40px;
+        height: 40px;
+        opacity: 0.6;
+        animation: ln-loader-pulse 1.8s ease-in-out infinite;
+      }
+      #rb-boot-loader path {
+        fill: var(--rb-boot-ink);
+      }
+      @keyframes ln-loader-pulse {
+        0%,
+        100% {
+          opacity: 0.3;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.7;
+          transform: scale(1.08);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #rb-boot-loader svg {
+          animation: none;
+        }
+      }
+    </style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1GF5NXTV27"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-1GF5NXTV27', {
+        // Keeps the session intact when users cross over to the Pro app.
+        linker: { domains: ['reactbits.dev', 'pro.reactbits.dev'] }
+      });
+    </script>
+    <script src="/center-stage.js" async fetchpriority="low"></script>
+
+    <!-- Basic Meta Tags -->
+    <meta name="theme-color" content="#120F17" />
+    <meta name="author" content="David Haz" />
+    <meta
+      name="description"
+      content="Keep up with the newest additions to React Bits."
+    />
+
+    <!-- Font -->
+    <link
+      rel="preload"
+      href="/assets/Geist-Variable-CrgPqtmy.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/GeistMono-Variable-BNLlm6Cd.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;family=Gochi+Hand&amp;family=Press+Start+2P&amp;family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&amp;display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;family=Gochi+Hand&amp;family=Press+Start+2P&amp;family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&amp;display=swap"
+      />
+    </noscript>
+
+    <!-- Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="React Bits" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="React Bits changelog"
+      href="https://reactbits.dev/rss.xml"
+    />
+
+    <!-- Open Graph (OG) - Facebook, LinkedIn, etc. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="React Bits Changelog | New Components and Updates" />
+    <meta
+      property="og:description"
+      content="Keep up with the newest additions to React Bits."
+    />
+    <meta property="og:image" content="https://reactbits.dev/og.jpg" />
+    <meta property="og:image:alt" content="React Bits: free animated React components for creative websites." />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://reactbits.dev/get-started/changelog" />
+    <meta property="og:site_name" content="React Bits" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card - Twitter Sharing -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@davidhaz" />
+    <meta name="twitter:creator" content="@davidhaz" />
+    <meta name="twitter:title" content="React Bits Changelog | New Components and Updates" />
+    <meta
+      name="twitter:description"
+      content="Keep up with the newest additions to React Bits."
+    />
+    <meta name="twitter:image" content="https://reactbits.dev/og.jpg" />
+    <meta name="twitter:image:alt" content="React Bits: free animated React components for creative websites." />
+
+    <!-- Robots Meta Tag (canonical is set per-route by usePageSEO) -->
+    <meta name="robots" content="index, follow" />
+
+    <!-- Structured Data (JSON-LD for SEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "React Bits",
+        "url": "https://reactbits.dev",
+        "description": "Free, open source React components for animated text, backgrounds, interactive cards and micro interactions. Explore live demos and copy the source.",
+        "image": "https://reactbits.dev/og.jpg",
+        "sameAs": ["https://github.com/DavidHDev/react-bits", "https://x.com/davidhaz"],
+        "author": {
+          "@type": "Person",
+          "name": "David Haz",
+          "url": "https://davidhaz.com"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "David Haz",
+          "url": "https://davidhaz.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://reactbits.dev/apple-touch-icon.png"
+          }
+        }
+      }
+    </script>
+    <title>React Bits Changelog | New Components and Updates</title>
+    <script type="module" crossorigin src="/assets/index-CwPEg48p.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-gVl0bFl0.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Dm9eiIMd.css">
+  <link rel="canonical" href="https://reactbits.dev/get-started/changelog" /><style id="rb-static-style">.rb-static {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px 72px;
+  color: var(--text-primary, #fff);
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  line-height: 1.65;
+}
+.rb-static * {
+  box-sizing: border-box;
+}
+.rb-static a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+.rb-static a:focus-visible {
+  outline: 2px solid #a855f7;
+  outline-offset: 5px;
+}
+.rb-static header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 56px;
+}
+.rb-static nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.rb-static h1 {
+  max-width: 22ch;
+  margin: 0 0 20px;
+  font-size: clamp(32px, 5vw, 56px);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+.rb-static h2 {
+  margin: 36px 0 16px;
+  font-size: 24px;
+  line-height: 1.25;
+}
+.rb-static p {
+  max-width: 72ch;
+  margin: 12px 0;
+  color: var(--text-muted, #aaa);
+}
+.rb-static .rb-static-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 12px;
+}
+.rb-static-grid > li {
+  padding: 20px;
+  border: 1px solid var(--border-primary, #2f293a);
+  border-radius: 14px;
+}
+.rb-static-grid a {
+  font-weight: 600;
+}
+.rb-static pre {
+  padding: 20px;
+  overflow-x: auto;
+  border: 1px solid var(--border-primary, #2f293a);
+  border-radius: 12px;
+  max-width: 100%;
+}
+.rb-static code {
+  font-family: ui-monospace, monospace;
+  font-size: 14px;
+}
+.rb-static img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+  margin: 24px 0;
+}
+.rb-static footer {
+  margin-top: 56px;
+  border-top: 1px solid var(--border-primary, #2f293a);
+  padding-top: 24px;
+}
+@media (max-width: 600px) {
+  .rb-static {
+    padding: 20px 16px 40px;
+  }
+  .rb-static header {
+    margin-bottom: 32px;
+  }
+}
+</style></head>
+
+  <body>
+    <div id="rb-boot-loader" role="status" aria-label="Loading React Bits">
+      <svg width="40" height="40" viewBox="0 0 25 23" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path
+          d="M15.6317 0.571987C16.3759 0.228574 17.2363 0.0550841 18.033 0.38644L18.1922 0.459682L18.1942 0.460659L18.41 0.587612C18.8912 0.905222 19.2097 1.37902 19.407 1.8923C19.602 2.39947 19.6967 2.98342 19.7195 3.60226L19.7244 3.86886L19.7293 4.82101L17.825 4.83078L17.8201 3.87863L17.8045 3.47042C17.7767 3.09113 17.7136 2.79437 17.6297 2.57589C17.5217 2.29489 17.4024 2.19635 17.3289 2.15792L17.284 2.13937C17.1618 2.09871 16.9051 2.08256 16.4305 2.30148C15.8996 2.5465 15.2436 3.02482 14.5086 3.74874C13.7215 4.524 12.8888 5.53694 12.0692 6.73507C12.2359 6.73273 12.4038 6.73019 12.5721 6.73019C15.8011 6.73022 18.765 7.16566 20.9539 7.89523C22.0431 8.25833 22.9938 8.71183 23.6912 9.26144C24.3778 9.80264 24.9519 10.5493 24.952 11.4919C24.9519 12.3043 24.5214 12.9748 23.9715 13.4831C23.4218 13.9912 22.6749 14.416 21.824 14.7673L20.9432 15.1306L20.2166 13.3698L21.0975 13.0066C21.833 12.7029 22.3554 12.3832 22.6785 12.0847C23.0011 11.7865 23.0476 11.5861 23.0477 11.4919C23.0476 11.3827 22.9814 11.1272 22.5125 10.7575C22.0535 10.3958 21.3298 10.028 20.3514 9.70187C18.4042 9.05287 15.6534 8.6355 12.5721 8.63546C11.9839 8.63546 11.4073 8.65026 10.8465 8.67941C10.5662 9.16529 10.292 9.6716 10.0252 10.195C9.8036 10.6298 9.59539 11.0625 9.40021 11.49C9.59576 11.9183 9.80411 12.3521 10.0262 12.7878H10.0272L10.2918 13.2976C11.6276 15.814 13.1379 17.8859 14.5086 19.236C15.2432 19.9595 15.8989 20.4376 16.4295 20.6823C16.9715 20.9322 17.23 20.8755 17.3279 20.8259L17.4061 20.7712C17.4946 20.6921 17.6094 20.5285 17.699 20.1902C17.8183 19.7396 17.8576 19.0916 17.7781 18.2556C17.6198 16.5909 17.0111 14.39 15.9705 12.0017L16.8436 11.6218L17.7166 11.2409C18.809 13.7484 19.4914 16.1499 19.6746 18.0749C19.7658 19.0336 19.7391 19.9287 19.5408 20.6775C19.343 21.4244 18.9388 22.1417 18.1932 22.5222L18.1922 22.5232C17.3525 22.9505 16.4266 22.7778 15.6326 22.4118C14.8262 22.04 13.9897 21.3992 13.1717 20.5935C11.5669 19.0128 9.8785 16.6456 8.43536 13.8562C7.94269 15.2332 7.60957 16.5119 7.44415 17.611C7.29073 18.6308 7.29006 19.4422 7.40411 20.0153C7.52086 20.6015 7.71887 20.7763 7.81622 20.8259H7.8172L7.88947 20.8523C8.09827 20.9026 8.58562 20.8602 9.46173 20.239L10.2381 19.6882L11.3397 21.2419L10.5633 21.7927L10.3582 21.9323C9.31984 22.6214 8.06557 23.0899 6.95197 22.5222V22.5232C6.11192 22.0955 5.70676 21.2449 5.53595 20.3874C5.36259 19.5163 5.38948 18.4625 5.56036 17.3269C5.81724 15.6203 6.41817 13.6025 7.31818 11.49C6.99301 10.7266 6.7076 9.97508 6.46271 9.24679C5.85761 9.38078 5.298 9.53349 4.79279 9.70187C3.81426 10.028 3.09071 10.3958 2.63165 10.7575C2.16243 11.1274 2.09658 11.3827 2.0965 11.4919C2.09671 11.6513 2.25906 12.068 3.17462 12.5876L3.36798 12.6921L4.21271 13.1335L3.3299 14.822L2.48615 14.3806L2.2674 14.2614C1.17979 13.6487 0.192367 12.742 0.1922 11.4919C0.192288 10.5492 0.766185 9.80266 1.45294 9.26144C2.15046 8.7118 3.10094 8.25834 4.19025 7.89523C4.72343 7.71753 5.30301 7.55645 5.92072 7.41574C5.76557 6.80139 5.64509 6.21178 5.56134 5.65597C5.39035 4.52081 5.36283 3.46829 5.53595 2.59738C5.70654 1.7396 6.11162 0.888515 6.95197 0.460659V0.461635C7.83252 0.0128116 8.80234 0.2186 9.65021 0.63937L10.0057 0.831752L10.8279 1.31222L9.86603 2.95675L9.04376 2.47628L8.78009 2.33371C8.20699 2.05202 7.91997 2.1051 7.81622 2.15792V2.1589C7.71887 2.20847 7.52073 2.38226 7.40411 2.96847C7.29019 3.54153 7.29149 4.35303 7.44513 5.37277C7.52452 5.89955 7.64219 6.46785 7.79767 7.06808C8.41596 6.97652 9.06014 6.90151 9.72443 6.8464C10.8365 5.04912 12.0257 3.5201 13.1717 2.39132C13.9899 1.58545 14.8252 0.944189 15.6317 0.571987ZM17.7166 11.2409L15.9705 12.0017L15.5906 11.1286L17.3367 10.3679L17.7166 11.2409ZM8.4422 7.94406C7.87898 7.94428 7.42287 8.40036 7.42267 8.96359C7.42267 9.52698 7.87886 9.98388 8.4422 9.9841C9.00573 9.9841 9.46271 9.52712 9.46271 8.96359C9.46251 8.40023 9.00561 7.94406 8.4422 7.94406Z"
+        />
+      </svg>
+    </div>
+    <!--rb-app-start--><div id="root"><div class="rb-static" data-prerendered="true">
+  <header><a href="/">React Bits</a><nav aria-label="Main navigation">
+    <a href="/get-started/index">Components</a><a href="/get-started/installation">Installation</a><a href="/tools">Tools</a><a href="/pro">Pro</a>
+  </nav></header>
+  <main><h1>Changelog</h1><p>Keep up with the newest additions to React Bits.</p><ol><li><time datetime="2026-10-16">2026-10-16</time> <a href="/micro/flying-button">Flying Button</a><p>Button that fires its thrusters on hover, lifts off on a WebGL smoke plume and lands back in its own cloud.</p></li><li><time datetime="2026-10-15">2026-10-15</time> <a href="/backgrounds/gradient-ascii">Gradient ASCII</a><p>Soft gradient glows drawn in ASCII characters that scramble under the cursor.</p></li><li><time datetime="2026-10-15">2026-10-15</time> <a href="/components/fluid-glass">Fluid Glass</a><p>Same look with less than half the GPU work. On high refresh rate screens it also draws fewer frames while the glass is at rest.</p></li><li><time datetime="2026-10-14">2026-10-14</time> <a href="/backgrounds/acid-squares">Acid Squares</a><p>Rebuilt as a rolling field of glossy squares under two drifting colored lights, with square ripples, film grain and an intro that switches the squares on from the center.</p></li><li><time datetime="2026-10-14">2026-10-14</time> <a href="/backgrounds/ghost-fibers">Ghost Fibers</a><p>Rebuilt as layered ribbons of fine glowing fibers with soft depth of field, bright folds and new looks to pick from.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/backgrounds/aero-shards">Aero Shards</a><p>Rebuilt as silk ribbons of thick glass shards that stream smoothly on layered depths, light up along their edges and soften into the distance. Adds a chrome finish, survey markers, a cursor that parts the shards, a light wave on click, presets and an edge fade.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/blur-text">Blur Text</a><p>Text can now zoom, tilt in 3D, pull into focus or drift in, starting from the middle, the end or at random. It can also loop, replay on hover or click, start in a second color and keep the hovered word sharp.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/components/card-nav">Card Nav</a><p>Rebuilt with a springy open, cards that rise, unfold or fade in, sliding link arrows, open on hover, a stacked layout for small screens and a light mode.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/circular-text">Circular Text</a><p>Fling the ring and it coasts back to its cruising speed, leans toward the cursor in 3D and can sit back like a planet’s orbit. Add an icon in the middle, an inner circle and natural spacing with gaps.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/count-up">Count Up</a><p>Numbers can roll into place like an odometer, settle with a spring, shorten to 1.2K or 3.4M and replay on hover.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/components/counter">Counter</a><p>Rebuilt with springy rolling digits, motion blur and a spin-in intro. Formats currency, percentages, separators and locales, and digits slide in and out as the number grows or shrinks.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/backgrounds/crt-warp">CRT Warp</a><p>Rebuilt as a real CRT that warms up into view, with true scanlines, phosphor masks, afterglow and bloom. The cursor bends the picture like a magnet, clicks flip the channel, and presets add amber, green and arcade looks.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/curved-loop">Curved Loop</a><p>Text can now travel along a wave, a closed ring or a straight line, with outlined letters and an accent mark between repeats. Scrolling the page gives the loop a burst of speed that eases off.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/decrypted-text">Decrypted Text</a><p>Letters can now roll in like a flip board or brighten out of faint glyphs, with an accent color that settles as they decode. Text can loop, and hovering can scramble just the letters near the cursor.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/depth-text">Depth Text</a><p>The extrusion can now fade into the page, and the word presses in on hover and springs back. It can also float gently while idle.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/echo-text">Echo Text</a><p>Click the text to send out a burst of echoes, or let the echoes drift on their own or trail behind page scrolling. Echoes can also fade between two colors.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/components/elastic-slider">Elastic Slider</a><p>Rebuilt with smoother springs and a rubber-band pull at both ends. Adds vertical and pill styles, icons and values inside the track, ticks, a handle, centered fills, and keyboard and scroll control.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/components/flowing-menu">Flowing Menu</a><p>Rebuilt around one liquid band that glides and stretches between rows and leans toward the cursor, with an intro sweep. New capsule and slab shapes, an editorial layout, notes per row and keyboard support.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/fold-text">Fold Text</a><p>Letters can now open like blinds or flip over like cards, and fold away near the cursor as it passes. Looping text can hold as long as you like before folding back up.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/fuzzy-text">Fuzzy Text</a><p>Text can now resolve out of heavy static when it first appears and tear into soft color fringes. The fuzz can follow the cursor, run all the time or fire in bursts on click.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/glitch-text">Glitch Text</a><p>Pick from four glitch styles: sliced bands, a jittering color split, a scanning tear or swapped glyphs. Set how hard it glitches, add skew and flicker, and play short bursts on click.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/backgrounds/gradient-waves">Gradient Waves</a><p>Waves are now lit with soft light and shadow, rise from calm water on load, catch a light that follows the cursor and roll a swell in on click. Adds light direction, presets, a light mode and no dependencies.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/animations/image-trail">Image Trail</a><p>The eight fixed variants are now one trail you can tune: size, timing, zoom, flash, drift, tilt, rotation and a stacking pile. Four presets recreate the favourite looks.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/animations/logo-loop">Logo Loop</a><p>Now draggable with a soft fade that works on any background and an intro. Adds wave, arc and 3D orbit paths, a center lens, dock-style magnify, stepping, labels and perspective tilt.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/masked-heading">Masked Heading</a><p>Two new entrances, letters growing in one by one and a focus pull, plus a soft light that follows the cursor and brings back full color. Letters can also be drawn as thin strokes that the image fills as it arrives.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/components/masonry">Masonry</a><p>Rebuilt with springy reflow, tiles that appear as you scroll, hover zoom, lift and tilt, captions, a lightbox and drag to reorder. Columns now follow the container and tiles keep each image&#39;s shape.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/backgrounds/molten-metal">Molten Metal</a><p>The metal now ignites from its white-hot cores, the cursor heats the filaments it passes and clicks flare them white-hot. Adds filament width, haze, rotation and position controls, more colors, crisper fine detail, a richer light mode and no dependencies.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/animations/orbit-images">Orbit Images</a><p>Rebuilt with real depth, so photos pass behind and in front of whatever sits in the middle, and it now fits any container. Drag to spin it, click a photo to bring it forward, and style the tiles, shadows and path.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/particle-text">Particle Text</a><p>Text can now rain in, swirl into place or print behind a sweeping line, and particles can be drawn as squares or short strokes. Click to blow the particles apart and watch them spring back.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/components/pill-nav">Pill Nav</a><p>Rebuilt with a smoother rising fill and rolling labels, a sliding active dot, a gliding pill option, a menu that folds in on small screens, and a light mode.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/animations/pixel-swap">Pixel Swap</a><p>Rebuilt to be fast and seamless, with pixels that spring in from wherever the cursor enters and retreat the moment it leaves. New dot and spin styles and a pixel intro.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/rotating-text">Rotating Text</a><p>Words can now flip, blur, zoom or drop in with a small bounce, rolling up or down. A highlight block smoothly resizes to fit each word and keeps the text readable on any color.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/scrambled-text">Scrambled Text</a><p>Letters near the cursor can now rise, blur or swell like a lens, and a click sends a scramble wave through the text. Works with any typeface without the layout jumping.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/scroll-float">Scroll Float</a><p>Letters can now flip, scatter, blur or wave into place, by letter or by word, from above or below. Pick which go first and let them arrive in an accent color.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/scroll-reveal">Scroll Reveal</a><p>Text can now reveal by word, letter or line, rising, flipping or popping into place, and light up in an accent color as it appears. It can also play once on entering view.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/scroll-velocity">Scroll Velocity</a><p>Rows can lean and stretch with scroll speed, be grabbed and thrown with inertia, and alternate with outlined text. Set the text size, weight, color and spacing directly.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/shuffle">Shuffle</a><p>Letters can now flip like cards in 3D or spin in place with motion blur, and hovering can reshuffle just the letters near the cursor. Adds text and accent colors and a motion blur for sliding letters, and up or left shuffles no longer land on random symbols.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/animations/splash-cursor">Splash Cursor</a><p>Strokes now flow unbroken with smoothly shifting colors, clicks burst into a real splash, and it rests when idle. New ink, smoke, lava and silk looks, a soft glow and a light theme.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/split-flap-text">Split Flap Text</a><p>Boards can now cascade from the right, from the middle or in random order, with a soft sheen across falling flaps and adjustable depth. A new minimal style drops the tiles and flips bare characters split by a hinge line.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/split-text">Split Text</a><p>Text can now flip, pop, blur, skew or wave into place, loop, and replay on hover or click. Pieces can arrive in an accent color, and letters lift or ripple under the cursor.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/animations/strands">Strands</a><p>Rebuilt to match the new Siri orb: spectral strands twist inside frosted glass and swell into one smooth bulge where they come together. It livens up with a voice, a click or the cursor.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/stroke-text">Stroke Text</a><p>Outlines can now be dashed or dotted and keep flowing around the letters, and they redraw when hovered. Filled letters can also lift off the page with a soft offset shadow.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/tech-text">Tech Text</a><p>Click a letter to ripple the word, play a typed, assembled or font metrics intro, and show the font’s guide lines.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/text-loop">Text Loop</a><p>Add a second band that crosses the first in an X with a soft shadow, drag or fling the loop, and let page scrolling speed it up or reverse it. Letters can now be drawn as outlines.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/text-pressure">Text Pressure</a><p>Click to send a ripple of pressure through the letters, and let the word keep rolling or breathing while the cursor is away. Letters can warm toward an accent color as they swell, and you can set how softly they follow.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/text-type">Text Type</a><p>Pick a bar, block or underscore cursor that glides and blinks softly, and let letters fade, blur or rise in as they type. Add occasional typos that get corrected, or a fixed lead-in before rotating words.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/true-focus">True Focus</a><p>Mark the focused word with a box, an underline or a soft highlight, and let it scale up slightly. The frame can spring between words and visit them in random order.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/variable-proximity">Variable Proximity</a><p>Letters can now shift toward an accent color, grow and rise as the cursor gets close, and a gentle wave of weight runs through the text while idle. Adds a font size setting, and lines no longer rewrap while letters change weight.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/text-animations/warp-text">Warp Text</a><p>Clicking now sends a shockwave through the text, and the lens can keep wandering across the words when the cursor leaves. Adds glass-like color fringing inside the lens, with smoother fringe edges in light and dark mode.</p></li><li><time datetime="2026-10-13">2026-10-13</time> <a href="/backgrounds/web-threads">Web Threads</a><p>Threads now draw in one after another, the strand under the cursor lights up while the rest recede, and clicks send light into the pinch. Adds braids, a 3D twist, traveling pulses, rotation, soft ends, more threads and colors, and a cleaner light mode.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/animated-content">Animated Content</a><p>Now with blur-in, rotate, 3D tilt and soft wipe reveals, staggered children for lists and grids, scroll-linked progress, replay on scroll and a mount trigger.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/antigravity">Antigravity</a><p>Rebuilt with crisp, colorful particles that swirl into a ring with springy motion and streak when they move fast. Hold to charge and release to burst, plus presets, a liftoff intro and a light mode.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/balatro">Balatro</a><p>Rebuilt on the same swirl with crisp pixels and no extra dependencies. The cursor now stirs the paint, clicks spin up whirlpools, and an intro spins it into place.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/ballpit">Ballpit</a><p>Rebuilt for smooth physics that handles thousands of balls, with soft modern finishes, and you can now grab, throw and blast them apart.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/components/circular-gallery">Circular Gallery</a><p>Rebuilt with crisp, smooth edges and no extra dependencies. Cards now open to the full image, respond to hover and the keyboard, and the gallery can drift, snap, fade and change shape.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/click-spark">Click Spark</a><p>Sharper sparks with new shapes, colors, gravity and glow. Bursts can now spill past small buttons, appear behind your content, and fire from code.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/cursor-grid">Cursor Grid</a><p>Rebuilt as a crisp, minimal grid with a soft spotlight, single cell or area highlights, tiles, dashed, dot and mark styles, clean click rings, an intro and a light mode.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/dot-field">Dot Field</a><p>Rebuilt around a smooth magnifying lens that stays under the cursor and zooms closer while you hold. New dot layouts, swirl and pinch lenses, and an intro that pulls into focus.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/electric-border">Electric Border</a><p>Rebuilt with layered lightning strands, sparks and a soft glow. The current races around the edge as it powers on, surges near the cursor and jolts around on click, and now works in light mode.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/fade-content">Fade Content</a><p>Now fades in out of focus, from washed-out gray, or through grain, mist and pixel blocks, with staggered children and scroll-linked fades in and out.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/faulty-terminal">Faulty Terminal</a><p>Same terminal, now with phosphor glow, trails under the cursor, glitches on click, a cleaner light mode and new dot and character glyphs. Around 4x faster.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/components/fluid-glass">Fluid Glass</a><p>Rebuilt as a real glass object that bends your own text, image or video, with no 3D models or extra dependencies. Seven shapes that melt into each other on click, plus frost, tint, dispersion and shadows.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/ghost-cursor">Ghost Cursor</a><p>Rebuilt as real drifting smoke that stays sharp on any screen, many times faster and with no extra dependencies. Clicks release a puff, and it works on light pages too.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/gradient-blinds">Gradient Blinds</a><p>Same blinds with satin shading that turns with the light, a soft glow, a gentle sway and a cleaner light mode. A click sends a wave of light through them, with no extra dependencies.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/gradual-blur">Gradual Blur</a><p>Smoother blur with no visible steps, plus a fade to any color, a color boost, hover to clear, and a blur that hides itself at the ends of a scroll.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/grainient">Grainient</a><p>Rebuilt with richer colors, flowing waves and no extra dependencies. Drag the colors around or click to swirl them, and try stripes, rings, crisp poster edges or a satin sheen.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/grid-scan">Grid Scan</a><p>Rebuilt as a lit 3D room with crisp lines, a glossy floor and sparkling scan points, with no extra dependencies. The view shifts like a window as you move, and clicks send a ping across the walls.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/letter-glitch">Letter Glitch</a><p>Redesigned as a crisp, calm field of letters that glitch in color, now much lighter to run. The cursor scrambles nearby letters, a click tears through the rows, and fonts, spacing and character sets are all adjustable.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/light-rays">Light Rays</a><p>Rebuilt on the same rays with a glowing source, drifting haze and crisper shafts, at a fraction of the cost. The cursor now casts a soft shadow and clicks send a wave of light down the beam.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/line-waves">Line Waves</a><p>Rebuilt with crisp, smoothly flowing lines and a soft band of light that drifts through them. Adds presets, a cursor spotlight, click ripples and a light mode.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/liquid-chrome">Liquid Chrome</a><p>Rebuilt as soft, glossy liquid chrome whose reflections follow the cursor, with a liquid wake and ripples on click. Adds presets, a light mode and a faster renderer.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/liquid-ether">Liquid Ether</a><p>Rebuilt with smoother, glowing swirls, a sweeping intro and puffs on click. Runs several times faster and adds presets and a light mode.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/components/magic-bento">Magic Bento</a><p>Redesigned with animated artwork in every card, smoother cursor light and a click wave across the grid. Cards now take your own content, photos and links, with dark and light themes.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/magic-rings">Magic Rings</a><p>Rebuilt from scratch and moved to Backgrounds, lighter and about three times faster, with crisper lines and glow. Rings can now ripple, breathe, spin or lean in 3D, react to hover and clicks, split into prism fringes, and work in light mode.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/magnet">Magnet</a><p>Now moves on a real spring with a smooth pull at the edge of its range, and only the nearest magnet reacts when several overlap. Adds tilt, scale, axis locking and a movement cap.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/magnet-lines">Magnet Lines</a><p>Now a background that fills its container, with the square still available. Lines swing on springs, ripple out from the cursor and spin with each click, with new field modes, arrow and compass shapes, and a 3D tilt.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/pixel-blast">Pixel Blast</a><p>Same pixel clouds, now smoother and softer, with drift, shimmer, glow, an accent color, a blast intro and a cursor that lights pixels up. New shapes and a perspective floor, much faster, no dependencies.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/prism">Prism</a><p>Same glowing prism, now several times faster with no extra dependencies. It tilts toward the cursor, fades in, takes custom colors, and has a cleaner light mode and a working 3D rotation.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/components/reflective-card">Reflective Card</a><p>Rebuilt as a satin metal card that reflects a looping video until you turn the camera on. It tilts toward the cursor, catches a sweeping light and comes in dark and light themes.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/scanner">Scanner</a><p>Crisper glowing lines and a scan head with an afterglow trail, plus lines that part around the cursor, click pings, a power-on intro and a light mode.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/side-rays">Side Rays</a><p>Rebuilt with soft, shimmering light shafts that grow in from the corner and lean toward the cursor. Adds presets, side origins, drifting dust and a light mode.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/soft-aurora">Soft Aurora</a><p>The band now reaches toward a nearby cursor, clicks send a pulse of light along it, and it blooms in from a thin line. New presets, a tilt and a cleaner light mode, with no extra dependencies.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/sticker-peel">Sticker Peel</a><p>Rebuilt with a real curl, soft shadows and no extra dependencies. The edge nearest the cursor lifts, thrown stickers swing, slide and bounce, and there are gloss, matte and holographic finishes.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/animations/swarm-cursor">Swarm Cursor</a><p>Rebuilt as a liquid swarm that flows after the cursor, curls into eddies when you stop, pours around hovered buttons and splashes on click. No extra dependencies.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/components/tilted-card">Tilted Card</a><p>Rebuilt with springy motion, glare, a soft shadow and floating depth layers, and no extra dependencies. Cards now flip to a back side, work with touch and phone tilt, and come with album, gallery and ticket demos.</p></li><li><time datetime="2026-10-12">2026-10-12</time> <a href="/backgrounds/topography">Topography</a><p>Rebuilt as a 3D landscape of glowing contour lines that rises from a flat map, with land that lifts under the cursor, click pulses, optional survey markers and glitches, and a light mode.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/flux-lines">Flux Lines</a><p>Glowing flux lines tracing a churning magnetic fluid.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/aurora">Aurora</a><p>Rebuilt with smoother, richer color blending and a softer edge that never bands. It reaches gently toward the cursor, fades in on load, and can rise from the bottom or stack extra layers.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/dither">Dither</a><p>Rebuilt on the same waves with crisp pixels and no extra dependencies. New dither patterns, retro palettes, cursor trails and click ripples, and an intro that sharpens into place.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/text-animations/falling-text">Falling Text</a><p>Rebuilt with smoother physics. Words or single letters knock each other loose as they fall, can be thrown and swept around, and fly back into place, with a new tiles style and light mode.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/ferrofluid">Ferrofluid</a><p>Rebuilt as a glossy ferrofluid sea with no extra dependencies. Swells of spikes roll across it, the cursor raises a crown and clicks send out a ring of spikes.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/floating-lines">Floating Lines</a><p>Redrawn with crisp, finely glowing lines and no extra dependencies. The lines part smoothly around the cursor, curl when clicked, and come in dotted and dashed styles with a clean ink light mode.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/galaxy">Galaxy</a><p>Rebuilt with no extra dependencies. Stars now glide away from the cursor, a click jumps to warp speed and it arrives from hyperspace. New star colors, flares, depth and a cleaner light mode.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/light-pillar">Light Pillar</a><p>Rebuilt to run about four times faster with the same look. It now ignites on load, follows the cursor, surges on click and has a soft glow, presets and more controls.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/light-tunnel">Light Tunnel</a><p>Redesigned with fine glowing fibres and comet-like pulses, and no extra dependencies. The cursor steers the tunnel, a click sends a ring of light down it, and light mode draws it in ink.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/lightfall">Lightfall</a><p>Rebuilt with crisp, steady streaks and round glowing heads. The light now warps in on load, bends around the cursor and stretches into warp trails while you hold.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/orb">Orb</a><p>Rebuilt with a crisper, more luminous ring that reaches toward the cursor and lights up where you hover. It pulses on click, powers on with an intro, and can tilt in 3D with custom colors, size and glow.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/particles">Particles</a><p>Rebuilt with the same floating motion, now crisp and far faster with thousands of particles. New shapes, glow, twinkle, bokeh, constellation lines, drifting and cursor effects.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/components/pixel-card">Pixel Card</a><p>Rebuilt with crisp pixels and a glowing reveal wave that can start from the cursor. It can run on hover, click or always on, with an edge fade that keeps card content readable.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/prismatic-burst">Prismatic Burst</a><p>Runs up to four times faster with the same look, and adds spirals, flowing color and finer control over the rays. The burst now ignites on load, leans toward the cursor and sends a wave of light outward on click.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/shape-grid">Shape Grid</a><p>Rebuilt with eight cell shapes, a glowing cursor trail and click ripples. The grid can now tilt into perspective and light up in rainbow colors.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/silk">Silk</a><p>Rebuilt on the same folds with deeper shading, glossy satin highlights and a soft glow. The light follows the cursor, clicks ripple through the fabric, and the folds rise in on load.</p></li><li><time datetime="2026-10-11">2026-10-11</time> <a href="/backgrounds/waves">Waves</a><p>Rebuilt with perfectly smooth, crisp lines. They bend around the cursor and spring back, part in a soft ripple on click, and now come dashed, rotated or in light mode, with an intro.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/animated-list">Animated List</a><p>Rebuilt so rows spring in from the edge they scroll in from and the selection glides between them. Rows can now show icons, images and labels, in both themes.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/backgrounds/beams">Beams</a><p>Rebuilt with brighter, glowing glints, a light that follows the cursor, a light theme and simpler controls, with no 3D library needed.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/card-swap">Card Swap</a><p>Rebuilt with springy swaps you can drag or fling, depth that follows the cursor, cleaner cards in both themes and a layout that fits any container.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/chroma-grid">Chroma Grid</a><p>Redesigned with responsive cards in both themes, a smoother color spotlight and borders that light up near the cursor.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/animations/cubes">Cubes</a><p>Rebuilt with springy cubes that face the cursor, spin when you sweep past and ripple on click, plus new edge styles, shading and depth.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/backgrounds/dark-veil">Dark Veil</a><p>Now reacts to the cursor, with a soft glow, any color and new shapes. Faster, and refined in light mode.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/backgrounds/dot-grid">Dot Grid</a><p>Rebuilt with springy physics, so the dots wobble back, streak as they move and pass ripples to their neighbours.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/folder">Folder</a><p>Rebuilt from scratch. It can now also lie flat and open like a book, in solid, glass or matte, and its pages rise under the cursor.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/animations/glare-hover">Glare Hover</a><p>Rebuilt with a more realistic glare that follows the cursor direction, a glinting edge and new shapes and modes.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/glass-surface">Glass Surface</a><p>Turn any SVG logo into glass, and get real refraction in Safari and Firefox by passing in the image behind it. The new demo glass follows your cursor and can be dragged.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/gooey-nav">Gooey Nav</a><p>Rebuilt so the active pill melts into droplets that flow to the new item, with a light theme, icons and sizes.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/backgrounds/lightning">Lightning</a><p>Rebuilt with cleaner bolts that loop seamlessly, more options, a light mode, and strikes that land where you click.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/animations/meta-balls">Meta Balls</a><p>Rebuilt without dependencies. Blobs now cling, stretch and wobble as they merge, the cursor pushes through them, clicks splash them apart, and there are new outline, contour and lava lamp styles.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/animations/metallic-paint">Metallic Paint</a><p>Rebuilt as liquid metal with reflections that bend around the edges. It now paints text as well as logos, tilts with the cursor and pours in on load.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/model-viewer">Model Viewer</a><p>Rebuilt with automatic framing, studio lighting, momentum dragging, intros and many new options. New demo models.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/backgrounds/pixel-snow">Pixel Snow</a><p>Rebuilt with crisp pixel-art flakes in layers of depth, a soft glow, wind and cursor play, snow that can pile up, and a light mode.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/animations/pixel-trail">Pixel Trail</a><p>The same fluid trail, now crisp and glossy, with visible pixels, depth and glow. New options add color shifts, drips, sparkle, click bursts, dither and image reveals.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/backgrounds/plasma">Plasma</a><p>Rebuilt as soft folds of satin light with bright highlights, a cursor that turns them in 3D and a new light mode.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/backgrounds/plasma-wave">Plasma Wave</a><p>Smoother, faster plasma with soft glow, white-hot cores and a cursor that stirs it, plus a new light mode.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/profile-card">Profile Card</a><p>Redesigned in the Carousel style, with smoother tilt, a light theme and holo that shows only through the pattern.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/backgrounds/radar">Radar</a><p>Rebuilt as a detailed radar scope with a glowing sweep, contacts that ping and fade, a sonar mode and a tilted floor view.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/animations/ribbons">Ribbons</a><p>Smoother, crisper ribbons that move the same at any frame rate. New shapes, a rolling wave, soft edges and more control over how they follow the cursor.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/backgrounds/ripple-grid">Ripple Grid</a><p>Rebuilt with crisp lines, real traveling waves from the cursor and clicks, dot and cross styles, and a perspective floor.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/scroll-stack">Scroll Stack</a><p>Rebuilt with native pinning that never jitters, its own smooth scrolling, snapping and new depth styles. The demo is now a minimal photo deck with presets.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/specular-button">Specular Button</a><p>Rebuilt with a crisp glass edge whose light glides around the rim toward the cursor, rests softly when idle and flashes on press.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/components/stepper">Stepper</a><p>Redesigned with a frosted panel in both themes and smoother transitions. Steps can now show titles, descriptions and icons, with dot, bar and vertical layouts.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/animations/target-cursor">Target Cursor</a><p>Rebuilt without dependencies. The brackets now follow rounded corners, react to clicks, show labels and can stay inside one area.</p></li><li><time datetime="2026-10-10">2026-10-10</time> <a href="/text-animations/text-cursor">Text Cursor</a><p>Rebuilt with a smoother trail that pops in, tapers and pulls back when you stop, plus chain and ribbon modes.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/backgrounds/acid-squares">Acid Squares</a><p>Crisp glass edges, travelling rings of light and twinkling squares, plus a clean light mode.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/components/carousel">Carousel</a><p>Rebuilt with momentum swiping, five transitions, photo cards, an autoplay timer and a cleaner frame in both themes.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/animations/elastic-mesh">Elastic Mesh</a><p>Rebuilt as inflated, squishy type and logos that dent, stretch and snap back with a jiggle.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/components/flying-posters">Flying Posters</a><p>Rebuilt so it only scrolls when you use it, with optional columns and a camera you can pull back or push in.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/backgrounds/ghost-fibers">Ghost Fibers</a><p>Sharper fibers with crisp cores and a cleaner glow, plus a light mode that matches the dark one.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/components/glass-icons">Glass Icons</a><p>Rebuilt with real liquid glass that bends light at its edges, a smooth entrance, new card styles and presets.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/animations/glow-cursor">Glow Cursor</a><p>Rebuilt as light that pours from the cursor and drifts softly as it fades, with a burst on click and a light mode.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/animations/halftone-reveal">Halftone Reveal</a><p>Rebuilt as a print on the page in mono, duotone or full color, with dots that swell into the photo.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/components/infinite-menu">Infinite Menu</a><p>Rebuilt to be lighter, with more ways to shape the tiles, autoplay, keyboard support and click to select.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/backgrounds/iridescence">Iridescence</a><p>Rebuilt with full control over color, folds and motion, a liquid stir under the cursor, a swirl on click and presets.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/animations/laser-flow">Laser Flow</a><p>Rebuilt as a waterfall of light that lands on your content, pours over its corners and can reveal your UI around the cursor.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/animations/shape-blur">Shape Blur</a><p>Rebuilt as a real lens blur that follows the cursor. Use any SVG or PNG as the shape, or switch to focus mode.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/backgrounds/sliced-waves">Sliced Waves</a><p>Rebuilt as waves of light sliced into glowing bars, seen in depth with a focus that follows the cursor.</p></li><li><time datetime="2026-10-09">2026-10-09</time> <a href="/backgrounds/threads">Threads</a><p>Rebuilt to run several times faster, with presets, much more control over the threads and a cursor that parts them.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/components/holo-card">Holo Card</a><p>Collectible trading card with a real holographic foil and glitter that sparkles as it tilts.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/text-animations/ascii-text">ASCII Text</a><p>Rebuilt so the layers never slip apart on load, with a scramble on hover, click ripples and custom characters.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/animations/blob-cursor">Blob Cursor</a><p>Rebuilt as a smooth 3D liquid that stretches as it moves, with new looks, drips and a splashy click burst.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/components/bounce-cards">Bounce Cards</a><p>Rebuilt on springs, so hovering no longer flickers. The fan is easier to shape and cards can now be clicked.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/animations/crosshair">Crosshair</a><p>Rebuilt from scratch. It frames what you hover with measuring brackets, with new line styles and a click pulse.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/components/decay-card">Decay Card</a><p>Rebuilt to run smoother. The decay now shows at normal speeds, spreads evenly and frays gently when idle.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/components/dock">Dock</a><p>Rebuilt with smoother magnification, a right-click menu, badges, auto hide and placement on any edge.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/text-animations/gradient-text">Gradient Text</a><p>Rebuilt with new flow and conic styles, a soft glow and colors that drift toward the cursor.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/backgrounds/grid-distortion">Grid Distortion</a><p>Rebuilt to be lighter. Images no longer stretch, and new modes range from crisp blocks to a liquid warp.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/backgrounds/grid-motion">Grid Motion</a><p>Rebuilt to fit its container, with drift, parallax, a 3D tilt and a spotlight that follows the cursor.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/backgrounds/hyperspeed">Hyperspeed</a><p>Rebuilt with a real glow and a transparent background. Every part of the road and lights is now customizable.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/components/lanyard">Lanyard</a><p>Rebuilt with no setup needed. Pass any image and the card swings with real momentum and flips on click.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/animations/noise">Noise</a><p>Rebuilt to be much lighter, with film dust, scratches, scanlines and flicker for a real film look.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/animations/pixel-transition">Pixel Transition</a><p>Rebuilt to stay smooth on quick hovers, with new reveal patterns, pixel shapes and a choppy retro mode.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/text-animations/shiny-text">Shiny Text</a><p>Rebuilt with more control over the shine, a travelling glow and new ways to play it, like on hover or scroll.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/components/spotlight-card">Spotlight Card</a><p>Rebuilt with a smoother light that follows the cursor, glows along the edge and can be shared across a grid.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/components/stack">Stack</a><p>Rebuilt so cards never jump mid-drag. Throws carry momentum, with four new layouts and keyboard support.</p></li><li><time datetime="2026-10-08">2026-10-08</time> <a href="/animations/star-border">Star Border</a><p>Rebuilt from scratch. The star glides evenly around any shape with a soft trail, hover laps and a click pulse.</p></li><li><time datetime="2026-10-06">2026-10-06</time> <a href="/animations/crystalized-ball">Crystalized Ball</a><p>A glass ball with a crackling electric rim and glowing dust that swirls with the cursor.</p></li><li><time datetime="2026-10-06">2026-10-06</time> <a href="/backgrounds/shape-waves">Shape Waves</a><p>Centered text cutouts using actual glyph bounds.</p></li><li><time datetime="2026-09-30">2026-09-30</time> <a href="/backgrounds/pattern-waves">Pattern Waves</a><p>A lit halftone surface of dots, lines or glyphs that moves like draped silk.</p></li><li><time datetime="2026-09-29">2026-09-29</time> <a href="/components/circular-carousel">Circular Carousel</a><p>A 3D ring of images with bendable cards, momentum drag, snapping and click to focus.</p></li><li><time datetime="2026-09-28">2026-09-28</time> <a href="/animations/electric-logo">Electric Logo</a><p>Added an onRender callback for capturing live frames and reflection effects.</p></li><li><time datetime="2026-09-27">2026-09-27</time> <a href="/backgrounds/micro-slats">Micro Slats</a><p>A wall of tiny slats that becomes a rolling sea in perspective, with glinting crests.</p></li><li><time datetime="2026-09-26">2026-09-26</time> <a href="/components/flex-carousel">Flex Carousel</a><p>An infinite image row that flows through invisible liquid glass at its edges.</p></li><li><time datetime="2026-09-25">2026-09-25</time> <a href="/animations/electric-logo">Electric Logo</a><p>Turns any logo into a living lightning outline, with arcs that leap off its edges.</p></li><li><time datetime="2026-09-24">2026-09-24</time> <a href="/text-animations/tech-text">Tech Text</a><p>A wordmark whose letters turn into dashed vector paths under the cursor.</p></li><li><time datetime="2026-09-23">2026-09-23</time> <a href="/animations/dither-veil">Dither Veil</a><p>A 1-bit dithered photo the cursor burns through to full colour, knitting back cell by cell.</p></li><li><time datetime="2026-09-22">2026-09-22</time> <a href="/micro/shredder">Shredder</a><p>A list with a paper shredder at the bottom that cuts dragged rows into curling strips.</p></li><li><time datetime="2026-09-20">2026-09-20</time> <a href="/micro/paper-crumple">Paper Crumple</a><p>An image that crumples into a textured 3D sheet while you hold and drag it.</p></li><li><time datetime="2026-09-19">2026-09-19</time> <a href="/micro/flip-card">Flip Card</a><p>Two-faced card that flips in 3D on a click, drag or flick and settles on a spring.</p></li><li><time datetime="2026-09-19">2026-09-19</time> <a href="/micro/tear-ticket">Tear Ticket</a><p>Ticket whose perforated stub tears off by hand, fibre by fibre, and drops away.</p></li><li><time datetime="2026-09-18">2026-09-18</time> <a href="/c/micro">Micro</a><p>A new category of small, satisfying interactions: switches, buttons, sliders, toasts, menus, loaders and more.</p></li><li><time datetime="2026-09-15">2026-09-15</time> <a href="/backgrounds/shape-waves">Shape Waves</a><p>A field of triangles, circles and squares that brighten and grow along rolling waves.</p></li></ol></main>
+  <footer><a href="/get-started/index">Browse all components</a> · <a href="https://github.com/DavidHDev/react-bits">Source on GitHub</a></footer>
+</div></div><!--rb-app-end-->
+  </body>
+</html>

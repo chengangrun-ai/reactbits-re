@@ -1,0 +1,14 @@
+{
+  "name": "Chroma Blinds",
+  "slug": "chroma-blinds",
+  "description": "Colorful diagonal stripes that bend toward the cursor",
+  "tags": [
+    "shader",
+    "background",
+    "stripes",
+    "color",
+    "interactive",
+    "webgl"
+  ],
+  "tier": "starter"
+}

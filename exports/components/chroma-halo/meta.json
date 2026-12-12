@@ -1,0 +1,15 @@
+{
+  "name": "Chroma Halo",
+  "slug": "chroma-halo",
+  "description": "Soft ink that blooms behind the cursor",
+  "tags": [
+    "cursor",
+    "fluid",
+    "webgl",
+    "interactive",
+    "background",
+    "ink"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

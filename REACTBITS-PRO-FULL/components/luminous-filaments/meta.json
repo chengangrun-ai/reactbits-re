@@ -1,0 +1,15 @@
+{
+  "name": "Luminous Filaments",
+  "slug": "luminous-filaments",
+  "description": "Glowing fibers fanning out from a bright source",
+  "tags": [
+    "background",
+    "fiber optic",
+    "lines",
+    "glow",
+    "shader",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

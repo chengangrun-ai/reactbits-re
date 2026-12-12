@@ -1,0 +1,15 @@
+{
+  "name": "Glyph Tide",
+  "slug": "glyph-tide",
+  "description": "An ASCII tide that floods and drains the shore",
+  "tags": [
+    "background",
+    "ascii",
+    "animation",
+    "water",
+    "webgl",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

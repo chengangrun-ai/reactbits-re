@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-19",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 19",
+  "description": "Tilting payment card with a live balance",
+  "role": "section",
+  "exportName": "Bento19",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-19.tsx",
+  "category": "bento",
+  "moduleId": "47496"
+}

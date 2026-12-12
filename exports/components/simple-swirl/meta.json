@@ -1,0 +1,12 @@
+{
+  "name": "Simple Swirl",
+  "slug": "simple-swirl",
+  "description": "A soft, glowing swirl you can spin with momentum",
+  "tags": [
+    "shader",
+    "background",
+    "swirl",
+    "interactive"
+  ],
+  "tier": "starter"
+}

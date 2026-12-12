@@ -1,0 +1,14 @@
+{
+  "name": "Wireframe Ball",
+  "slug": "wireframe-ball",
+  "description": "A rotating wireframe shape you can drag to spin",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "3d",
+    "wireframe",
+    "geometric"
+  ],
+  "tier": "starter"
+}

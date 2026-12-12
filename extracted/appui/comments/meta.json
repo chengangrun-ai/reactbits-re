@@ -1,0 +1,47 @@
+{
+  "slug": "comments",
+  "kind": "appui",
+  "name": "Comments",
+  "description": "Comment threads, annotations and reviews",
+  "tags": [
+    "comments",
+    "collaboration",
+    "threads",
+    "review",
+    "annotations"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Comments 1",
+      "slug": "comments-1",
+      "description": "Threaded comments with reactions"
+    },
+    {
+      "name": "Comments 2",
+      "slug": "comments-2",
+      "description": "Inline annotations with a comments rail"
+    },
+    {
+      "name": "Comments 3",
+      "slug": "comments-3",
+      "description": "Code review thread with a diff"
+    },
+    {
+      "name": "Comments 4",
+      "slug": "comments-4",
+      "description": "Comment composer with @ mentions"
+    },
+    {
+      "name": "Comments 5",
+      "slug": "comments-5",
+      "description": "Comment inbox with resolve actions"
+    },
+    {
+      "name": "Comments 6",
+      "slug": "comments-6",
+      "description": "Canvas pins linked to a notes rail"
+    }
+  ]
+}

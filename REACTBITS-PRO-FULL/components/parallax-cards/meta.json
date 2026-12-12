@@ -1,0 +1,12 @@
+{
+  "name": "Parallax Cards",
+  "slug": "parallax-cards",
+  "description": "Layered cards that shift in depth with the cursor",
+  "tags": [
+    "animation",
+    "cards",
+    "parallax",
+    "ui"
+  ],
+  "tier": "starter"
+}

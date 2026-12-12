@@ -1,0 +1,13 @@
+{
+  "name": "Luminous Type",
+  "slug": "luminous-type",
+  "description": "A drifting spotlight that brings dimmed text into the light",
+  "tags": [
+    "text",
+    "animation",
+    "spotlight",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

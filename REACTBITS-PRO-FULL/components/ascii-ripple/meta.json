@@ -1,0 +1,14 @@
+{
+  "name": "ASCII Ripple",
+  "slug": "ascii-ripple",
+  "description": "Text that ripples like water under the cursor",
+  "tags": [
+    "ascii",
+    "text",
+    "liquid",
+    "ripple",
+    "canvas",
+    "interactive"
+  ],
+  "tier": "starter"
+}

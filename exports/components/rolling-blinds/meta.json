@@ -1,0 +1,14 @@
+{
+  "name": "Rolling Blinds",
+  "slug": "rolling-blinds",
+  "description": "Vertical blinds of light rolling across the frame",
+  "tags": [
+    "background",
+    "shader",
+    "blinds",
+    "stripes",
+    "webgl",
+    "motion"
+  ],
+  "tier": "starter"
+}

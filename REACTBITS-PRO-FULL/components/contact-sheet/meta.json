@@ -1,0 +1,14 @@
+{
+  "name": "Contact Sheet",
+  "slug": "contact-sheet",
+  "description": "Photos streaming out of the center, developing like prints",
+  "tags": [
+    "gallery",
+    "images",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

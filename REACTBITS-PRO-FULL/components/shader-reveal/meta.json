@@ -1,0 +1,10 @@
+{
+  "name": "Shader Reveal",
+  "slug": "shader-reveal",
+  "description": "A liquid cursor trail that reveals a second image",
+  "tags": [
+    "animation",
+    "shader"
+  ],
+  "tier": "starter"
+}

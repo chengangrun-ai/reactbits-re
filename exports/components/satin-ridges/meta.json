@@ -1,0 +1,15 @@
+{
+  "name": "Satin Ridges",
+  "slug": "satin-ridges",
+  "description": "Flowing satin folds catching soft highlights",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "satin",
+    "fabric",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

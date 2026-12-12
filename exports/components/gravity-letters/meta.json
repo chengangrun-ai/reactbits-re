@@ -1,0 +1,15 @@
+{
+  "name": "Gravity Letters",
+  "slug": "gravity-letters",
+  "description": "A headline of glyph sand you can slice; cut pieces fall, shatter and pour back",
+  "tags": [
+    "text",
+    "animation",
+    "physics",
+    "sand",
+    "interactive",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

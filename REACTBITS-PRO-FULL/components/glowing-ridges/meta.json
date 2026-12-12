@@ -1,0 +1,14 @@
+{
+  "name": "Glowing Ridges",
+  "slug": "glowing-ridges",
+  "description": "Iridescent ridges of light rolling like folded silk",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "iridescent",
+    "waves",
+    "color"
+  ],
+  "tier": "starter"
+}

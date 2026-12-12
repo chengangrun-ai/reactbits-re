@@ -1,0 +1,11 @@
+{
+  "name": "Dot Shift",
+  "slug": "dot-shift",
+  "description": "A shifting grid of glowing dots",
+  "tags": [
+    "animation",
+    "grid",
+    "background"
+  ],
+  "tier": "starter"
+}

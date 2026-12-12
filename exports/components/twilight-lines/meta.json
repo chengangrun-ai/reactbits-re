@@ -1,0 +1,13 @@
+{
+  "name": "Twilight Lines",
+  "slug": "twilight-lines",
+  "description": "Soft glowing lines that pulse with a warm sweep",
+  "tags": [
+    "shader",
+    "background",
+    "lines",
+    "glow",
+    "webgl"
+  ],
+  "tier": "starter"
+}

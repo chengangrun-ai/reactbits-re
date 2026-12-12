@@ -1,0 +1,14 @@
+{
+  "name": "Minimal Ripple",
+  "slug": "minimal-ripple",
+  "description": "Concentric ripples spreading from the center",
+  "tags": [
+    "background",
+    "shader",
+    "ripple",
+    "minimal",
+    "webgl",
+    "ambient"
+  ],
+  "tier": "starter"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Particle Morph",
+  "slug": "particle-morph",
+  "description": "A halftone dot matrix that morphs from one image into the next",
+  "tags": [
+    "particles",
+    "webgl",
+    "morph",
+    "image",
+    "logo",
+    "shader",
+    "interactive"
+  ],
+  "tier": "starter"
+}

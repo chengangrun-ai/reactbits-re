@@ -1,0 +1,124 @@
+{
+ "title": "Product Launch Page Recipe | React Bits Pro",
+ "text": "Agent Kit\nProduct Launch Page\nSave\n\nA tested block arrangement that assembles a full product-launch page from React Bits Pro blocks (announcement hero through waitlist capture) in one prompt.\n\nWhat this produces\n\nThe page Product Launch Page assembles, built for real by Claude Opus 5.5 at Max effort rather than mocked up: the finished thing end to end, the ordered block set it is made of, and the harmonization pass that turns those blocks into one page instead of a stack of unrelated sections.\n\nEddy, assembled from eleven blocks in plan order\nThe bill of materials: each block as it ships on the page\nThe harmonization pass, measured on the rendered page\n\nRecipe·Launch·10 sections·3,764 words·v1.2.0\n\nnpx shadcn@latest add @reactbits-pro/recipe-product-launch\n\nA recipe is a prompt with a bill of materials. This one produces a complete product-launch page from eleven React Bits Pro blocks in a fixed order, with the role of each block, the content it should carry, and the configuration the agent should apply.\n\nBecause the block set and order are declared as structured data (`plan.json`), the same recipe drives an agent prompt today and the visual Landing Builder later. It ships a full harmonization pass that unifies type, colour, layout and scroll motion across the blocks so they read as one page, plus an adaptation guide for the two common variants (pre-launch waitlist versus available-now) and a fallback path for projects without the Pro registry.\n\nWhat is inside\n1. When to use this recipe\n2. The prompt\n3. Block set and order\n4. Content plan per block\n5. The harmonization pass\n6. Launch mechanics: countdown, scarcity, and the day after\n7. Adapting the result\n8. Pairing with a skill\n9. Working without React Bits Pro\n10. Completion checklist\nProduct Launch Page is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full recipe, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every recipe in the kit.\n\nSee plans\nI already have a license\nPairs with\nApple Minimal\nSkill\nSaaS Landing Page\nPrompt\nConsumer Hardware\nPrompt\n\nv1.2.0·Corrected social-proof-4 (a testimonial wall) and features-6 (a card grid) (§3, §4, §8), gave each launch branch its own install command with social- proof-4 included (§3), and covered the loops, reduced motion and a hero shader under a skill with its own accent (§5). Showcase rebuilt by Claude Opus 5.5 at Max effort: the assembled page, the bill of materials, and the §5.6 counts measured on the render.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this recipe is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Product Launch Page"
+  },
+  {
+   "tag": "p",
+   "text": "A tested block arrangement that assembles a full product-launch page from React Bits Pro blocks (announcement hero through waitlist capture) in one prompt."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "The page Product Launch Page assembles, built for real by Claude Opus 5.5 at Max effort rather than mocked up: the finished thing end to end, the ordered block set it is made of, and the harmonization pass that turns those blocks into one page instead of a stack of unrelated sections."
+  },
+  {
+   "tag": "li",
+   "text": "Eddy, assembled from eleven blocks in plan order"
+  },
+  {
+   "tag": "li",
+   "text": "The bill of materials: each block as it ships on the page"
+  },
+  {
+   "tag": "li",
+   "text": "The harmonization pass, measured on the rendered page"
+  },
+  {
+   "tag": "p",
+   "text": "Recipe·Launch·10 sections·3,764 words·v1.2.0"
+  },
+  {
+   "tag": "p",
+   "text": "A recipe is a prompt with a bill of materials. This one produces a complete product-launch page from eleven React Bits Pro blocks in a fixed order, with the role of each block, the content it should carry, and the configuration the agent should apply."
+  },
+  {
+   "tag": "p",
+   "text": "Because the block set and order are declared as structured data (`plan.json`), the same recipe drives an agent prompt today and the visual Landing Builder later. It ships a full harmonization pass that unifies type, colour, layout and scroll motion across the blocks so they read as one page, plus an adaptation guide for the two common variants (pre-launch waitlist versus available-now) and a fallback path for projects without the Pro registry."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. When to use this recipe"
+  },
+  {
+   "tag": "li",
+   "text": "2. The prompt"
+  },
+  {
+   "tag": "li",
+   "text": "3. Block set and order"
+  },
+  {
+   "tag": "li",
+   "text": "4. Content plan per block"
+  },
+  {
+   "tag": "li",
+   "text": "5. The harmonization pass"
+  },
+  {
+   "tag": "li",
+   "text": "6. Launch mechanics: countdown, scarcity, and the day after"
+  },
+  {
+   "tag": "li",
+   "text": "7. Adapting the result"
+  },
+  {
+   "tag": "li",
+   "text": "8. Pairing with a skill"
+  },
+  {
+   "tag": "li",
+   "text": "9. Working without React Bits Pro"
+  },
+  {
+   "tag": "li",
+   "text": "10. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "Product Launch Page is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full recipe, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every recipe in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Apple Minimal\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Landing Page\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Consumer Hardware\nPrompt"
+  },
+  {
+   "tag": "p",
+   "text": "v1.2.0·Corrected social-proof-4 (a testimonial wall) and features-6 (a card grid) (§3, §4, §8), gave each launch branch its own install command with social- proof-4 included (§3), and covered the loops, reduced motion and a hero shader under a skill with its own accent (§5). Showcase rebuilt by Claude Opus 5.5 at Max effort: the assembled page, the bill of materials, and the §5.6 counts measured on the render."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this recipe is not permitted."
+  }
+ ],
+ "html": 13851
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Blinking Dots",
+  "slug": "blinking-dots",
+  "description": "A field of dots blinking on and off",
+  "tags": [
+    "background",
+    "shader",
+    "dots",
+    "grid",
+    "webgl",
+    "minimal"
+  ],
+  "tier": "starter"
+}

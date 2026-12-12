@@ -1,0 +1,52 @@
+{
+  "slug": "scheduling",
+  "kind": "appui",
+  "name": "Scheduling",
+  "description": "Calendars, availability and booking",
+  "tags": [
+    "scheduling",
+    "calendar",
+    "availability",
+    "booking",
+    "time"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Scheduling 1",
+      "slug": "scheduling-1",
+      "description": "Month calendar beside a day agenda"
+    },
+    {
+      "name": "Scheduling 2",
+      "slug": "scheduling-2",
+      "description": "Compact time range picker"
+    },
+    {
+      "name": "Scheduling 3",
+      "slug": "scheduling-3",
+      "description": "New schedule form with attendees"
+    },
+    {
+      "name": "Scheduling 4",
+      "slug": "scheduling-4",
+      "description": "Deadline picker with quick presets"
+    },
+    {
+      "name": "Scheduling 5",
+      "slug": "scheduling-5",
+      "description": "Weekly availability editor"
+    },
+    {
+      "name": "Scheduling 6",
+      "slug": "scheduling-6",
+      "description": "Week timeline with an hour rail"
+    },
+    {
+      "name": "Scheduling 7",
+      "slug": "scheduling-7",
+      "description": "Booking page with a time slot grid"
+    }
+  ]
+}

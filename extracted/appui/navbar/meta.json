@@ -1,0 +1,91 @@
+{
+  "slug": "navbar",
+  "kind": "appui",
+  "name": "Navbar",
+  "description": "App top bars and site headers",
+  "tags": [
+    "navbar",
+    "navigation",
+    "header",
+    "menu",
+    "dropdown",
+    "mega menu",
+    "breadcrumb",
+    "tabs",
+    "mobile"
+  ],
+  "tier": "pro",
+  "category": "Navigation",
+  "variants": [
+    {
+      "name": "Navbar 1",
+      "slug": "navbar-1",
+      "description": "Project header with sliding tab underline"
+    },
+    {
+      "name": "Navbar 2",
+      "slug": "navbar-2",
+      "description": "Breadcrumb toolbar with filter chips"
+    },
+    {
+      "name": "Navbar 3",
+      "slug": "navbar-3",
+      "description": "Workspace switcher bar"
+    },
+    {
+      "name": "Navbar 4",
+      "slug": "navbar-4",
+      "description": "Marketing header with dropdown panels"
+    },
+    {
+      "name": "Navbar 5",
+      "slug": "navbar-5",
+      "description": "Mega menu header with link columns"
+    },
+    {
+      "name": "Navbar 6",
+      "slug": "navbar-6",
+      "description": "App bar with search and notifications"
+    },
+    {
+      "name": "Navbar 7",
+      "slug": "navbar-7",
+      "description": "Two-tier dashboard header"
+    },
+    {
+      "name": "Navbar 8",
+      "slug": "navbar-8",
+      "description": "Tab bar with an animated pill"
+    },
+    {
+      "name": "Navbar 9",
+      "slug": "navbar-9",
+      "description": "Store navbar with a mini cart"
+    },
+    {
+      "name": "Navbar 10",
+      "slug": "navbar-10",
+      "description": "Docs header with version and search"
+    },
+    {
+      "name": "Navbar 11",
+      "slug": "navbar-11",
+      "description": "Editor toolbar with presence avatars"
+    },
+    {
+      "name": "Navbar 12",
+      "slug": "navbar-12",
+      "description": "Floating navbar that lifts on scroll"
+    },
+    {
+      "name": "Navbar 13",
+      "slug": "navbar-13",
+      "description": "Centered logo navbar with overlay menu"
+    },
+    {
+      "name": "Navbar 14",
+      "slug": "navbar-14",
+      "description": "Article header with reading progress"
+    }
+  ]
+}

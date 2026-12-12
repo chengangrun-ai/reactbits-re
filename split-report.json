@@ -1,0 +1,154 @@
+[
+ {
+  "file": "app-ui\\sorbet\\agent-activity\\source.js",
+  "variants": 7
+ },
+ {
+  "file": "app-ui\\sorbet\\agent-approval\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\agent-plan\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\ai-chat\\source.js",
+  "variants": 9
+ },
+ {
+  "file": "app-ui\\sorbet\\ai-usage\\source.js",
+  "variants": 8
+ },
+ {
+  "file": "app-ui\\sorbet\\analytics\\source.js",
+  "variants": 16
+ },
+ {
+  "file": "app-ui\\sorbet\\app-dialog\\source.js",
+  "variants": 7
+ },
+ {
+  "file": "app-ui\\sorbet\\app-shell\\source.js",
+  "variants": 9
+ },
+ {
+  "file": "app-ui\\sorbet\\app-sidebar\\source.js",
+  "variants": 7
+ },
+ {
+  "file": "app-ui\\sorbet\\authentication\\source.js",
+  "variants": 14
+ },
+ {
+  "file": "app-ui\\sorbet\\billing\\source.js",
+  "variants": 8
+ },
+ {
+  "file": "app-ui\\sorbet\\card\\source.js",
+  "variants": 11
+ },
+ {
+  "file": "app-ui\\sorbet\\chat\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\command-menu\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\comments\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\dashboard\\source.js",
+  "variants": 14
+ },
+ {
+  "file": "app-ui\\sorbet\\data-table\\source.js",
+  "variants": 8
+ },
+ {
+  "file": "app-ui\\sorbet\\editor\\source.js",
+  "variants": 5
+ },
+ {
+  "file": "app-ui\\sorbet\\empty-state\\source.js",
+  "variants": 5
+ },
+ {
+  "file": "app-ui\\sorbet\\feedback\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\file-manager\\source.js",
+  "variants": 4
+ },
+ {
+  "file": "app-ui\\sorbet\\filtering\\source.js",
+  "variants": 9
+ },
+ {
+  "file": "app-ui\\sorbet\\forms\\source.js",
+  "variants": 12
+ },
+ {
+  "file": "app-ui\\sorbet\\integrations\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\kanban\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\list\\source.js",
+  "variants": 12
+ },
+ {
+  "file": "app-ui\\sorbet\\mobile\\source.js",
+  "variants": 5
+ },
+ {
+  "file": "app-ui\\sorbet\\monitoring\\source.js",
+  "variants": 10
+ },
+ {
+  "file": "app-ui\\sorbet\\navbar\\source.js",
+  "variants": 14
+ },
+ {
+  "file": "app-ui\\sorbet\\notifications\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\onboarding\\source.js",
+  "variants": 7
+ },
+ {
+  "file": "app-ui\\sorbet\\paywall\\source.js",
+  "variants": 7
+ },
+ {
+  "file": "app-ui\\sorbet\\prompt-input\\source.js",
+  "variants": 7
+ },
+ {
+  "file": "app-ui\\sorbet\\scheduling\\source.js",
+  "variants": 7
+ },
+ {
+  "file": "app-ui\\sorbet\\settings-form\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\support\\source.js",
+  "variants": 5
+ },
+ {
+  "file": "app-ui\\sorbet\\tool-calls\\source.js",
+  "variants": 6
+ },
+ {
+  "file": "app-ui\\sorbet\\wizard\\source.js",
+  "variants": 7
+ }
+]

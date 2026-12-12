@@ -1,0 +1,12 @@
+{
+  "name": "Frame Border",
+  "slug": "frame-border",
+  "description": "A crisp, glowing border that frames any content",
+  "tags": [
+    "shader",
+    "effect",
+    "border",
+    "interactive"
+  ],
+  "tier": "starter"
+}

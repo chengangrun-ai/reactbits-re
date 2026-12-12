@@ -1,0 +1,13 @@
+{
+  "name": "Flame Paths",
+  "slug": "flame-paths",
+  "description": "Glowing flame tongues that gust and flare up",
+  "tags": [
+    "shader",
+    "effect",
+    "background",
+    "flame",
+    "interactive"
+  ],
+  "tier": "starter"
+}

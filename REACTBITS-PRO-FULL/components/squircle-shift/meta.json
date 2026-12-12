@@ -1,0 +1,11 @@
+{
+  "name": "Squircle Shift",
+  "slug": "squircle-shift",
+  "description": "A glowing grid of squircles that shift and morph",
+  "tags": [
+    "animation",
+    "shape",
+    "background"
+  ],
+  "tier": "starter"
+}

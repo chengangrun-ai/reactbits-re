@@ -1,0 +1,16 @@
+{
+  "name": "Ember Reveal",
+  "slug": "ember-reveal",
+  "description": "A burning hole that reveals the next image",
+  "tags": [
+    "image",
+    "reveal",
+    "fire",
+    "burn",
+    "hover",
+    "webgl",
+    "shader"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

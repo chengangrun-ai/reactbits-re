@@ -1,0 +1,14 @@
+{
+  "name": "Mosaic Waves",
+  "slug": "mosaic-waves",
+  "description": "Waves rolling through a mosaic of shifting tiles",
+  "tags": [
+    "background",
+    "shader",
+    "mosaic",
+    "waves",
+    "webgl",
+    "tiles"
+  ],
+  "tier": "starter"
+}

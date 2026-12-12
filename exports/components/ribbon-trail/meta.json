@@ -1,0 +1,15 @@
+{
+  "name": "Ribbon Trail",
+  "slug": "ribbon-trail",
+  "description": "A gymnast's ribbon that trails the cursor",
+  "tags": [
+    "cursor",
+    "ribbon",
+    "trail",
+    "physics",
+    "webgl",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Parallax Pills",
+  "slug": "parallax-pills",
+  "description": "Bouncy labeled pills that drift with the cursor",
+  "tags": [
+    "pills",
+    "parallax",
+    "spring",
+    "bounce",
+    "interactive",
+    "motion",
+    "cursor"
+  ],
+  "tier": "starter"
+}

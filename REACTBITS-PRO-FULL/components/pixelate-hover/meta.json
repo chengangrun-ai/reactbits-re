@@ -1,0 +1,11 @@
+{
+  "name": "Pixelate Hover",
+  "slug": "pixelate-hover",
+  "description": "An image that pixelates or sharpens under the cursor",
+  "tags": [
+    "animation",
+    "effect",
+    "shader"
+  ],
+  "tier": "starter"
+}

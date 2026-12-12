@@ -1,0 +1,14 @@
+{
+  "name": "Elastic Lettering",
+  "slug": "elastic-lettering",
+  "description": "A headline you can grab, stretch and fling like an elastic band",
+  "tags": [
+    "text",
+    "interactive",
+    "physics",
+    "drag",
+    "animation"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

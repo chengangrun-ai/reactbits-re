@@ -1,0 +1,53 @@
+{
+  "slug": "paywall",
+  "kind": "appui",
+  "name": "Paywall",
+  "description": "Upgrade prompts and feature gates",
+  "tags": [
+    "paywall",
+    "upgrade",
+    "billing",
+    "gate",
+    "pricing",
+    "trial"
+  ],
+  "tier": "pro",
+  "category": "Auth & Onboarding",
+  "variants": [
+    {
+      "name": "Paywall 1",
+      "slug": "paywall-1",
+      "description": "Article lock with a membership card"
+    },
+    {
+      "name": "Paywall 2",
+      "slug": "paywall-2",
+      "description": "Feature gate dialog"
+    },
+    {
+      "name": "Paywall 3",
+      "slug": "paywall-3",
+      "description": "Three-plan comparison with a toggle"
+    },
+    {
+      "name": "Paywall 4",
+      "slug": "paywall-4",
+      "description": "Usage cap notice with meters"
+    },
+    {
+      "name": "Paywall 5",
+      "slug": "paywall-5",
+      "description": "Trial expired reactivation card"
+    },
+    {
+      "name": "Paywall 6",
+      "slug": "paywall-6",
+      "description": "Metered reads counter"
+    },
+    {
+      "name": "Paywall 7",
+      "slug": "paywall-7",
+      "description": "Seat gate that asks the admins"
+    }
+  ]
+}

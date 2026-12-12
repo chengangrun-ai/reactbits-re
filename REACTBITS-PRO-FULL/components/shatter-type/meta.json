@@ -1,0 +1,15 @@
+{
+  "name": "Shatter Type",
+  "slug": "shatter-type",
+  "description": "A headline cut into glass shards that assemble, crack under the cursor and shatter on click",
+  "tags": [
+    "text",
+    "3d",
+    "webgl",
+    "interactive",
+    "glass",
+    "shatter"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

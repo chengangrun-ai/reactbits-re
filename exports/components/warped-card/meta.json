@@ -1,0 +1,12 @@
+{
+  "name": "Warped Card",
+  "slug": "warped-card",
+  "description": "An image card that bulges under the cursor",
+  "tags": [
+    "shader",
+    "3d",
+    "card",
+    "hover"
+  ],
+  "tier": "starter"
+}

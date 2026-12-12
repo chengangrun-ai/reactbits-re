@@ -1,0 +1,14 @@
+{
+  "name": "Neural Float",
+  "slug": "neural-float",
+  "description": "Soft neural filaments drifting through the dark",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "organic",
+    "abstract",
+    "ambient"
+  ],
+  "tier": "starter"
+}

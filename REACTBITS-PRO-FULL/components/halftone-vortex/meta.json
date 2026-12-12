@@ -1,0 +1,12 @@
+{
+  "name": "Halftone Vortex",
+  "slug": "halftone-vortex",
+  "description": "A spiraling vortex of halftone dots",
+  "tags": [
+    "shader",
+    "background",
+    "halftone",
+    "interactive"
+  ],
+  "tier": "starter"
+}

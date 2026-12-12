@@ -1,0 +1,97 @@
+{
+  "slug": "analytics",
+  "kind": "appui",
+  "name": "Analytics",
+  "description": "Charts, funnels and reports",
+  "tags": [
+    "analytics",
+    "charts",
+    "metrics",
+    "reporting",
+    "dashboard"
+  ],
+  "tier": "pro",
+  "category": "Data",
+  "variants": [
+    {
+      "name": "Analytics 1",
+      "slug": "analytics-1",
+      "description": "Metric strip with scrubbable sparklines"
+    },
+    {
+      "name": "Analytics 2",
+      "slug": "analytics-2",
+      "description": "Area chart with a crosshair"
+    },
+    {
+      "name": "Analytics 3",
+      "slug": "analytics-3",
+      "description": "Grouped bar chart with a tooltip"
+    },
+    {
+      "name": "Analytics 4",
+      "slug": "analytics-4",
+      "description": "Stacked area chart with totals"
+    },
+    {
+      "name": "Analytics 5",
+      "slug": "analytics-5",
+      "description": "Donut chart with a live center total"
+    },
+    {
+      "name": "Analytics 6",
+      "slug": "analytics-6",
+      "description": "Ranked sources with sparklines"
+    },
+    {
+      "name": "Analytics 7",
+      "slug": "analytics-7",
+      "description": "Sparkline cards with a detail panel"
+    },
+    {
+      "name": "Analytics 8",
+      "slug": "analytics-8",
+      "description": "Conversion funnel with drop-off"
+    },
+    {
+      "name": "Analytics 9",
+      "slug": "analytics-9",
+      "description": "Activity heatmap with tooltips"
+    },
+    {
+      "name": "Analytics 10",
+      "slug": "analytics-10",
+      "description": "Radial goal gauges"
+    },
+    {
+      "name": "Analytics 11",
+      "slug": "analytics-11",
+      "description": "Cohort retention matrix"
+    },
+    {
+      "name": "Analytics 12",
+      "slug": "analytics-12",
+      "description": "Sortable horizontal bar ranking"
+    },
+    {
+      "name": "Analytics 13",
+      "slug": "analytics-13",
+      "description": "Candlestick chart with volume"
+    },
+    {
+      "name": "Analytics 14",
+      "slug": "analytics-14",
+      "description": "Scatter plot with quadrants"
+    },
+    {
+      "name": "Analytics 15",
+      "slug": "analytics-15",
+      "description": "Bullet charts with targets"
+    },
+    {
+      "name": "Analytics 16",
+      "slug": "analytics-16",
+      "description": "Bars with a trend line"
+    }
+  ]
+}

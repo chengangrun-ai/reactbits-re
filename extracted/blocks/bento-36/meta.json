@@ -1,0 +1,16 @@
+{
+  "kind": "blocks",
+  "slug": "bento-36",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 36",
+  "description": "Two columns of scrolling testimonials",
+  "role": "section",
+  "exportName": "Bento36",
+  "dependencies": [
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-36.tsx",
+  "category": "bento",
+  "moduleId": "57958"
+}

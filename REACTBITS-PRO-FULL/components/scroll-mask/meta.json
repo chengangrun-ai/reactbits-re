@@ -1,0 +1,14 @@
+{
+  "name": "Scroll Mask",
+  "slug": "scroll-mask",
+  "description": "An image revealed through a mask as you scroll",
+  "tags": [
+    "scroll",
+    "mask",
+    "reveal",
+    "sticky",
+    "cinematic",
+    "image"
+  ],
+  "tier": "starter"
+}

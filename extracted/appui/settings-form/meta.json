@@ -1,0 +1,47 @@
+{
+  "slug": "settings-form",
+  "kind": "appui",
+  "name": "Settings Form",
+  "description": "Settings pages and account forms",
+  "tags": [
+    "forms",
+    "settings",
+    "preferences",
+    "profile",
+    "account"
+  ],
+  "tier": "pro",
+  "category": "Forms",
+  "variants": [
+    {
+      "name": "Settings Form 1",
+      "slug": "settings-form-1",
+      "description": "Settings page with a sticky save bar"
+    },
+    {
+      "name": "Settings Form 2",
+      "slug": "settings-form-2",
+      "description": "Profile form with avatar upload"
+    },
+    {
+      "name": "Settings Form 3",
+      "slug": "settings-form-3",
+      "description": "Preferences with switches and radios"
+    },
+    {
+      "name": "Settings Form 4",
+      "slug": "settings-form-4",
+      "description": "Team members with role selects"
+    },
+    {
+      "name": "Settings Form 5",
+      "slug": "settings-form-5",
+      "description": "API keys with reveal and rotate"
+    },
+    {
+      "name": "Settings Form 6",
+      "slug": "settings-form-6",
+      "description": "Danger zone with confirmations"
+    }
+  ]
+}

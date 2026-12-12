@@ -1,0 +1,15 @@
+{
+  "name": "Stardust Cursor",
+  "slug": "stardust-cursor",
+  "description": "Fine dust carried on a fluid wake behind the cursor, with a mushroom puff on click",
+  "tags": [
+    "cursor",
+    "trail",
+    "particles",
+    "fluid",
+    "interactive",
+    "stardust cursor"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

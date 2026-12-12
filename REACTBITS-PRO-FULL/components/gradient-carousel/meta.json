@@ -1,0 +1,11 @@
+{
+  "name": "Gradient Carousel",
+  "slug": "gradient-carousel",
+  "description": "A 3D carousel that tints the background from each card",
+  "tags": [
+    "carousel",
+    "animation",
+    "ui"
+  ],
+  "tier": "starter"
+}

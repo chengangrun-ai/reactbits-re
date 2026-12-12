@@ -1,0 +1,15 @@
+{
+  "name": "Concentric Tides",
+  "slug": "concentric-tides",
+  "description": "Fine glowing arcs pinching into a bright hourglass",
+  "tags": [
+    "background",
+    "lines",
+    "arcs",
+    "glow",
+    "shader",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "dashboard",
+  "kind": "appui",
+  "name": "Dashboard",
+  "description": "Metrics, charts and status boards",
+  "tags": [
+    "data",
+    "dashboard",
+    "metrics",
+    "charts",
+    "analytics"
+  ],
+  "tier": "pro",
+  "category": "Data",
+  "variants": [
+    {
+      "name": "Dashboard 1",
+      "slug": "dashboard-1",
+      "description": "Metric cards with sparklines"
+    },
+    {
+      "name": "Dashboard 2",
+      "slug": "dashboard-2",
+      "description": "Chart panel with a breakdown table"
+    },
+    {
+      "name": "Dashboard 3",
+      "slug": "dashboard-3",
+      "description": "Widget grid with mixed card sizes"
+    },
+    {
+      "name": "Dashboard 4",
+      "slug": "dashboard-4",
+      "description": "Operations board with incidents"
+    },
+    {
+      "name": "Dashboard 5",
+      "slug": "dashboard-5",
+      "description": "Usage dashboard with quota meters"
+    },
+    {
+      "name": "Dashboard 6",
+      "slug": "dashboard-6",
+      "description": "Analytics overview with comparison mode"
+    },
+    {
+      "name": "Dashboard 7",
+      "slug": "dashboard-7",
+      "description": "Dashboard loading and empty states"
+    },
+    {
+      "name": "Dashboard 8",
+      "slug": "dashboard-8",
+      "description": "Module board with progress rings"
+    },
+    {
+      "name": "Dashboard 9",
+      "slug": "dashboard-9",
+      "description": "Weekly worklog grid by person"
+    },
+    {
+      "name": "Dashboard 10",
+      "slug": "dashboard-10",
+      "description": "Metric explorer with one large chart"
+    },
+    {
+      "name": "Dashboard 11",
+      "slug": "dashboard-11",
+      "description": "Staffing board with a demand chart"
+    },
+    {
+      "name": "Dashboard 12",
+      "slug": "dashboard-12",
+      "description": "Payout desk with a pace chart"
+    },
+    {
+      "name": "Dashboard 13",
+      "slug": "dashboard-13",
+      "description": "Quarterly scorecard of objectives"
+    },
+    {
+      "name": "Dashboard 14",
+      "slug": "dashboard-14",
+      "description": "Service board with a detail view"
+    }
+  ]
+}

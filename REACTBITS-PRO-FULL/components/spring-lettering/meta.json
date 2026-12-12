@@ -1,0 +1,14 @@
+{
+  "name": "Spring Lettering",
+  "slug": "spring-lettering",
+  "description": "Letters that lean after the cursor on springs",
+  "tags": [
+    "text",
+    "animation",
+    "spring",
+    "cursor",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

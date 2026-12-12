@@ -1,0 +1,15 @@
+{
+  "name": "Inverted Dome",
+  "slug": "inverted-dome",
+  "description": "A draggable image grid curved like the inside of a dome",
+  "tags": [
+    "gallery",
+    "grid",
+    "images",
+    "webgl",
+    "drag",
+    "infinite",
+    "lens"
+  ],
+  "tier": "starter"
+}

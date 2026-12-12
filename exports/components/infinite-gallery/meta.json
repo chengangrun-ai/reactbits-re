@@ -1,0 +1,11 @@
+{
+  "name": "Infinite Gallery",
+  "slug": "infinite-gallery",
+  "description": "An endless field of images you drift through in 3D",
+  "tags": [
+    "3d",
+    "gallery",
+    "interactive"
+  ],
+  "tier": "starter"
+}

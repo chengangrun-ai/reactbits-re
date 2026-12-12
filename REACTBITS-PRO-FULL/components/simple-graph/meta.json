@@ -1,0 +1,11 @@
+{
+  "name": "Simple Graph",
+  "slug": "simple-graph",
+  "description": "A smooth animated line graph",
+  "tags": [
+    "visualization",
+    "graph",
+    "ui"
+  ],
+  "tier": "starter"
+}

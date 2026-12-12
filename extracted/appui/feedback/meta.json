@@ -1,0 +1,48 @@
+{
+  "slug": "feedback",
+  "kind": "appui",
+  "name": "Feedback",
+  "description": "Feedback widgets, surveys and ratings",
+  "tags": [
+    "feedback",
+    "survey",
+    "nps",
+    "rating",
+    "requests",
+    "voting"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Feedback 1",
+      "slug": "feedback-1",
+      "description": "In-app feedback widget with screenshots"
+    },
+    {
+      "name": "Feedback 2",
+      "slug": "feedback-2",
+      "description": "Eleven-point recommendation survey"
+    },
+    {
+      "name": "Feedback 3",
+      "slug": "feedback-3",
+      "description": "Star rating with reason chips"
+    },
+    {
+      "name": "Feedback 4",
+      "slug": "feedback-4",
+      "description": "Feature request board with votes"
+    },
+    {
+      "name": "Feedback 5",
+      "slug": "feedback-5",
+      "description": "Feedback triage inbox"
+    },
+    {
+      "name": "Feedback 6",
+      "slug": "feedback-6",
+      "description": "Insights with sentiment and themes"
+    }
+  ]
+}

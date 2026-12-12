@@ -1,0 +1,11 @@
+{
+  "name": "Particle Text",
+  "slug": "particle-text",
+  "description": "Text made of particles that scatter from the cursor",
+  "tags": [
+    "animation",
+    "text",
+    "particles"
+  ],
+  "tier": "starter"
+}

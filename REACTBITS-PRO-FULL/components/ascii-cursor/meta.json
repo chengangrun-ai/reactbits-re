@@ -1,0 +1,10 @@
+{
+  "name": "Ascii Cursor",
+  "slug": "ascii-cursor",
+  "description": "A cursor that leaves a trail of ASCII characters",
+  "tags": [
+    "cursor",
+    "ascii"
+  ],
+  "tier": "starter"
+}

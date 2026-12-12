@@ -1,0 +1,14 @@
+{
+  "name": "Thinking Dots",
+  "slug": "thinking-dots",
+  "description": "A grid of dots that swell under a drifting cloud",
+  "tags": [
+    "background",
+    "shader",
+    "dots",
+    "grid",
+    "webgl",
+    "ai"
+  ],
+  "tier": "starter"
+}

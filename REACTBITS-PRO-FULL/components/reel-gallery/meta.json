@@ -1,0 +1,14 @@
+{
+  "name": "Reel Gallery",
+  "slug": "reel-gallery",
+  "description": "Tilted reels of images that glide as you scroll",
+  "tags": [
+    "gallery",
+    "images",
+    "scroll",
+    "marquee",
+    "showcase",
+    "interactive"
+  ],
+  "tier": "starter"
+}

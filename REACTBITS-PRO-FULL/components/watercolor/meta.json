@@ -1,0 +1,11 @@
+{
+  "name": "Watercolor",
+  "slug": "watercolor",
+  "description": "Two colors blending like watercolor",
+  "tags": [
+    "shader",
+    "3d",
+    "background"
+  ],
+  "tier": "starter"
+}

@@ -1,0 +1,11 @@
+{
+ "components": 230,
+ "blocks": 22,
+ "appui": 38,
+ "missing": [
+  {
+   "slug": "flicker",
+   "chunk": "no-map"
+  }
+ ]
+}

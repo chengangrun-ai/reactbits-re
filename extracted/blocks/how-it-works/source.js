@@ -1,0 +1,66 @@
+/**
+ * how-it-works
+ * slug: how-it-works
+ * Recovered from the public React Bits Pro docs bundle (offline copy).
+ */
+21015:(e,
+t,
+a)=>{
+a.r(t),
+a.d(t,{
+default:()=>p,
+entries:()=>h
+});
+var r=a(95155),
+i=a(18340),
+l=a(27562),
+s=a(6137),
+n=a(19284),
+o=a(68643),
+d=a(89062),
+c=a(47637),
+u=a(51856),
+m=a(23119),
+x=a(98018);
+let h=[{
+slug:"how-it-works-1",
+component:l.HowItWorks1,
+minHeight:950
+},{
+slug:"how-it-works-2",
+component:s.HowItWorks2,
+minHeight:800
+},{
+slug:"how-it-works-3",
+component:n.HowItWorks3,
+minHeight:450
+},{
+slug:"how-it-works-4",
+component:o.default,
+minHeight:800
+},{
+slug:"how-it-works-5",
+component:d.default,
+minHeight:700
+},{
+slug:"how-it-works-6",
+component:c.default,
+minHeight:800
+},{
+slug:"how-it-works-7",
+component:u.HowItWorks7,
+minHeight:1050
+},{
+slug:"how-it-works-8",
+component:m.HowItWorks8,
+minHeight:900
+},{
+slug:"how-it-works-9",
+component:x.HowItWorks9,
+minHeight:800
+}],
+p=()=>(0,
+r.jsx)(i.H,{
+entries:h
+})
+},

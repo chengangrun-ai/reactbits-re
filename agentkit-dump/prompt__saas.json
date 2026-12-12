@@ -1,0 +1,136 @@
+{
+ "title": "SaaS Landing Page Prompt | React Bits Pro",
+ "text": "Agent Kit\nSaaS Landing Page\nSave\n\nBuild a SaaS landing page that converts self-serve signups through problem framing, product proof, objection handling, pricing clarity, and a single dominant CTA.\n\nOne section, three design skills\n\nThe same hero and navigation, written to the SaaS Landing Page prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks.\n\n1Rendered through skill-apple-minimal\n2Rendered through skill-terminal-dark\n3Rendered through skill-corporate-trust\n\nPrompt·Software·14 sections·2,577 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/prompt-saas\n\nA SaaS landing page has one job: get a qualified visitor to start. Most agent-built SaaS pages fail because they describe the software instead of the outcome, bury the product behind three scrolls of abstract benefit copy, and scatter five competing CTAs across the page.\n\nThis prompt defines the audience model, the required page structure and section order, the exact questions each section must answer, the CTA hierarchy, the trust ladder (and when each rung is a liability rather than an asset), pricing presentation rules, and 20+ SaaS-specific mistakes to avoid, from \"our AI-powered platform\" headlines to feature tables nobody reads.\n\nWhat is inside\n1. Before you write anything\n2. Primary objective\n3. User journey\n4. Required page structure\n5. Content guidance\n6. CTA strategy\n7. Trust ladder\n8. Pricing presentation\n9. Navigation requirements\n10. Responsive priorities\n11. Accessibility\n12. Industry-specific considerations\n13. Common mistakes to avoid\n14. Completion checklist\nSaaS Landing Page is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit.\n\nSee plans\nI already have a license\nPairs with\nApple Minimal\nSkill\nProduct Launch Page\nRecipe\n\nv1.1.0·Added the product's own artefact as the capability visual (§5). Showcase rebuilt by Claude Opus 5.5 at Max effort, now through apple-minimal, terminal- dark and corporate-trust.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "SaaS Landing Page"
+  },
+  {
+   "tag": "p",
+   "text": "Build a SaaS landing page that converts self-serve signups through problem framing, product proof, objection handling, pricing clarity, and a single dominant CTA."
+  },
+  {
+   "tag": "h2",
+   "text": "One section, three design skills"
+  },
+  {
+   "tag": "p",
+   "text": "The same hero and navigation, written to the SaaS Landing Page prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks."
+  },
+  {
+   "tag": "li",
+   "text": "1Rendered through skill-apple-minimal"
+  },
+  {
+   "tag": "li",
+   "text": "2Rendered through skill-terminal-dark"
+  },
+  {
+   "tag": "li",
+   "text": "3Rendered through skill-corporate-trust"
+  },
+  {
+   "tag": "p",
+   "text": "Prompt·Software·14 sections·2,577 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "A SaaS landing page has one job: get a qualified visitor to start. Most agent-built SaaS pages fail because they describe the software instead of the outcome, bury the product behind three scrolls of abstract benefit copy, and scatter five competing CTAs across the page."
+  },
+  {
+   "tag": "p",
+   "text": "This prompt defines the audience model, the required page structure and section order, the exact questions each section must answer, the CTA hierarchy, the trust ladder (and when each rung is a liability rather than an asset), pricing presentation rules, and 20+ SaaS-specific mistakes to avoid, from \"our AI-powered platform\" headlines to feature tables nobody reads."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. Before you write anything"
+  },
+  {
+   "tag": "li",
+   "text": "2. Primary objective"
+  },
+  {
+   "tag": "li",
+   "text": "3. User journey"
+  },
+  {
+   "tag": "li",
+   "text": "4. Required page structure"
+  },
+  {
+   "tag": "li",
+   "text": "5. Content guidance"
+  },
+  {
+   "tag": "li",
+   "text": "6. CTA strategy"
+  },
+  {
+   "tag": "li",
+   "text": "7. Trust ladder"
+  },
+  {
+   "tag": "li",
+   "text": "8. Pricing presentation"
+  },
+  {
+   "tag": "li",
+   "text": "9. Navigation requirements"
+  },
+  {
+   "tag": "li",
+   "text": "10. Responsive priorities"
+  },
+  {
+   "tag": "li",
+   "text": "11. Accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "12. Industry-specific considerations"
+  },
+  {
+   "tag": "li",
+   "text": "13. Common mistakes to avoid"
+  },
+  {
+   "tag": "li",
+   "text": "14. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "SaaS Landing Page is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Apple Minimal\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Product Launch Page\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Added the product's own artefact as the capability visual (§5). Showcase rebuilt by Claude Opus 5.5 at Max effort, now through apple-minimal, terminal- dark and corporate-trust."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted."
+  }
+ ],
+ "html": 13391
+}

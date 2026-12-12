@@ -1,0 +1,15 @@
+{
+  "name": "Ring Field",
+  "slug": "ring-field",
+  "description": "Wavy rings of fine dust drifting outward from a dark center",
+  "tags": [
+    "background",
+    "rings",
+    "particles",
+    "dust",
+    "waves",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

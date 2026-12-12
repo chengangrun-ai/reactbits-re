@@ -1,0 +1,38 @@
+{
+  "about:blank": [],
+  "https://pro.reactbits.dev/docs/agent-kit": [
+    "https://pro.reactbits.dev/r/pixel.js",
+    "https://pro.reactbits.dev/r/psl.min.js",
+    "https://pro.reactbits.dev/api/consent-region",
+    "https://pro.reactbits.dev/api/parity"
+  ],
+  "https://pro.reactbits.dev/docs/agent-kit/skills/swiss-grid": [
+    "https://pro.reactbits.dev/r/pixel.js",
+    "https://pro.reactbits.dev/r/psl.min.js",
+    "https://pro.reactbits.dev/api/library?kind=skill&slug=swiss-grid",
+    "https://pro.reactbits.dev/api/consent-region"
+  ],
+  "https://pro.reactbits.dev/docs/agent-kit/skills/editorial": [
+    "https://pro.reactbits.dev/r/pixel.js",
+    "https://pro.reactbits.dev/r/psl.min.js",
+    "https://pro.reactbits.dev/api/library?kind=skill&slug=editorial",
+    "https://pro.reactbits.dev/api/consent-region"
+  ],
+  "https://pro.reactbits.dev/docs/agent-kit/prompts/saas": [
+    "https://pro.reactbits.dev/r/pixel.js",
+    "https://pro.reactbits.dev/r/psl.min.js",
+    "https://pro.reactbits.dev/api/library?kind=prompt&slug=saas",
+    "https://pro.reactbits.dev/api/consent-region"
+  ],
+  "https://pro.reactbits.dev/docs/agent-kit/recipes/saas-homepage": [
+    "https://pro.reactbits.dev/r/pixel.js",
+    "https://pro.reactbits.dev/r/psl.min.js",
+    "https://pro.reactbits.dev/api/library?kind=recipe&slug=saas-homepage",
+    "https://pro.reactbits.dev/api/consent-region"
+  ],
+  "https://pro.reactbits.dev/builder": [
+    "https://pro.reactbits.dev/r/pixel.js",
+    "https://pro.reactbits.dev/r/psl.min.js",
+    "https://pro.reactbits.dev/api/consent-region"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Helix Gallery",
+  "slug": "helix-gallery",
+  "description": "Photos spiraling out from a dense core",
+  "tags": [
+    "gallery",
+    "images",
+    "webgl",
+    "interactive",
+    "spiral",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

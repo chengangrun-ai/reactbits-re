@@ -1,0 +1,14 @@
+{
+  "name": "AI Blob",
+  "slug": "ai-blob",
+  "description": "A glowing glass orb that listens, thinks and speaks with your AI",
+  "tags": [
+    "animation",
+    "effect",
+    "3d",
+    "ai",
+    "voice",
+    "interactive"
+  ],
+  "tier": "starter"
+}

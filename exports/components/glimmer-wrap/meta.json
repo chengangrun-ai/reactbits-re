@@ -1,0 +1,14 @@
+{
+  "name": "Glimmer Wrap",
+  "slug": "glimmer-wrap",
+  "description": "A field of fine glints drifting past, flashing as they catch the light",
+  "tags": [
+    "background",
+    "webgl",
+    "particles",
+    "stars",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

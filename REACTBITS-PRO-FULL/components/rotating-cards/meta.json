@@ -1,0 +1,11 @@
+{
+  "name": "Rotating Cards",
+  "slug": "rotating-cards",
+  "description": "A draggable ring of cards rotating in 3D",
+  "tags": [
+    "animation",
+    "cards",
+    "3d"
+  ],
+  "tier": "starter"
+}

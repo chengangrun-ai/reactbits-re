@@ -1,0 +1,12 @@
+{
+  "name": "Shader Card",
+  "slug": "shader-card",
+  "description": "A content card with a luminous flame rising behind it",
+  "tags": [
+    "card",
+    "shader",
+    "flame",
+    "interactive"
+  ],
+  "tier": "starter"
+}

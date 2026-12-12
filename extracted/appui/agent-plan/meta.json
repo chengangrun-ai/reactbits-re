@@ -1,0 +1,47 @@
+{
+  "slug": "agent-plan",
+  "kind": "appui",
+  "name": "Agent Plan",
+  "description": "Task plans and checklists for agents",
+  "tags": [
+    "ai",
+    "agent",
+    "plan",
+    "tasks",
+    "checklist"
+  ],
+  "tier": "pro",
+  "category": "AI & Agents",
+  "variants": [
+    {
+      "name": "Agent Plan 1",
+      "slug": "agent-plan-1",
+      "description": "Task plan checklist with live status"
+    },
+    {
+      "name": "Agent Plan 2",
+      "slug": "agent-plan-2",
+      "description": "Editable plan before execution"
+    },
+    {
+      "name": "Agent Plan 3",
+      "slug": "agent-plan-3",
+      "description": "Plan tree with nested subtasks"
+    },
+    {
+      "name": "Agent Plan 4",
+      "slug": "agent-plan-4",
+      "description": "Plan versus actual comparison"
+    },
+    {
+      "name": "Agent Plan 5",
+      "slug": "agent-plan-5",
+      "description": "Todo board for agent work"
+    },
+    {
+      "name": "Agent Plan 6",
+      "slug": "agent-plan-6",
+      "description": "Plan summary with steps and cost"
+    }
+  ]
+}

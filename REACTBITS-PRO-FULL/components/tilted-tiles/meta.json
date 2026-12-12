@@ -1,0 +1,14 @@
+{
+  "name": "Tilted Tiles",
+  "slug": "tilted-tiles",
+  "description": "A tilted wall of image columns scrolling past",
+  "tags": [
+    "grid",
+    "gallery",
+    "tilt",
+    "scroll",
+    "images",
+    "showcase"
+  ],
+  "tier": "starter"
+}

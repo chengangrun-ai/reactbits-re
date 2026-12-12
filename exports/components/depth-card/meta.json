@@ -1,0 +1,10 @@
+{
+  "name": "Depth Card",
+  "slug": "depth-card",
+  "description": "A card that tilts with depth as the cursor moves",
+  "tags": [
+    "card",
+    "3d"
+  ],
+  "tier": "starter"
+}

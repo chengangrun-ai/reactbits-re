@@ -1,0 +1,14 @@
+{
+  "name": "Orbit Reel",
+  "slug": "orbit-reel",
+  "description": "A turning wheel of cards that sweeps into an arc",
+  "tags": [
+    "gallery",
+    "images",
+    "carousel",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

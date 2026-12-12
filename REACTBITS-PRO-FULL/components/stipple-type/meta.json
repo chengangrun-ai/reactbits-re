@@ -1,0 +1,15 @@
+{
+  "name": "Stipple Type",
+  "slug": "stipple-type",
+  "description": "A marbled-ink headline that swirls and breaks into stipple as you stir it",
+  "tags": [
+    "text",
+    "animation",
+    "interactive",
+    "ink",
+    "fluid",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

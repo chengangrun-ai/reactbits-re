@@ -1,0 +1,13 @@
+{
+  "name": "Blurred Rays",
+  "slug": "blurred-rays",
+  "description": "Soft vertical beams of light that flicker through the spectrum",
+  "tags": [
+    "shader",
+    "effect",
+    "background",
+    "light",
+    "interactive"
+  ],
+  "tier": "starter"
+}

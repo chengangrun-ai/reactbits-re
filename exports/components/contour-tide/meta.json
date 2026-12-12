@@ -1,0 +1,15 @@
+{
+  "name": "Contour Tide",
+  "slug": "contour-tide",
+  "description": "An ocean of particles rolling in waves",
+  "tags": [
+    "background",
+    "webgl",
+    "particles",
+    "ocean",
+    "3d",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Nexus Rays",
+  "slug": "nexus-rays",
+  "description": "Laser beams radiating from a glowing core",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "laser",
+    "light",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

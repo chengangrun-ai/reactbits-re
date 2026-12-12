@@ -1,0 +1,52 @@
+{
+  "slug": "agent-activity",
+  "kind": "appui",
+  "name": "Agent Activity",
+  "description": "Live runs, timelines and logs for agents",
+  "tags": [
+    "ai",
+    "agent",
+    "activity",
+    "timeline",
+    "logs"
+  ],
+  "tier": "pro",
+  "category": "AI & Agents",
+  "variants": [
+    {
+      "name": "Agent Activity 1",
+      "slug": "agent-activity-1",
+      "description": "Live activity stream with step status"
+    },
+    {
+      "name": "Agent Activity 2",
+      "slug": "agent-activity-2",
+      "description": "Collapsible run timeline with sub-steps"
+    },
+    {
+      "name": "Agent Activity 3",
+      "slug": "agent-activity-3",
+      "description": "Compact agent status rail"
+    },
+    {
+      "name": "Agent Activity 4",
+      "slug": "agent-activity-4",
+      "description": "Run history table with re-run actions"
+    },
+    {
+      "name": "Agent Activity 5",
+      "slug": "agent-activity-5",
+      "description": "Terminal-style log stream"
+    },
+    {
+      "name": "Agent Activity 6",
+      "slug": "agent-activity-6",
+      "description": "Parallel agent lanes with throughput"
+    },
+    {
+      "name": "Agent Activity 7",
+      "slug": "agent-activity-7",
+      "description": "Run detail with inputs and errors"
+    }
+  ]
+}

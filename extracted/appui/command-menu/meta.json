@@ -1,0 +1,47 @@
+{
+  "slug": "command-menu",
+  "kind": "appui",
+  "name": "Command Menu",
+  "description": "Command palettes and quick search",
+  "tags": [
+    "navigation",
+    "command",
+    "palette",
+    "search",
+    "shortcuts"
+  ],
+  "tier": "pro",
+  "category": "Navigation",
+  "variants": [
+    {
+      "name": "Command Menu 1",
+      "slug": "command-menu-1",
+      "description": "Command palette with grouped results"
+    },
+    {
+      "name": "Command Menu 2",
+      "slug": "command-menu-2",
+      "description": "Command menu with nested pages"
+    },
+    {
+      "name": "Command Menu 3",
+      "slug": "command-menu-3",
+      "description": "Search palette with inline previews"
+    },
+    {
+      "name": "Command Menu 4",
+      "slug": "command-menu-4",
+      "description": "Action menu that collects arguments"
+    },
+    {
+      "name": "Command Menu 5",
+      "slug": "command-menu-5",
+      "description": "Command palette with an AI fallback"
+    },
+    {
+      "name": "Command Menu 6",
+      "slug": "command-menu-6",
+      "description": "Compact command popover"
+    }
+  ]
+}

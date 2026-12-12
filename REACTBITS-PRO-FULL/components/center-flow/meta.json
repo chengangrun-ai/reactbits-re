@@ -1,0 +1,11 @@
+{
+  "name": "Center Flow",
+  "slug": "center-flow",
+  "description": "A hub with pulses flowing out to connected nodes",
+  "tags": [
+    "animation",
+    "effect",
+    "ui"
+  ],
+  "tier": "starter"
+}

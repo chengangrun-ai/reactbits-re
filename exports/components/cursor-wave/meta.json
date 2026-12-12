@@ -1,0 +1,13 @@
+{
+  "name": "Cursor Wave",
+  "slug": "cursor-wave",
+  "description": "A grid of shapes that ripples with the cursor",
+  "tags": [
+    "interactive",
+    "cursor",
+    "background",
+    "canvas",
+    "effect"
+  ],
+  "tier": "starter"
+}

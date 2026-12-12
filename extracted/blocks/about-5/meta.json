@@ -1,0 +1,24 @@
+{
+  "kind": "block",
+  "slug": "about-5",
+  "categoryName": "About",
+  "name": "About 5",
+  "description": "Endless scroll of bento cards",
+  "role": "section",
+  "exportName": "About5",
+  "dependencies": [
+    "lenis"
+  ],
+  "sourcePath": "ts-tailwind/blocks/about/about-5.tsx",
+  "category": "About",
+  "moduleId": "21534",
+  "deps": [
+    "21534",
+    "95155",
+    "86897",
+    "12115",
+    "61426",
+    "52474",
+    "54481"
+  ]
+}

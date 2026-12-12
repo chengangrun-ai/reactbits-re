@@ -1,0 +1,15 @@
+{
+  "name": "Elastic Sticker",
+  "slug": "elastic-sticker",
+  "description": "A sticker you can peel off the page and paste back",
+  "tags": [
+    "interactive",
+    "drag",
+    "sticker",
+    "paper",
+    "webgl",
+    "3d"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

@@ -1,0 +1,310 @@
+{
+  "base": "https://rbp-agentframe-template.vercel.app",
+  "downloaded": [
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/",
+      "path": "sites\\agentframe\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 252301
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/media/4035a0e7e8d7234c-s.p.07q1ylhvf9agl.woff2",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\media\\4035a0e7e8d7234c-s.p.07q1ylhvf9agl.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 21188
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/media/6eb4d44fc7245cf6-s.p.2tnh5gtzxh4fh.woff2",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\media\\6eb4d44fc7245cf6-s.p.2tnh5gtzxh4fh.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 22740
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/media/797e433ab948586e-s.p.1v5bejj26fx9h.woff2",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\media\\797e433ab948586e-s.p.1v5bejj26fx9h.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 23108
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/media/caa3a2e1cccd8315-s.p.0zr6hhvz-h9nw.woff2",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\media\\caa3a2e1cccd8315-s.p.0zr6hhvz-h9nw.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 29288
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/0889ttn7pl-wd.css",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\0889ttn7pl-wd.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 11635
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/0b28p3lq0dqi6.css",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\0b28p3lq0dqi6.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 139551
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/17tuxysuvqwd2.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\17tuxysuvqwd2.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 5598
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/28fkf9f9btak4.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\28fkf9f9btak4.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 28907
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/3sehtyhn4u4zd.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\3sehtyhn4u4zd.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 229378
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/0yjki07z5sfuc.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\0yjki07z5sfuc.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 165771
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/turbopack-34al6sgk-12zs.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\turbopack-34al6sgk-12zs.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 9761
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/3tzmbx7f4irgm.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\3tzmbx7f4irgm.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 22720
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/3dfavv0l2vour.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\3dfavv0l2vour.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 23836
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/38jiyieg-_h7f.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\38jiyieg-_h7f.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 141818
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/3f5e4jdakneyu.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\3f5e4jdakneyu.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 94309
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\0c0hxoamwjsbw.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/images/agentframe-landscape.jpg?dpl=dpl_37AqHU7XD9r9L9URbvwvzboMEhwV",
+      "path": "sites\\agentframe\\images\\agentframe-landscape.jpg",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 139838
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/favicon.ico?favicon.2jtqg0944r_xt.ico",
+      "path": "sites\\agentframe\\favicon.ico",
+      "status": 200,
+      "ct": "image/vnd.microsoft.icon",
+      "size": 550
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/icon.svg?icon.1_5ahzldxjs18.svg",
+      "path": "sites\\agentframe\\icon.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 411
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/apple-icon.png?apple-icon.1fh83d09dhtlw.png",
+      "path": "sites\\agentframe\\apple-icon.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 2488
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/favicon.ico?favicon.2jtqg0944r_xt.ico\\",
+      "path": "sites\\agentframe\\favicon.ico",
+      "status": 200,
+      "ct": "image/vnd.microsoft.icon",
+      "size": 550
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/icon.svg?icon.1_5ahzldxjs18.svg\\",
+      "path": "sites\\agentframe\\icon.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 411
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/apple-icon.png?apple-icon.1fh83d09dhtlw.png\\",
+      "path": "sites\\agentframe\\apple-icon.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 2488
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/site.webmanifest",
+      "path": "sites\\agentframe\\site.webmanifest",
+      "status": 200,
+      "ct": "application/manifest+json; charset=utf-8",
+      "size": 426
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/pricing",
+      "path": "sites\\agentframe\\pricing\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 133412
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/notes",
+      "path": "sites\\agentframe\\notes\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 70297
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1525173193108-4d11106157e8%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80&amp;w=3840&amp;q=75",
+      "path": "sites\\agentframe\\_next\\image\\index.html",
+      "status": 400,
+      "ct": "text/plain; charset=utf-8",
+      "size": 84
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/notes/anatomy-of-a-durable-run",
+      "path": "sites\\agentframe\\notes\\anatomy-of-a-durable-run\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 57217
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/notes/a-workspace-worth-coming-back-to",
+      "path": "sites\\agentframe\\notes\\a-workspace-worth-coming-back-to\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 56376
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/notes/autonomy-needs-a-pause-button",
+      "path": "sites\\agentframe\\notes\\autonomy-needs-a-pause-button\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 57006
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1752225494606-ae09aca08bea%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80&amp;w=3840&amp;q=75",
+      "path": "sites\\agentframe\\_next\\image\\index.html",
+      "status": 400,
+      "ct": "text/plain; charset=utf-8",
+      "size": 84
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1591336538143-3a8838472199%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80&amp;w=3840&amp;q=75",
+      "path": "sites\\agentframe\\_next\\image\\index.html",
+      "status": 400,
+      "ct": "text/plain; charset=utf-8",
+      "size": 84
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/about",
+      "path": "sites\\agentframe\\about\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 49280
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\index.html",
+      "status": 404,
+      "ct": "text/plain; charset=utf-8",
+      "size": 9
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/images/agentframe-landscape.jpg",
+      "path": "sites\\agentframe\\images\\agentframe-landscape.jpg",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 139838
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/icon-192.png",
+      "path": "sites\\agentframe\\icon-192.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 2728
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/icon-512.png",
+      "path": "sites\\agentframe\\icon-512.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 8239
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/0hwhp5v9zq6yt.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\0hwhp5v9zq6yt.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30482
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/0kqc0bqw7nf1k.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\0kqc0bqw7nf1k.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 23544
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable/chunks/03nlifkr_qn72.js",
+      "path": "sites\\agentframe\\_next\\static\\immutable\\chunks\\03nlifkr_qn72.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 8868
+    }
+  ],
+  "failed": [
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1525173193108-4d11106157e8%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80&amp;w=3840&amp;q=75",
+      "status": 400
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1752225494606-ae09aca08bea%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80&amp;w=3840&amp;q=75",
+      "status": 400
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1591336538143-3a8838472199%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80&amp;w=3840&amp;q=75",
+      "status": 400
+    },
+    {
+      "url": "https://rbp-agentframe-template.vercel.app/_next/static/immutable",
+      "status": 404
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+/**
+ * showcase
+ * slug: showcase
+ * Recovered from the public React Bits Pro docs bundle (offline copy).
+ */
+{
+15129:(e,
+t,
+a)=>{
+a.r(t),
+a.d(t,{
+default:()=>x,
+entries:()=>h
+});
+var s=a(95155),
+i=a(18340),
+r=a(62810),
+l=a(86729),
+n=a(24932),
+o=a(44915),
+d=a(94486),
+c=a(75685),
+u=a(24992),
+m=a(98591);
+let h=[{
+slug:"showcase-1",
+component:r.Showcase1,
+minHeight:730
+},{
+slug:"showcase-2",
+component:l.Showcase2,
+minHeight:950
+},{
+slug:"showcase-3",
+component:n.Showcase3,
+minHeight:720
+},{
+slug:"showcase-4",
+component:o.default,
+minHeight:900
+},{
+slug:"showcase-5",
+component:d.default,
+minHeight:900
+},{
+slug:"showcase-6",
+component:c.Showcase6,
+minHeight:900
+},{
+slug:"showcase-7",
+component:u.Showcase7,
+minHeight:900
+},{
+slug:"showcase-8",
+component:m.Showcase8,
+minHeight:840
+}],
+x=()=>(0,
+s.jsx)(i.H,{
+entries:h
+})
+},

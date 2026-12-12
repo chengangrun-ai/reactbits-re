@@ -1,0 +1,14 @@
+{
+  "name": "Rising Particles",
+  "slug": "rising-particles",
+  "description": "Soft glowing particles drifting upward",
+  "tags": [
+    "background",
+    "particles",
+    "shader",
+    "webgl",
+    "ambient",
+    "glow"
+  ],
+  "tier": "starter"
+}

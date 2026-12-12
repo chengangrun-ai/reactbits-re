@@ -1,0 +1,14 @@
+{
+  "name": "Frame Scrub",
+  "slug": "frame-scrub",
+  "description": "An image sequence that plays as you scroll",
+  "tags": [
+    "scroll",
+    "canvas",
+    "sequence",
+    "sticky",
+    "cinematic",
+    "interactive"
+  ],
+  "tier": "starter"
+}

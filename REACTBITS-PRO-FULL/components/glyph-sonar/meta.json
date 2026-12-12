@@ -1,0 +1,15 @@
+{
+  "name": "Glyph Sonar",
+  "slug": "glyph-sonar",
+  "description": "Sonar pings sweeping a field of glyphs, lighting up drifting shoals",
+  "tags": [
+    "background",
+    "sonar",
+    "radar",
+    "ascii",
+    "interactive",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

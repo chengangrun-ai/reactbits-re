@@ -1,0 +1,78 @@
+{
+  "slug": "list",
+  "kind": "appui",
+  "name": "List",
+  "description": "Lists, feeds, queues and trees",
+  "tags": [
+    "list",
+    "rows",
+    "feed",
+    "queue",
+    "leaderboard",
+    "tree"
+  ],
+  "tier": "pro",
+  "category": "Data",
+  "variants": [
+    {
+      "name": "List 1",
+      "slug": "list-1",
+      "description": "Metric rows that expand to explain"
+    },
+    {
+      "name": "List 2",
+      "slug": "list-2",
+      "description": "Ranked spend list with a period switch"
+    },
+    {
+      "name": "List 3",
+      "slug": "list-3",
+      "description": "Security event feed with filters"
+    },
+    {
+      "name": "List 4",
+      "slug": "list-4",
+      "description": "Reorderable publishing queue"
+    },
+    {
+      "name": "List 5",
+      "slug": "list-5",
+      "description": "Asset library with bulk actions"
+    },
+    {
+      "name": "List 6",
+      "slug": "list-6",
+      "description": "Webhook delivery log with payloads"
+    },
+    {
+      "name": "List 7",
+      "slug": "list-7",
+      "description": "Supplier directory with search"
+    },
+    {
+      "name": "List 8",
+      "slug": "list-8",
+      "description": "Inbox with archive, snooze and undo"
+    },
+    {
+      "name": "List 9",
+      "slug": "list-9",
+      "description": "Contact list with an alphabet rail"
+    },
+    {
+      "name": "List 10",
+      "slug": "list-10",
+      "description": "Runbook checklist with progress"
+    },
+    {
+      "name": "List 11",
+      "slug": "list-11",
+      "description": "Support leaderboard with rank changes"
+    },
+    {
+      "name": "List 12",
+      "slug": "list-12",
+      "description": "File tree with keyboard navigation"
+    }
+  ]
+}

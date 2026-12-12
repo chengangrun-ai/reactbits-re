@@ -1,0 +1,256 @@
+{
+ "title": "Agent Kit | React Bits Pro",
+ "text": "Agent Kit\n\nDesign skills, page prompts and full-page recipes you hand to your AI agent.\n\nAll\n20\nSkills\n8\nPrompts\n8\nRecipes\n3\nSetup\n1\nReact Bits Pro Skill\n\nTeach your agent to install and use React Bits Pro components and blocks correctly on the first try.\n\nView\nSetup\nApple Minimal\n\nBuild product landing pages with Apple's restraint: one idea per viewport, a giant type scale, generous negative space, and the product as the only hero.\n\nView\nSkill\nCorporate Trust\n\nBuild enterprise, finance and healthcare pages where credibility is the entire design objective: a conservative palette, a ranked trust ladder, dense organised proof and a demo-request form that a procurement committee finds legible.\n\nView\nSkill\nEditorial\n\nBuild magazine-grade editorial landing pages with a real serif display face, an asymmetric 12-column grid, controlled measure in ch, correct drop caps and pull quotes, hairline rules, and images that bleed and break the grid.\n\nView\nSkill\nLuxury Serif\n\nBuild high-end fashion, hospitality and jewellery pages where restraint reads as expensive: a high-contrast display serif, wide small-caps tracking, hairline rules and slow, deliberate motion.\n\nView\nSkill\nNeobrutalism\n\nBuild loud neobrutalist landing pages with 3px black borders, hard offset shadows with zero blur, saturated flat colour blocks, and chunky type that physically moves when you press it.\n\nView\nSkill\nPlayful Motion\n\nBuild energetic consumer product pages driven by real spring physics: staggered reveals, scroll-linked transforms, oversized rounded geometry and micro-interactions that stay purposeful and never fight the reader.\n\nView\nSkill\nSwiss Grid\n\nBuild landing pages in the International Typographic Style: a visible 12-column modular grid, flush-left grotesque type at three sizes, and one accent used as data.\n\nView\nSkill\nFree\nTerminal Dark\n\nBuild developer-tool landing pages that read as software: dark-first surfaces, real compiling code as the hero, terminal motifs, hairline borders, and syntax as palette.\n\nView\nCopy for AI\nSkill\nAgency\n\nBuild a studio site where the work is the pitch: selected projects, a real process, named people, and an enquiry form that filters for the clients you want.\n\nView\nPrompt\nConsumer Hardware\n\nBuild a product page for a physical consumer device: desire before specs, one honest hero photograph, a spec table buyers actually read, and shipping, warranty and returns resolved before the visitor hunts for them.\n\nView\nPrompt\nDeveloper Tool\n\nBuild a landing page for engineers: real code in the hero, a copy-paste quickstart, honest benchmarks, credible open-source signals, and zero marketing tics that close tabs.\n\nView\nPrompt\nEcommerce Brand\n\nBuild a DTC product page where every unanswered question is a lost sale: hero shot, product story, sizing, variants, shipping and returns as conversion levers, honest reviews, and a mobile-first sticky add-to-cart.\n\nView\nPrompt\nFintech\n\nBuild a financial product page where trust is the design problem: licensing, deposit protection, security, fee transparency, and required risk disclosures placed to convert.\n\nView\nPrompt\nFitness\n\nBuild a fitness page that converts an emotional decision into a booked trial: transformation framing without unfounded claims, schedule UI that works on mobile, honest proof, and transparent pricing.\n\nView\nPrompt\nReal Estate\n\nBuild a property page where imagery does the selling for a single listing, development launch, or brokerage, with a shot-ordered gallery, mobile-readable floor plans, spec tables, and a viewing-request conversion.\n\nView\nPrompt\nSaaS Landing Page\n\nBuild a SaaS landing page that converts self-serve signups through problem framing, product proof, objection handling, pricing clarity, and a single dominant CTA.\n\nView\nPrompt\nAgency Homepage\n\nA tested 10-block arrangement that assembles a complete creative or technical studio homepage (positioning through enquiry) from React Bits Pro blocks in one prompt.\n\nView\nRecipe\nProduct Launch Page\n\nA tested block arrangement that assembles a full product-launch page from React Bits Pro blocks (announcement hero through waitlist capture) in one prompt.\n\nView\nRecipe\nSaaS Homepage\n\nA tested 13-block arrangement that assembles a complete self-serve B2B SaaS homepage (navigation through footer) from React Bits Pro blocks in one prompt.\n\nView\nRecipe",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Agent Kit"
+  },
+  {
+   "tag": "p",
+   "text": "Design skills, page prompts and full-page recipes you hand to your AI agent."
+  },
+  {
+   "tag": "li",
+   "text": "React Bits Pro Skill\n\nTeach your agent to install and use React Bits Pro components and blocks correctly on the first try.\n\nView\nSetup"
+  },
+  {
+   "tag": "h2",
+   "text": "React Bits Pro Skill"
+  },
+  {
+   "tag": "p",
+   "text": "Teach your agent to install and use React Bits Pro components and blocks correctly on the first try."
+  },
+  {
+   "tag": "li",
+   "text": "Apple Minimal\n\nBuild product landing pages with Apple's restraint: one idea per viewport, a giant type scale, generous negative space, and the product as the only hero.\n\nView\nSkill"
+  },
+  {
+   "tag": "h2",
+   "text": "Apple Minimal"
+  },
+  {
+   "tag": "p",
+   "text": "Build product landing pages with Apple's restraint: one idea per viewport, a giant type scale, generous negative space, and the product as the only hero."
+  },
+  {
+   "tag": "li",
+   "text": "Corporate Trust\n\nBuild enterprise, finance and healthcare pages where credibility is the entire design objective: a conservative palette, a ranked trust ladder, dense organised proof and a demo-request form that a procurement committee finds legible.\n\nView\nSkill"
+  },
+  {
+   "tag": "h2",
+   "text": "Corporate Trust"
+  },
+  {
+   "tag": "p",
+   "text": "Build enterprise, finance and healthcare pages where credibility is the entire design objective: a conservative palette, a ranked trust ladder, dense organised proof and a demo-request form that a procurement committee finds legible."
+  },
+  {
+   "tag": "li",
+   "text": "Editorial\n\nBuild magazine-grade editorial landing pages with a real serif display face, an asymmetric 12-column grid, controlled measure in ch, correct drop caps and pull quotes, hairline rules, and images that bleed and break the grid.\n\nView\nSkill"
+  },
+  {
+   "tag": "h2",
+   "text": "Editorial"
+  },
+  {
+   "tag": "p",
+   "text": "Build magazine-grade editorial landing pages with a real serif display face, an asymmetric 12-column grid, controlled measure in ch, correct drop caps and pull quotes, hairline rules, and images that bleed and break the grid."
+  },
+  {
+   "tag": "li",
+   "text": "Luxury Serif\n\nBuild high-end fashion, hospitality and jewellery pages where restraint reads as expensive: a high-contrast display serif, wide small-caps tracking, hairline rules and slow, deliberate motion.\n\nView\nSkill"
+  },
+  {
+   "tag": "h2",
+   "text": "Luxury Serif"
+  },
+  {
+   "tag": "p",
+   "text": "Build high-end fashion, hospitality and jewellery pages where restraint reads as expensive: a high-contrast display serif, wide small-caps tracking, hairline rules and slow, deliberate motion."
+  },
+  {
+   "tag": "li",
+   "text": "Neobrutalism\n\nBuild loud neobrutalist landing pages with 3px black borders, hard offset shadows with zero blur, saturated flat colour blocks, and chunky type that physically moves when you press it.\n\nView\nSkill"
+  },
+  {
+   "tag": "h2",
+   "text": "Neobrutalism"
+  },
+  {
+   "tag": "p",
+   "text": "Build loud neobrutalist landing pages with 3px black borders, hard offset shadows with zero blur, saturated flat colour blocks, and chunky type that physically moves when you press it."
+  },
+  {
+   "tag": "li",
+   "text": "Playful Motion\n\nBuild energetic consumer product pages driven by real spring physics: staggered reveals, scroll-linked transforms, oversized rounded geometry and micro-interactions that stay purposeful and never fight the reader.\n\nView\nSkill"
+  },
+  {
+   "tag": "h2",
+   "text": "Playful Motion"
+  },
+  {
+   "tag": "p",
+   "text": "Build energetic consumer product pages driven by real spring physics: staggered reveals, scroll-linked transforms, oversized rounded geometry and micro-interactions that stay purposeful and never fight the reader."
+  },
+  {
+   "tag": "li",
+   "text": "Swiss Grid\n\nBuild landing pages in the International Typographic Style: a visible 12-column modular grid, flush-left grotesque type at three sizes, and one accent used as data.\n\nView\nSkill"
+  },
+  {
+   "tag": "h2",
+   "text": "Swiss Grid"
+  },
+  {
+   "tag": "p",
+   "text": "Build landing pages in the International Typographic Style: a visible 12-column modular grid, flush-left grotesque type at three sizes, and one accent used as data."
+  },
+  {
+   "tag": "li",
+   "text": "Free\nTerminal Dark\n\nBuild developer-tool landing pages that read as software: dark-first surfaces, real compiling code as the hero, terminal motifs, hairline borders, and syntax as palette.\n\nView\nCopy for AI\nSkill"
+  },
+  {
+   "tag": "h2",
+   "text": "Terminal Dark"
+  },
+  {
+   "tag": "p",
+   "text": "Build developer-tool landing pages that read as software: dark-first surfaces, real compiling code as the hero, terminal motifs, hairline borders, and syntax as palette."
+  },
+  {
+   "tag": "li",
+   "text": "Agency\n\nBuild a studio site where the work is the pitch: selected projects, a real process, named people, and an enquiry form that filters for the clients you want.\n\nView\nPrompt"
+  },
+  {
+   "tag": "h2",
+   "text": "Agency"
+  },
+  {
+   "tag": "p",
+   "text": "Build a studio site where the work is the pitch: selected projects, a real process, named people, and an enquiry form that filters for the clients you want."
+  },
+  {
+   "tag": "li",
+   "text": "Consumer Hardware\n\nBuild a product page for a physical consumer device: desire before specs, one honest hero photograph, a spec table buyers actually read, and shipping, warranty and returns resolved before the visitor hunts for them.\n\nView\nPrompt"
+  },
+  {
+   "tag": "h2",
+   "text": "Consumer Hardware"
+  },
+  {
+   "tag": "p",
+   "text": "Build a product page for a physical consumer device: desire before specs, one honest hero photograph, a spec table buyers actually read, and shipping, warranty and returns resolved before the visitor hunts for them."
+  },
+  {
+   "tag": "li",
+   "text": "Developer Tool\n\nBuild a landing page for engineers: real code in the hero, a copy-paste quickstart, honest benchmarks, credible open-source signals, and zero marketing tics that close tabs.\n\nView\nPrompt"
+  },
+  {
+   "tag": "h2",
+   "text": "Developer Tool"
+  },
+  {
+   "tag": "p",
+   "text": "Build a landing page for engineers: real code in the hero, a copy-paste quickstart, honest benchmarks, credible open-source signals, and zero marketing tics that close tabs."
+  },
+  {
+   "tag": "li",
+   "text": "Ecommerce Brand\n\nBuild a DTC product page where every unanswered question is a lost sale: hero shot, product story, sizing, variants, shipping and returns as conversion levers, honest reviews, and a mobile-first sticky add-to-cart.\n\nView\nPrompt"
+  },
+  {
+   "tag": "h2",
+   "text": "Ecommerce Brand"
+  },
+  {
+   "tag": "p",
+   "text": "Build a DTC product page where every unanswered question is a lost sale: hero shot, product story, sizing, variants, shipping and returns as conversion levers, honest reviews, and a mobile-first sticky add-to-cart."
+  },
+  {
+   "tag": "li",
+   "text": "Fintech\n\nBuild a financial product page where trust is the design problem: licensing, deposit protection, security, fee transparency, and required risk disclosures placed to convert.\n\nView\nPrompt"
+  },
+  {
+   "tag": "h2",
+   "text": "Fintech"
+  },
+  {
+   "tag": "p",
+   "text": "Build a financial product page where trust is the design problem: licensing, deposit protection, security, fee transparency, and required risk disclosures placed to convert."
+  },
+  {
+   "tag": "li",
+   "text": "Fitness\n\nBuild a fitness page that converts an emotional decision into a booked trial: transformation framing without unfounded claims, schedule UI that works on mobile, honest proof, and transparent pricing.\n\nView\nPrompt"
+  },
+  {
+   "tag": "h2",
+   "text": "Fitness"
+  },
+  {
+   "tag": "p",
+   "text": "Build a fitness page that converts an emotional decision into a booked trial: transformation framing without unfounded claims, schedule UI that works on mobile, honest proof, and transparent pricing."
+  },
+  {
+   "tag": "li",
+   "text": "Real Estate\n\nBuild a property page where imagery does the selling for a single listing, development launch, or brokerage, with a shot-ordered gallery, mobile-readable floor plans, spec tables, and a viewing-request conversion.\n\nView\nPrompt"
+  },
+  {
+   "tag": "h2",
+   "text": "Real Estate"
+  },
+  {
+   "tag": "p",
+   "text": "Build a property page where imagery does the selling for a single listing, development launch, or brokerage, with a shot-ordered gallery, mobile-readable floor plans, spec tables, and a viewing-request conversion."
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Landing Page\n\nBuild a SaaS landing page that converts self-serve signups through problem framing, product proof, objection handling, pricing clarity, and a single dominant CTA.\n\nView\nPrompt"
+  },
+  {
+   "tag": "h2",
+   "text": "SaaS Landing Page"
+  },
+  {
+   "tag": "p",
+   "text": "Build a SaaS landing page that converts self-serve signups through problem framing, product proof, objection handling, pricing clarity, and a single dominant CTA."
+  },
+  {
+   "tag": "li",
+   "text": "Agency Homepage\n\nA tested 10-block arrangement that assembles a complete creative or technical studio homepage (positioning through enquiry) from React Bits Pro blocks in one prompt.\n\nView\nRecipe"
+  },
+  {
+   "tag": "h2",
+   "text": "Agency Homepage"
+  },
+  {
+   "tag": "p",
+   "text": "A tested 10-block arrangement that assembles a complete creative or technical studio homepage (positioning through enquiry) from React Bits Pro blocks in one prompt."
+  },
+  {
+   "tag": "li",
+   "text": "Product Launch Page\n\nA tested block arrangement that assembles a full product-launch page from React Bits Pro blocks (announcement hero through waitlist capture) in one prompt.\n\nView\nRecipe"
+  },
+  {
+   "tag": "h2",
+   "text": "Product Launch Page"
+  },
+  {
+   "tag": "p",
+   "text": "A tested block arrangement that assembles a full product-launch page from React Bits Pro blocks (announcement hero through waitlist capture) in one prompt."
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Homepage\n\nA tested 13-block arrangement that assembles a complete self-serve B2B SaaS homepage (navigation through footer) from React Bits Pro blocks in one prompt.\n\nView\nRecipe"
+  },
+  {
+   "tag": "h2",
+   "text": "SaaS Homepage"
+  },
+  {
+   "tag": "p",
+   "text": "A tested 13-block arrangement that assembles a complete self-serve B2B SaaS homepage (navigation through footer) from React Bits Pro blocks in one prompt."
+  }
+ ],
+ "html": 96064
+}

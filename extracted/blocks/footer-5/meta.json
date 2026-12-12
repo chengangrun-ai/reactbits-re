@@ -1,0 +1,28 @@
+{
+  "kind": "block",
+  "slug": "footer-5",
+  "categoryName": "Footer",
+  "name": "Footer 5",
+  "description": "Card footer with a staggered fade",
+  "role": "footer",
+  "exportName": "Footer5",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "sourcePath": "ts-tailwind/blocks/footer/footer-5.tsx",
+  "category": "Footer",
+  "moduleId": "59746",
+  "deps": [
+    "59746",
+    "95155",
+    "86897",
+    "45006",
+    "1604",
+    "12115",
+    "61426",
+    "52474",
+    "16499",
+    "60936",
+    "36962"
+  ]
+}

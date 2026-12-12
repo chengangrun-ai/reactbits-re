@@ -1,0 +1,52 @@
+{
+  "slug": "app-dialog",
+  "kind": "appui",
+  "name": "App Dialog",
+  "description": "Dialogs, drawers, sheets and menus",
+  "tags": [
+    "overlay",
+    "dialog",
+    "modal",
+    "drawer",
+    "popover"
+  ],
+  "tier": "pro",
+  "category": "Overlays",
+  "variants": [
+    {
+      "name": "App Dialog 1",
+      "slug": "app-dialog-1",
+      "description": "Standard dialog with a footer"
+    },
+    {
+      "name": "App Dialog 2",
+      "slug": "app-dialog-2",
+      "description": "Delete confirmation by typing the name"
+    },
+    {
+      "name": "App Dialog 3",
+      "slug": "app-dialog-3",
+      "description": "Form dialog with validation"
+    },
+    {
+      "name": "App Dialog 4",
+      "slug": "app-dialog-4",
+      "description": "Multi-step dialog with progress"
+    },
+    {
+      "name": "App Dialog 5",
+      "slug": "app-dialog-5",
+      "description": "Side drawer with an unsaved guard"
+    },
+    {
+      "name": "App Dialog 6",
+      "slug": "app-dialog-6",
+      "description": "Detail sheet with metadata"
+    },
+    {
+      "name": "App Dialog 7",
+      "slug": "app-dialog-7",
+      "description": "Menus, submenus and shortcuts"
+    }
+  ]
+}

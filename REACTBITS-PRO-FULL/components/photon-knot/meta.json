@@ -1,0 +1,16 @@
+{
+  "name": "Photon Knot",
+  "slug": "photon-knot",
+  "description": "A translucent ribbon of light tied into a slowly turning knot",
+  "tags": [
+    "background",
+    "3d",
+    "webgl",
+    "ribbon",
+    "light",
+    "interactive",
+    "knot"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

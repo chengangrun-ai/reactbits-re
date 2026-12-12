@@ -1,0 +1,14 @@
+{
+  "name": "Landscape",
+  "slug": "landscape",
+  "description": "An endless landscape rolling toward the horizon",
+  "tags": [
+    "background",
+    "shader",
+    "landscape",
+    "terrain",
+    "webgl",
+    "3d"
+  ],
+  "tier": "starter"
+}

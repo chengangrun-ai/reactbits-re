@@ -1,0 +1,61 @@
+/**
+ * comparison
+ * slug: comparison
+ * Recovered from the public React Bits Pro docs bundle (offline copy).
+ */
+46049:(e,
+t,
+a)=>{
+a.r(t),
+a.d(t,{
+default:()=>h,
+entries:()=>u
+});
+var r=a(95155),
+s=a(18340),
+l=a(51922),
+i=a(78305),
+n=a(50684),
+d=a(55595),
+o=a(93102),
+c=a(31005),
+x=a(92120),
+m=a(58311);
+let u=[{
+slug:"comparison-1",
+component:l.default,
+minHeight:560
+},{
+slug:"comparison-2",
+component:i.default,
+minHeight:1200
+},{
+slug:"comparison-3",
+component:n.default,
+minHeight:730
+},{
+slug:"comparison-4",
+component:d.default,
+minHeight:700
+},{
+slug:"comparison-5",
+component:o.default,
+minHeight:820
+},{
+slug:"comparison-6",
+component:c.default,
+minHeight:900
+},{
+slug:"comparison-7",
+component:x.default,
+minHeight:780
+},{
+slug:"comparison-8",
+component:m.default,
+minHeight:880
+}],
+h=()=>(0,
+r.jsx)(s.H,{
+entries:u
+})
+},

@@ -1,0 +1,15 @@
+{
+  "name": "Vapor Type",
+  "slug": "vapor-type",
+  "description": "Words that condense out of vapor and drift away",
+  "tags": [
+    "text",
+    "animation",
+    "particles",
+    "webgl",
+    "interactive",
+    "reveal"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

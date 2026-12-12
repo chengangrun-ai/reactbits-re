@@ -1,0 +1,71 @@
+{
+  "slug": "monitoring",
+  "kind": "appui",
+  "name": "Monitoring",
+  "description": "Service health, alerts and incidents",
+  "tags": [
+    "monitoring",
+    "observability",
+    "metrics",
+    "charts",
+    "alerts",
+    "incidents",
+    "uptime",
+    "logs",
+    "slo"
+  ],
+  "tier": "pro",
+  "category": "Data",
+  "variants": [
+    {
+      "name": "Monitoring 1",
+      "slug": "monitoring-1",
+      "description": "Platform health with an incident feed"
+    },
+    {
+      "name": "Monitoring 2",
+      "slug": "monitoring-2",
+      "description": "Live metric stream with a threshold"
+    },
+    {
+      "name": "Monitoring 3",
+      "slug": "monitoring-3",
+      "description": "Incident detail with a response timeline"
+    },
+    {
+      "name": "Monitoring 4",
+      "slug": "monitoring-4",
+      "description": "Alert inbox with silencing"
+    },
+    {
+      "name": "Monitoring 5",
+      "slug": "monitoring-5",
+      "description": "Live log tail with level filters"
+    },
+    {
+      "name": "Monitoring 6",
+      "slug": "monitoring-6",
+      "description": "Uptime grid with daily status bars"
+    },
+    {
+      "name": "Monitoring 7",
+      "slug": "monitoring-7",
+      "description": "Fleet table with utilization meters"
+    },
+    {
+      "name": "Monitoring 8",
+      "slug": "monitoring-8",
+      "description": "Response times with a latency histogram"
+    },
+    {
+      "name": "Monitoring 9",
+      "slug": "monitoring-9",
+      "description": "Live run queue grouped by state"
+    },
+    {
+      "name": "Monitoring 10",
+      "slug": "monitoring-10",
+      "description": "Error budgets with a burn-down chart"
+    }
+  ]
+}

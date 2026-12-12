@@ -1,0 +1,63 @@
+{
+  "slug": "filtering",
+  "kind": "appui",
+  "name": "Filtering",
+  "description": "Filters and query builders",
+  "tags": [
+    "filter",
+    "facet",
+    "refine",
+    "search",
+    "query",
+    "sort"
+  ],
+  "tier": "pro",
+  "category": "Data",
+  "variants": [
+    {
+      "name": "Filtering 1",
+      "slug": "filtering-1",
+      "description": "Faceted product filters with swatches"
+    },
+    {
+      "name": "Filtering 2",
+      "slug": "filtering-2",
+      "description": "Filter drawer with a live count"
+    },
+    {
+      "name": "Filtering 3",
+      "slug": "filtering-3",
+      "description": "Query builder driving a live table"
+    },
+    {
+      "name": "Filtering 4",
+      "slug": "filtering-4",
+      "description": "Log explorer with a volume chart"
+    },
+    {
+      "name": "Filtering 5",
+      "slug": "filtering-5",
+      "description": "Property search filters"
+    },
+    {
+      "name": "Filtering 6",
+      "slug": "filtering-6",
+      "description": "Candidate search by skills and pay"
+    },
+    {
+      "name": "Filtering 7",
+      "slug": "filtering-7",
+      "description": "Facet bar over an asset grid"
+    },
+    {
+      "name": "Filtering 8",
+      "slug": "filtering-8",
+      "description": "Flight filters with time ranges"
+    },
+    {
+      "name": "Filtering 9",
+      "slug": "filtering-9",
+      "description": "Cuisine pills with rating filters"
+    }
+  ]
+}

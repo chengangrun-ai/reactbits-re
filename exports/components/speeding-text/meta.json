@@ -1,0 +1,14 @@
+{
+  "name": "Speeding Text",
+  "slug": "speeding-text",
+  "description": "Numbers or words that change with a speed blur",
+  "tags": [
+    "text",
+    "marquee",
+    "speed",
+    "motion",
+    "blur",
+    "kinetic"
+  ],
+  "tier": "starter"
+}

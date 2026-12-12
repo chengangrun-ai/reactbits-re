@@ -1,0 +1,52 @@
+{
+  "slug": "prompt-input",
+  "kind": "appui",
+  "name": "Prompt Input",
+  "description": "Prompt bars and message composers",
+  "tags": [
+    "ai",
+    "prompt",
+    "composer",
+    "input",
+    "textarea"
+  ],
+  "tier": "pro",
+  "category": "AI & Agents",
+  "variants": [
+    {
+      "name": "Prompt Input 1",
+      "slug": "prompt-input-1",
+      "description": "Composer with slash commands and files"
+    },
+    {
+      "name": "Prompt Input 2",
+      "slug": "prompt-input-2",
+      "description": "Prompt box with model and tool toggles"
+    },
+    {
+      "name": "Prompt Input 3",
+      "slug": "prompt-input-3",
+      "description": "Prompt launcher with suggestion chips"
+    },
+    {
+      "name": "Prompt Input 4",
+      "slug": "prompt-input-4",
+      "description": "Prompt template editor with variables"
+    },
+    {
+      "name": "Prompt Input 5",
+      "slug": "prompt-input-5",
+      "description": "Prompt input with file uploads"
+    },
+    {
+      "name": "Prompt Input 6",
+      "slug": "prompt-input-6",
+      "description": "Prompt bar with @ mentions"
+    },
+    {
+      "name": "Prompt Input 7",
+      "slug": "prompt-input-7",
+      "description": "Prompt with ask, agent and edit modes"
+    }
+  ]
+}

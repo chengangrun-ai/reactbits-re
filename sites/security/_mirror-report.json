@@ -1,0 +1,322 @@
+{
+  "base": "https://rbp-security-template.vercel.app",
+  "count": 42,
+  "ok": [
+    {
+      "url": "https://rbp-security-template.vercel.app/",
+      "path": "sites\\security\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 176861
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/media/68d403cf9f2c68c5-s.p.f9f15f61.woff2",
+      "path": "sites\\security\\_next\\static\\media\\68d403cf9f2c68c5-s.p.f9f15f61.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 50924
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/media/797e433ab948586e-s.p.29207c2f.woff2",
+      "path": "sites\\security\\_next\\static\\media\\797e433ab948586e-s.p.29207c2f.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 23108
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/media/caa3a2e1cccd8315-s.p.3b6cae6d.woff2",
+      "path": "sites\\security\\_next\\static\\media\\caa3a2e1cccd8315-s.p.3b6cae6d.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 29288
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/9a04468060cfff78.css",
+      "path": "sites\\security\\_next\\static\\chunks\\9a04468060cfff78.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 46057
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/9509aec5d75af5f6.js",
+      "path": "sites\\security\\_next\\static\\chunks\\9509aec5d75af5f6.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 13298
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/756ddf5e8fd9bbb5.js",
+      "path": "sites\\security\\_next\\static\\chunks\\756ddf5e8fd9bbb5.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224743
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/99f3e17d91a38917.js",
+      "path": "sites\\security\\_next\\static\\chunks\\99f3e17d91a38917.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 161872
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/turbopack-c2f155dfbec67a39.js",
+      "path": "sites\\security\\_next\\static\\chunks\\turbopack-c2f155dfbec67a39.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10653
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/9de8a5e2301a73a0.js",
+      "path": "sites\\security\\_next\\static\\chunks\\9de8a5e2301a73a0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 20402
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/16124045fc9acd5a.js",
+      "path": "sites\\security\\_next\\static\\chunks\\16124045fc9acd5a.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 118617
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/4fd93823156e59e8.js",
+      "path": "sites\\security\\_next\\static\\chunks\\4fd93823156e59e8.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30885
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/15ac4acf6b48e0d3.js",
+      "path": "sites\\security\\_next\\static\\chunks\\15ac4acf6b48e0d3.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 972509
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/a6dad97d9634a72d.js",
+      "path": "sites\\security\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/9a04468060cfff78.css?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\9a04468060cfff78.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 46057
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/9509aec5d75af5f6.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\9509aec5d75af5f6.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 13298
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/756ddf5e8fd9bbb5.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\756ddf5e8fd9bbb5.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224743
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/99f3e17d91a38917.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\99f3e17d91a38917.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 161872
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/turbopack-c2f155dfbec67a39.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\turbopack-c2f155dfbec67a39.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10653
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/9de8a5e2301a73a0.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\9de8a5e2301a73a0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 20402
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/16124045fc9acd5a.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\16124045fc9acd5a.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 118617
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/4fd93823156e59e8.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\4fd93823156e59e8.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30885
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/15ac4acf6b48e0d3.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\15ac4acf6b48e0d3.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 972509
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/favicon-16x16.png",
+      "path": "sites\\security\\favicon-16x16.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15542
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/favicon.ico?favicon.0b3bf435.ico",
+      "path": "sites\\security\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/favicon.ico",
+      "path": "sites\\security\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/apple-icon.png",
+      "path": "sites\\security\\apple-icon.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15542
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/a6dad97d9634a72d.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW",
+      "path": "sites\\security\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/9de8a5e2301a73a0.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW\\",
+      "path": "sites\\security\\_next\\static\\chunks\\9de8a5e2301a73a0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 20402
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/16124045fc9acd5a.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW\\",
+      "path": "sites\\security\\_next\\static\\chunks\\16124045fc9acd5a.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 118617
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/4fd93823156e59e8.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW\\",
+      "path": "sites\\security\\_next\\static\\chunks\\4fd93823156e59e8.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30885
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/15ac4acf6b48e0d3.js?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW\\",
+      "path": "sites\\security\\_next\\static\\chunks\\15ac4acf6b48e0d3.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 972509
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/_next/static/chunks/9a04468060cfff78.css?dpl=dpl_E2H9q4drqXDkvcVw3KqJMtmjSQVW\\",
+      "path": "sites\\security\\_next\\static\\chunks\\9a04468060cfff78.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 46057
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/favicon.ico?favicon.0b3bf435.ico\\",
+      "path": "sites\\security\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/site.webmanifest",
+      "path": "sites\\security\\site.webmanifest",
+      "status": 200,
+      "ct": "application/manifest+json; charset=utf-8",
+      "size": 620
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/sample-video-2.mp4",
+      "path": "sites\\security\\sample-video-2.mp4",
+      "status": 200,
+      "ct": "video/mp4",
+      "size": 1573928
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/testimonials/person-1.jpg",
+      "path": "sites\\security\\testimonials\\person-1.jpg",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 34876
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/testimonials/person-2.jpg",
+      "path": "sites\\security\\testimonials\\person-2.jpg",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 56954
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/testimonials/person-3.jpg",
+      "path": "sites\\security\\testimonials\\person-3.jpg",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 52091
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/icon-192.png",
+      "path": "sites\\security\\icon-192.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15542
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/icon-512.png",
+      "path": "sites\\security\\icon-512.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15542
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/icon-maskable.png",
+      "path": "sites\\security\\icon-maskable.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15542
+    }
+  ],
+  "bad": [
+    {
+      "url": "https://rbp-security-template.vercel.app/favicon-16x16.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/apple-icon.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/icon-192.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/icon-512.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-security-template.vercel.app/icon-maskable.png",
+      "status": 404
+    }
+  ]
+}

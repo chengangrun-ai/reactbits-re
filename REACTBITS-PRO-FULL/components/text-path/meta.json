@@ -1,0 +1,10 @@
+{
+  "name": "Text Path",
+  "slug": "text-path",
+  "description": "Text that flows along a curved path",
+  "tags": [
+    "animation",
+    "text"
+  ],
+  "tier": "starter"
+}

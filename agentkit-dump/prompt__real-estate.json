@@ -1,0 +1,144 @@
+{
+ "title": "Real Estate Prompt | React Bits Pro",
+ "text": "Agent Kit\nReal Estate\nSave\n\nBuild a property page where imagery does the selling for a single listing, development launch, or brokerage, with a shot-ordered gallery, mobile-readable floor plans, spec tables, and a viewing-request conversion.\n\nOne section, three design skills\n\nThe same hero and navigation, written to the Real Estate prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks.\n\n1Rendered through skill-luxury-serif\n2Rendered through skill-corporate-trust\n3Rendered through skill-terminal-dark\n\nPrompt·Property·15 sections·2,844 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/prompt-real-estate\n\nProperty is a high-value, slow decision, and photography does most of the work. Most agent-built property pages fail on the parts that matter: a weak first image that kills the listing before the scroll, floor plans that are unreadable on a phone, missing spec facts a serious buyer needs, and a viewing form buried below the fold.\n\nThis prompt defines the three distinct structures for single listings, development launches, and brokerages, plus the gallery shot list and ordering, floor-plan presentation for mobile, the specification table, neighbourhood context that works without a dead map, availability and unit-selector interfaces, price-on-application logic, agent credibility, a general pattern for legal notices, and 30 mistakes that make a property page feel like a scam listing.\n\nWhat is inside\n1. Before you write anything\n2. Primary objective\n3. Structure by page type\n4. Photography and gallery\n5. Floor plans\n6. Specification and detail table\n7. Location and neighbourhood\n8. Virtual tours, video and viewing conversion\n9. Availability and unit selectors (developments)\n10. Price presentation\n11. Legal and regulatory notices\n12. Agent and firm credibility\n13. Accessibility and performance\n14. Common mistakes to avoid\n15. Completion checklist\nReal Estate is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit.\n\nSee plans\nI already have a license\nPairs with\nLuxury Serif\nSkill\nEditorial\nSkill\nAgency Homepage\nRecipe\n\nv1.1.0·Added one property from one shoot (§4) and the open house in the hero (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Real Estate"
+  },
+  {
+   "tag": "p",
+   "text": "Build a property page where imagery does the selling for a single listing, development launch, or brokerage, with a shot-ordered gallery, mobile-readable floor plans, spec tables, and a viewing-request conversion."
+  },
+  {
+   "tag": "h2",
+   "text": "One section, three design skills"
+  },
+  {
+   "tag": "p",
+   "text": "The same hero and navigation, written to the Real Estate prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks."
+  },
+  {
+   "tag": "li",
+   "text": "1Rendered through skill-luxury-serif"
+  },
+  {
+   "tag": "li",
+   "text": "2Rendered through skill-corporate-trust"
+  },
+  {
+   "tag": "li",
+   "text": "3Rendered through skill-terminal-dark"
+  },
+  {
+   "tag": "p",
+   "text": "Prompt·Property·15 sections·2,844 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "Property is a high-value, slow decision, and photography does most of the work. Most agent-built property pages fail on the parts that matter: a weak first image that kills the listing before the scroll, floor plans that are unreadable on a phone, missing spec facts a serious buyer needs, and a viewing form buried below the fold."
+  },
+  {
+   "tag": "p",
+   "text": "This prompt defines the three distinct structures for single listings, development launches, and brokerages, plus the gallery shot list and ordering, floor-plan presentation for mobile, the specification table, neighbourhood context that works without a dead map, availability and unit-selector interfaces, price-on-application logic, agent credibility, a general pattern for legal notices, and 30 mistakes that make a property page feel like a scam listing."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. Before you write anything"
+  },
+  {
+   "tag": "li",
+   "text": "2. Primary objective"
+  },
+  {
+   "tag": "li",
+   "text": "3. Structure by page type"
+  },
+  {
+   "tag": "li",
+   "text": "4. Photography and gallery"
+  },
+  {
+   "tag": "li",
+   "text": "5. Floor plans"
+  },
+  {
+   "tag": "li",
+   "text": "6. Specification and detail table"
+  },
+  {
+   "tag": "li",
+   "text": "7. Location and neighbourhood"
+  },
+  {
+   "tag": "li",
+   "text": "8. Virtual tours, video and viewing conversion"
+  },
+  {
+   "tag": "li",
+   "text": "9. Availability and unit selectors (developments)"
+  },
+  {
+   "tag": "li",
+   "text": "10. Price presentation"
+  },
+  {
+   "tag": "li",
+   "text": "11. Legal and regulatory notices"
+  },
+  {
+   "tag": "li",
+   "text": "12. Agent and firm credibility"
+  },
+  {
+   "tag": "li",
+   "text": "13. Accessibility and performance"
+  },
+  {
+   "tag": "li",
+   "text": "14. Common mistakes to avoid"
+  },
+  {
+   "tag": "li",
+   "text": "15. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "Real Estate is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Luxury Serif\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Editorial\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Agency Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Added one property from one shoot (§4) and the open house in the hero (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted."
+  }
+ ],
+ "html": 14295
+}

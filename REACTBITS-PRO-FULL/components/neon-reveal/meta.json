@@ -1,0 +1,13 @@
+{
+  "name": "Neon Reveal",
+  "slug": "neon-reveal",
+  "description": "A neon tube that lights up and reveals the content below",
+  "tags": [
+    "animation",
+    "effect",
+    "background",
+    "neon",
+    "interactive"
+  ],
+  "tier": "starter"
+}

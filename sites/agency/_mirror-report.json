@@ -1,0 +1,322 @@
+{
+  "base": "https://rbp-agency-template.vercel.app",
+  "count": 42,
+  "ok": [
+    {
+      "url": "https://rbp-agency-template.vercel.app/",
+      "path": "sites\\agency\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 50105
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/media/797e433ab948586e-s.p.dbea232f.woff2",
+      "path": "sites\\agency\\_next\\static\\media\\797e433ab948586e-s.p.dbea232f.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 31288
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "path": "sites\\agency\\_next\\static\\media\\caa3a2e1cccd8315-s.p.853070df.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 28388
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/53fc0b96a2ce8a3d.css",
+      "path": "sites\\agency\\_next\\static\\chunks\\53fc0b96a2ce8a3d.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 32640
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/1776702b6e3c63ca.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\1776702b6e3c63ca.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 13521
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/aa0a7c5c022cbeb9.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\aa0a7c5c022cbeb9.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 38924
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/30ea11065999f7ac.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\30ea11065999f7ac.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224520
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/46555f69f67186d0.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\46555f69f67186d0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 123011
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/turbopack-aad5f1225b14784a.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\turbopack-aad5f1225b14784a.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10689
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/011b9efa1589d64b.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\011b9efa1589d64b.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 22136
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/7340adf74ff47ec0.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\7340adf74ff47ec0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30717
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/b9d427ec5c4c4d41.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\b9d427ec5c4c4d41.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 1444309
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/static/chunks/a6dad97d9634a72d.js",
+      "path": "sites\\agency\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project2.webp&w=640&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.f47bb60fdb.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 28592
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project2.webp&w=750&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.90efd12b82.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 35740
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project2.webp&w=828&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.7b1495d6cb.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 41352
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project2.webp&w=1080&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.9c3e1d2f70.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47716
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project2.webp&w=1200&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.31970eb51e.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47716
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project2.webp&w=1920&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.165919eba6.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47716
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project2.webp&w=2048&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.0e85466ca5.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47716
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project2.webp&w=3840&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.ddb68f2f1f.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47716
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project1.webp&w=640&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.7932568ed5.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 30677
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project1.webp&w=750&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.b0245a4b28.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 38544
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project1.webp&w=828&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.fc090f70ff.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 45044
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project1.webp&w=1080&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.8ebbdebee1.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 63774
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project1.webp&w=1200&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.7cc8600a32.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 63774
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project1.webp&w=1920&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.41823176b1.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 63774
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project1.webp&w=2048&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.c231edb203.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 63774
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/_next/image?url=%2Fimg%2Fmock-project1.webp&w=3840&q=75",
+      "path": "sites\\agency\\_next\\image\\index.html.04e47a719d.html",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 63774
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/favicon-16x16.png",
+      "path": "sites\\agency\\favicon-16x16.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15029
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/favicon.ico?favicon.0b3bf435.ico",
+      "path": "sites\\agency\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/favicon.ico",
+      "path": "sites\\agency\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/apple-icon.png",
+      "path": "sites\\agency\\apple-icon.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15029
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/favicon.ico?favicon.0b3bf435.ico\\",
+      "path": "sites\\agency\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/site.webmanifest",
+      "path": "sites\\agency\\site.webmanifest",
+      "status": 200,
+      "ct": "application/manifest+json; charset=utf-8",
+      "size": 612
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/img/mock-project2.webp",
+      "path": "sites\\agency\\img\\mock-project2.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 47716
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/img/mock-project1.webp",
+      "path": "sites\\agency\\img\\mock-project1.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 63774
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/img/mock-project3.webp",
+      "path": "sites\\agency\\img\\mock-project3.webp",
+      "status": 200,
+      "ct": "image/webp",
+      "size": 32424
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/icon-192.png",
+      "path": "sites\\agency\\icon-192.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15029
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/icon-512.png",
+      "path": "sites\\agency\\icon-512.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15029
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/icon-maskable.png",
+      "path": "sites\\agency\\icon-maskable.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 15029
+    }
+  ],
+  "bad": [
+    {
+      "url": "https://rbp-agency-template.vercel.app/favicon-16x16.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/apple-icon.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/icon-192.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/icon-512.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-agency-template.vercel.app/icon-maskable.png",
+      "status": 404
+    }
+  ]
+}

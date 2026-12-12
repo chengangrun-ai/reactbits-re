@@ -1,0 +1,392 @@
+{
+  "base": "https://rbp-saas-template.vercel.app",
+  "count": 52,
+  "ok": [
+    {
+      "url": "https://rbp-saas-template.vercel.app/",
+      "path": "sites\\saas\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 74128
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/media/797e433ab948586e-s.p.dbea232f.woff2",
+      "path": "sites\\saas\\_next\\static\\media\\797e433ab948586e-s.p.dbea232f.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 31288
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/media/caa3a2e1cccd8315-s.p.853070df.woff2",
+      "path": "sites\\saas\\_next\\static\\media\\caa3a2e1cccd8315-s.p.853070df.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 28388
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/da22af973784fb64.css",
+      "path": "sites\\saas\\_next\\static\\chunks\\da22af973784fb64.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 48529
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/a69667357681350b.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\a69667357681350b.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 18114
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/30ea11065999f7ac.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\30ea11065999f7ac.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224520
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/aa0c7c8fb89a4472.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\aa0c7c8fb89a4472.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 157228
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/turbopack-7c829b661f2f6996.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\turbopack-7c829b661f2f6996.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10653
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/3b638f2d8380e640.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\3b638f2d8380e640.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 31126
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/f4e418c402d7933d.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\f4e418c402d7933d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 129239
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/7340adf74ff47ec0.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\7340adf74ff47ec0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30717
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/98ccb4d597fc3e91.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\98ccb4d597fc3e91.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 63771
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/static/chunks/a6dad97d9634a72d.js",
+      "path": "sites\\saas\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=%2Fdashboardmock.png&w=1920&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.dc638d376f.html",
+      "status": 200,
+      "ct": "image/png",
+      "size": 102342
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=%2Fdashboardmock.png&w=3840&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.e5a7caeac6.html",
+      "status": 200,
+      "ct": "image/png",
+      "size": 102342
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1507003211169-0a1dd7228f2d%3Fw%3D100%26h%3D100%26fit%3Dcrop%26crop%3Dface&w=48&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.5356696506.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 861
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1507003211169-0a1dd7228f2d%3Fw%3D100%26h%3D100%26fit%3Dcrop%26crop%3Dface&w=96&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.ac6bd1ef9b.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1756
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1494790108377-be9c29b29330%3Fw%3D100%26h%3D100%26fit%3Dcrop%26crop%3Dface&w=48&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.9c89852b68.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 901
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1494790108377-be9c29b29330%3Fw%3D100%26h%3D100%26fit%3Dcrop%26crop%3Dface&w=96&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.d73a630203.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1860
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1472099645785-5658abf4ff4e%3Fw%3D100%26h%3D100%26fit%3Dcrop%26crop%3Dface&w=48&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.dbb6d612c8.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 676
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1472099645785-5658abf4ff4e%3Fw%3D100%26h%3D100%26fit%3Dcrop%26crop%3Dface&w=96&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.b5f1e0e85d.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1258
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1438761681033-6461ffad8d80%3Fw%3D100%26h%3D100%26fit%3Dcrop%26crop%3Dface&w=48&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.1c337e8de8.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 910
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1438761681033-6461ffad8d80%3Fw%3D100%26h%3D100%26fit%3Dcrop%26crop%3Dface&w=96&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.0625b54d27.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1765
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1600481453173-55f6a844a4ea%3Fq%3D80%26w%3D750%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=64&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.c23193ef83.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1911
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1600481453173-55f6a844a4ea%3Fq%3D80%26w%3D750%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=128&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.7c9a6867bf.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 5125
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530466015235-1d47696ea847%3Fq%3D80%26w%3D1674%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=64&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.a4b4422a9a.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1166
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1530466015235-1d47696ea847%3Fq%3D80%26w%3D1674%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=128&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.275a86bd85.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 2887
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1705408115324-6bd2cbfa4d93%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=64&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.8278a7f0ab.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1608
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1705408115324-6bd2cbfa4d93%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=128&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.88b54905f3.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 3937
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1564172556663-2bef9580fc44%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=64&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.e9c7ec18a9.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 1541
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1564172556663-2bef9580fc44%3Fq%3D80%26w%3D774%26auto%3Dformat%26fit%3Dcrop%26ixlib%3Drb-4.1.0%26ixid%3DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%253D%253D&w=128&q=75",
+      "path": "sites\\saas\\_next\\image\\index.html.99b33607e1.html",
+      "status": 200,
+      "ct": "image/jpeg",
+      "size": 3757
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/favicon-16x16.png",
+      "path": "sites\\saas\\favicon-16x16.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22469
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/favicon.ico?favicon.0b3bf435.ico",
+      "path": "sites\\saas\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/favicon.ico",
+      "path": "sites\\saas\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/apple-icon.png",
+      "path": "sites\\saas\\apple-icon.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22469
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/acmecorp.svg",
+      "path": "sites\\saas\\mock-logos\\acmecorp.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6551
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/altshift.svg",
+      "path": "sites\\saas\\mock-logos\\altshift.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 9540
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/biosynthesis.svg",
+      "path": "sites\\saas\\mock-logos\\biosynthesis.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 13876
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/boltshift.svg",
+      "path": "sites\\saas\\mock-logos\\boltshift.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6055
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/capsule.svg",
+      "path": "sites\\saas\\mock-logos\\capsule.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 4096
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/catalog.svg",
+      "path": "sites\\saas\\mock-logos\\catalog.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 4207
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/cloudwatch.svg",
+      "path": "sites\\saas\\mock-logos\\cloudwatch.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6828
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/commandr.svg",
+      "path": "sites\\saas\\mock-logos\\commandr.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 6860
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/interlock.svg",
+      "path": "sites\\saas\\mock-logos\\interlock.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 2688
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/mock-logos/focalpoint.svg",
+      "path": "sites\\saas\\mock-logos\\focalpoint.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 5266
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/favicon.ico?favicon.0b3bf435.ico\\",
+      "path": "sites\\saas\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/site.webmanifest",
+      "path": "sites\\saas\\site.webmanifest",
+      "status": 200,
+      "ct": "application/manifest+json; charset=utf-8",
+      "size": 612
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/dashboardmock.png",
+      "path": "sites\\saas\\dashboardmock.png",
+      "status": 200,
+      "ct": "image/png",
+      "size": 359552
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/icon-192.png",
+      "path": "sites\\saas\\icon-192.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22469
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/icon-512.png",
+      "path": "sites\\saas\\icon-512.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22469
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/icon-maskable.png",
+      "path": "sites\\saas\\icon-maskable.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 22469
+    }
+  ],
+  "bad": [
+    {
+      "url": "https://rbp-saas-template.vercel.app/favicon-16x16.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/apple-icon.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/icon-192.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/icon-512.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-saas-template.vercel.app/icon-maskable.png",
+      "status": 404
+    }
+  ]
+}

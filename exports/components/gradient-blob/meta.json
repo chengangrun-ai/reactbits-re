@@ -1,0 +1,11 @@
+{
+  "name": "Gradient Blob",
+  "slug": "gradient-blob",
+  "description": "A soft gradient blob that morphs toward the cursor",
+  "tags": [
+    "animation",
+    "effect",
+    "3d"
+  ],
+  "tier": "starter"
+}

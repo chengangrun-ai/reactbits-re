@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-16",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 16",
+  "description": "Layer stack that spreads on hover",
+  "role": "section",
+  "exportName": "Bento16",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-16.tsx",
+  "category": "bento",
+  "moduleId": "1748"
+}

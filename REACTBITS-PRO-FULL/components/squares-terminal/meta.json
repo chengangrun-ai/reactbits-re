@@ -1,0 +1,14 @@
+{
+  "name": "Squares Terminal",
+  "slug": "squares-terminal",
+  "description": "A terminal-style grid of squares that flicker on and off",
+  "tags": [
+    "background",
+    "shader",
+    "grid",
+    "terminal",
+    "retro",
+    "webgl"
+  ],
+  "tier": "starter"
+}

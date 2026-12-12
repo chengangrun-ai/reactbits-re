@@ -1,0 +1,11 @@
+{
+  "name": "Blur Highlight",
+  "slug": "blur-highlight",
+  "description": "A paragraph that blurs in and highlights key phrases",
+  "tags": [
+    "animation",
+    "effect",
+    "text"
+  ],
+  "tier": "starter"
+}

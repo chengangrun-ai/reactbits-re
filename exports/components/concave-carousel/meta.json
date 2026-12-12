@@ -1,0 +1,16 @@
+{
+  "name": "Concave Carousel",
+  "slug": "concave-carousel",
+  "description": "A gallery wall that curves around the viewer",
+  "tags": [
+    "gallery",
+    "images",
+    "carousel",
+    "3d",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

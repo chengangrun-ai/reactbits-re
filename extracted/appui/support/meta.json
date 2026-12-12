@@ -1,0 +1,43 @@
+{
+  "slug": "support",
+  "kind": "appui",
+  "name": "Support",
+  "description": "Help centers, tickets and support chat",
+  "tags": [
+    "support",
+    "help",
+    "tickets",
+    "help center",
+    "chat",
+    "service desk"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Support 1",
+      "slug": "support-1",
+      "description": "Help center home with search"
+    },
+    {
+      "name": "Support 2",
+      "slug": "support-2",
+      "description": "Ticket form with article suggestions"
+    },
+    {
+      "name": "Support 3",
+      "slug": "support-3",
+      "description": "Ticket thread with a timeline"
+    },
+    {
+      "name": "Support 4",
+      "slug": "support-4",
+      "description": "Support chat with a human handoff"
+    },
+    {
+      "name": "Support 5",
+      "slug": "support-5",
+      "description": "Request list with status pills"
+    }
+  ]
+}

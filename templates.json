@@ -1,0 +1,253 @@
+[
+  {
+    "name": "Agentframe",
+    "slug": "agentframe-template",
+    "description": "AI agent website with a pixel landscape hero",
+    "tags": [
+      "landing",
+      "ai",
+      "agents",
+      "multi-page",
+      "dark-mode"
+    ],
+    "tier": "ultimate",
+    "isNew": true,
+    "videoUrl": "https://cdn.reactbits.dev/agentframe-preview.mp4",
+    "livePreviewUrl": "https://rbp-agentframe-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_JsXwmbZYD65AGxXqQLweuaoCqV8N3kGXIHRhd0mHycR",
+    "downloadReady": true
+  },
+  {
+    "name": "Cloudlight",
+    "slug": "cloudlight-template",
+    "description": "Cloud storage landing page with a cloud hero",
+    "tags": [
+      "landing",
+      "saas",
+      "cloud",
+      "webgl",
+      "dark-mode"
+    ],
+    "tier": "ultimate",
+    "isNew": true,
+    "videoUrl": "https://cdn.reactbits.dev/cloudlight-preview.mp4",
+    "livePreviewUrl": "https://rbp-cloudlight-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_VDs9PCxlkrj7M5DnnI9KZgGwh1hlroCNU0tfe0GrBRM",
+    "downloadReady": true
+  },
+  {
+    "name": "Imageworks",
+    "slug": "imageworks-template",
+    "description": "AI image platform landing page with a 3D hero",
+    "tags": [
+      "landing",
+      "ai",
+      "images",
+      "3d",
+      "webgl",
+      "dark-mode"
+    ],
+    "tier": "ultimate",
+    "isNew": true,
+    "videoUrl": "https://cdn.reactbits.dev/imageworks-preview.mp4",
+    "livePreviewUrl": "https://rbp-imageworks-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_avM7kRjVGt9mAnhHyx2sX8QJBhpbR2n3qqYq01QWkUz",
+    "downloadReady": true
+  },
+  {
+    "name": "Sparkdesign",
+    "slug": "sparkdesign-template",
+    "description": "Design collaboration landing page",
+    "tags": [
+      "landing",
+      "design",
+      "collaboration",
+      "portfolio",
+      "dark-mode"
+    ],
+    "tier": "ultimate",
+    "isNew": true,
+    "videoUrl": "https://cdn.reactbits.dev/sparkdesign-preview.mp4?v=43adf98df082b4d0e406d0952940143c",
+    "livePreviewUrl": "https://rbp-sparkdesign-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_ZImHpw8jTEfoPBNzj9ecW7iRVGxvkemYtobjE3qm7ML",
+    "downloadReady": true
+  },
+  {
+    "name": "SaaS",
+    "slug": "saas-landing",
+    "description": "Vibrant SaaS landing page with a rounded frame",
+    "tags": [
+      "landing",
+      "saas",
+      "dark-mode",
+      "accessible",
+      "nextjs"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/saas-preview.mp4",
+    "livePreviewUrl": "https://rbp-saas-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_9XcGLwoYEwKaCxaf911yg2vbB9aoOR29xmniS3q7dxa"
+  },
+  {
+    "name": "Minimal",
+    "slug": "minimal-landing",
+    "description": "Clean, minimal landing page",
+    "tags": [
+      "landing",
+      "minimal",
+      "webgl",
+      "dark-mode",
+      "accessible"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/minimal-preview.mp4",
+    "livePreviewUrl": "https://rbp-minimal-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_DksecCqHdHdxhnU5Dfolm7l0Imiab8Fd18Nbo1jptCo"
+  },
+  {
+    "name": "Agency",
+    "slug": "agency-site",
+    "description": "Creative agency site with smooth scrolling",
+    "tags": [
+      "agency",
+      "portfolio",
+      "webgl",
+      "gsap",
+      "dark-mode"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/agency-preview.mp4",
+    "livePreviewUrl": "https://rbp-agency-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_hlW2Mfy5yIO5Yjf6GsaGysQgEiBsPqSVsplDk2A6je2"
+  },
+  {
+    "name": "Finance",
+    "slug": "finance-landing",
+    "description": "Fintech landing page with 3D backgrounds",
+    "tags": [
+      "landing",
+      "finance",
+      "fintech",
+      "dark-mode",
+      "accessible"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/finance-preview.mp4",
+    "livePreviewUrl": "https://rbp-finance-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_t6ldlyhQLRvp1WUEAuQdQfbHF5NvcGv9UhuXZ0yXw5M"
+  },
+  {
+    "name": "AI SaaS",
+    "slug": "ai-saas-landing",
+    "description": "AI product landing page with a fluid cursor",
+    "tags": [
+      "landing",
+      "ai",
+      "saas",
+      "webgl",
+      "gsap",
+      "dark-mode"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/ai-saas-preview.mp4",
+    "livePreviewUrl": "https://rbp-ai-saas-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_7GHi3zQ6TRNfpKbVCYs827HCfPStEhO5ygCrQ03QuoP"
+  },
+  {
+    "name": "Shader",
+    "slug": "shader-template",
+    "description": "Bold landing page with flowing color scenes",
+    "tags": [
+      "landing",
+      "webgl",
+      "shader",
+      "dark-mode",
+      "accessible"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/shader-preview.mp4",
+    "livePreviewUrl": "https://rbp-shader-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_WATG08yk3EKiQppGKOMhKmDWSYN1zYTtMX0UN1RgYIA"
+  },
+  {
+    "name": "Wireframe",
+    "slug": "wireframe-template",
+    "description": "Architectural landing page with 3D wireframes",
+    "tags": [
+      "landing",
+      "3d",
+      "webgl",
+      "minimal",
+      "dark-mode"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/wireframe-preview.mp4",
+    "livePreviewUrl": "https://rbp-wireframe-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_riNb8tpVFoV7XHNSjCiIoB6RfK8yZvfvEBDED3tVv32"
+  },
+  {
+    "name": "Portfolio",
+    "slug": "portfolio-template",
+    "description": "Free minimal portfolio with case studies",
+    "tags": [
+      "portfolio",
+      "personal",
+      "minimal",
+      "free",
+      "dark-mode"
+    ],
+    "tier": "starter",
+    "isFree": true,
+    "videoUrl": "https://cdn.reactbits.dev/portfolio-preview.mp4",
+    "livePreviewUrl": "https://rbp-portfolio.vercel.app/",
+    "downloadUrl": "https://github.com/DavidHDev/rbp-portfolio"
+  },
+  {
+    "name": "8 Bit",
+    "slug": "8-bit-template",
+    "description": "Retro pixel-art landing page",
+    "tags": [
+      "landing",
+      "retro",
+      "pixel-art",
+      "dark-mode",
+      "accessible"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/8-bit-preview.mp4",
+    "livePreviewUrl": "https://rbp-8-bit-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_YvbM5I7lVJyqYuE3b4BQo4W1p5BEkO9R0GHPJ2d5pne"
+  },
+  {
+    "name": "AI App",
+    "slug": "ai-app-template",
+    "description": "App landing page with a phone walkthrough",
+    "tags": [
+      "landing",
+      "ai",
+      "app",
+      "dark-mode",
+      "accessible"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/ai-app-preview.mp4",
+    "livePreviewUrl": "https://rbp-ai-app-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_qL7edVhssVnUW3gw0TmesSLWx2Tjvhi4wqbR11GvAnn"
+  },
+  {
+    "name": "Security",
+    "slug": "security-template",
+    "description": "Dark security landing page with ASCII art",
+    "tags": [
+      "landing",
+      "security",
+      "saas",
+      "dark-mode",
+      "accessible"
+    ],
+    "tier": "ultimate",
+    "videoUrl": "https://cdn.reactbits.dev/security-preview.mp4",
+    "livePreviewUrl": "https://rbp-security-template.vercel.app/",
+    "buyUrl": "https://buy.polar.sh/polar_cl_InEx9Ps0QmnMvfKWbiNu59VxEevRw4Gt0QpG51BOeQl"
+  }
+]

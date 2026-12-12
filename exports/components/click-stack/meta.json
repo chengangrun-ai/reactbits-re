@@ -1,0 +1,12 @@
+{
+  "name": "Click Stack",
+  "slug": "click-stack",
+  "description": "A stack of cards you click through",
+  "tags": [
+    "animation",
+    "interaction",
+    "cards",
+    "ui"
+  ],
+  "tier": "starter"
+}

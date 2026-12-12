@@ -1,0 +1,11 @@
+{
+  "name": "Hover Preview",
+  "slug": "hover-preview",
+  "description": "Words that show an image preview on hover",
+  "tags": [
+    "interaction",
+    "preview",
+    "ui"
+  ],
+  "tier": "starter"
+}

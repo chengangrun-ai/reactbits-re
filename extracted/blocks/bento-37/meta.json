@@ -1,0 +1,16 @@
+{
+  "kind": "blocks",
+  "slug": "bento-37",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 37",
+  "description": "Cover flow of templates in perspective",
+  "role": "section",
+  "exportName": "Bento37",
+  "dependencies": [
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-37.tsx",
+  "category": "bento",
+  "moduleId": "37539"
+}

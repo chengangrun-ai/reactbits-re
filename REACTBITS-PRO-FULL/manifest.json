@@ -1,0 +1,83 @@
+{
+  "generated": "2026-11-01T15:02:44",
+  "sites": [
+    {
+      "files": 24,
+      "bytes": 1884008.0,
+      "name": "8bit"
+    },
+    {
+      "files": 37,
+      "bytes": 3143668.0,
+      "name": "agency"
+    },
+    {
+      "files": 78,
+      "bytes": 3308588.0,
+      "name": "agentframe"
+    },
+    {
+      "files": 30,
+      "bytes": 3652899.0,
+      "name": "ai-app"
+    },
+    {
+      "files": 160,
+      "bytes": 5798520.0,
+      "name": "ai-saas"
+    },
+    {
+      "files": 147,
+      "bytes": 3203003.0,
+      "name": "cloudlight"
+    },
+    {
+      "files": 106,
+      "bytes": 2970768.0,
+      "name": "finance"
+    },
+    {
+      "files": 76,
+      "bytes": 3379339.0,
+      "name": "imageworks"
+    },
+    {
+      "files": 57,
+      "bytes": 3391884.0,
+      "name": "minimal"
+    },
+    {
+      "files": 98,
+      "bytes": 4374910.0,
+      "name": "portfolio"
+    },
+    {
+      "files": 47,
+      "bytes": 1680197.0,
+      "name": "saas"
+    },
+    {
+      "files": 33,
+      "bytes": 5616153.0,
+      "name": "security"
+    },
+    {
+      "files": 32,
+      "bytes": 2255673.0,
+      "name": "shader"
+    },
+    {
+      "files": 123,
+      "bytes": 14921748.0,
+      "name": "sparkdesign"
+    },
+    {
+      "files": 29,
+      "bytes": 1983735.0,
+      "name": "wireframe"
+    }
+  ],
+  "components": 231,
+  "blocks": 300,
+  "appui": 300
+}

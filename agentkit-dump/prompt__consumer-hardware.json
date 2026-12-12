@@ -1,0 +1,144 @@
+{
+ "title": "Consumer Hardware Prompt | React Bits Pro",
+ "text": "Agent Kit\nConsumer Hardware\nSave\n\nBuild a product page for a physical consumer device: desire before specs, one honest hero photograph, a spec table buyers actually read, and shipping, warranty and returns resolved before the visitor hunts for them.\n\nOne section, three design skills\n\nThe same hero and navigation, written to the Consumer Hardware prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks.\n\n1Rendered through skill-apple-minimal\n2Rendered through skill-swiss-grid\n3Rendered through skill-playful-motion\n\nPrompt·Physical Product·16 sections·3,298 words·v1.2.0\n\nnpx shadcn@latest add @reactbits-pro/prompt-consumer-hardware\n\nHardware pages fail in a specific way: the agent writes a SaaS page and drops a product photo into it. Physical products need a different argument order: material and feel before the feature list, one honest hero photograph before any render, a dense specification table, and shipping, warranty, returns and compatibility answered before the buyer has to look for them.\n\nThis prompt covers the audience model and desire-to-specs section order, product photography specified shot by shot, conveying material and weight through a screen, the variant configurator for desktop and mobile, one-time-purchase price anchoring, pre-order and backorder honesty, warranty and repairability as trust signals, certification and regulatory handling, comparison against the incumbent, and 34 numbered mistakes that make a hardware page read as dropshipping.\n\nWhat is inside\n1. Before you write anything\n2. Primary objective\n3. User journey\n4. Required page structure\n5. Product photography\n6. Conveying the physical object through a screen\n7. Copy and specification tables\n8. Variants and configuration\n9. Price and value for a one-time purchase\n10. Availability, shipping and pre-order honesty\n11. Proof: reviews, press and comparison\n12. Warranty, returns and repairability\n13. Regulatory, certifications and compliance\n14. Responsive priorities and accessibility\n15. Common mistakes to avoid\n16. Completion checklist\nConsumer Hardware is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit.\n\nSee plans\nI already have a license\nPairs with\nApple Minimal\nSkill\nProduct Launch Page\nRecipe\n\nv1.2.0·Added matching the studio set to the page (§5) and swatches cut from each variant's own photograph (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort, now through apple-minimal, swiss-grid and playful-motion.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Consumer Hardware"
+  },
+  {
+   "tag": "p",
+   "text": "Build a product page for a physical consumer device: desire before specs, one honest hero photograph, a spec table buyers actually read, and shipping, warranty and returns resolved before the visitor hunts for them."
+  },
+  {
+   "tag": "h2",
+   "text": "One section, three design skills"
+  },
+  {
+   "tag": "p",
+   "text": "The same hero and navigation, written to the Consumer Hardware prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks."
+  },
+  {
+   "tag": "li",
+   "text": "1Rendered through skill-apple-minimal"
+  },
+  {
+   "tag": "li",
+   "text": "2Rendered through skill-swiss-grid"
+  },
+  {
+   "tag": "li",
+   "text": "3Rendered through skill-playful-motion"
+  },
+  {
+   "tag": "p",
+   "text": "Prompt·Physical Product·16 sections·3,298 words·v1.2.0"
+  },
+  {
+   "tag": "p",
+   "text": "Hardware pages fail in a specific way: the agent writes a SaaS page and drops a product photo into it. Physical products need a different argument order: material and feel before the feature list, one honest hero photograph before any render, a dense specification table, and shipping, warranty, returns and compatibility answered before the buyer has to look for them."
+  },
+  {
+   "tag": "p",
+   "text": "This prompt covers the audience model and desire-to-specs section order, product photography specified shot by shot, conveying material and weight through a screen, the variant configurator for desktop and mobile, one-time-purchase price anchoring, pre-order and backorder honesty, warranty and repairability as trust signals, certification and regulatory handling, comparison against the incumbent, and 34 numbered mistakes that make a hardware page read as dropshipping."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. Before you write anything"
+  },
+  {
+   "tag": "li",
+   "text": "2. Primary objective"
+  },
+  {
+   "tag": "li",
+   "text": "3. User journey"
+  },
+  {
+   "tag": "li",
+   "text": "4. Required page structure"
+  },
+  {
+   "tag": "li",
+   "text": "5. Product photography"
+  },
+  {
+   "tag": "li",
+   "text": "6. Conveying the physical object through a screen"
+  },
+  {
+   "tag": "li",
+   "text": "7. Copy and specification tables"
+  },
+  {
+   "tag": "li",
+   "text": "8. Variants and configuration"
+  },
+  {
+   "tag": "li",
+   "text": "9. Price and value for a one-time purchase"
+  },
+  {
+   "tag": "li",
+   "text": "10. Availability, shipping and pre-order honesty"
+  },
+  {
+   "tag": "li",
+   "text": "11. Proof: reviews, press and comparison"
+  },
+  {
+   "tag": "li",
+   "text": "12. Warranty, returns and repairability"
+  },
+  {
+   "tag": "li",
+   "text": "13. Regulatory, certifications and compliance"
+  },
+  {
+   "tag": "li",
+   "text": "14. Responsive priorities and accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "15. Common mistakes to avoid"
+  },
+  {
+   "tag": "li",
+   "text": "16. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "Consumer Hardware is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Apple Minimal\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Product Launch Page\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.2.0·Added matching the studio set to the page (§5) and swatches cut from each variant's own photograph (§8). Showcase rebuilt by Claude Opus 5.5 at Max effort, now through apple-minimal, swiss-grid and playful-motion."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted."
+  }
+ ],
+ "html": 14053
+}

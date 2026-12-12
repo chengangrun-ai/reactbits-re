@@ -1,0 +1,14 @@
+{
+  "name": "Skewed Carousel",
+  "slug": "skewed-carousel",
+  "description": "A skewed carousel of cards that tilt as they slide",
+  "tags": [
+    "carousel",
+    "marquee",
+    "skew",
+    "scroll",
+    "gallery",
+    "showcase"
+  ],
+  "tier": "starter"
+}

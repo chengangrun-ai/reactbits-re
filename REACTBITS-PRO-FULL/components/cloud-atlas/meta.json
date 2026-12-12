@@ -1,0 +1,15 @@
+{
+  "name": "Cloud Atlas",
+  "slug": "cloud-atlas",
+  "description": "Billowing clouds you can push around like wind",
+  "tags": [
+    "background",
+    "shader",
+    "webgl",
+    "clouds",
+    "sky",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

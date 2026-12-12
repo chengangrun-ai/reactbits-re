@@ -1,0 +1,16 @@
+{
+  "name": "Spiral Funnel",
+  "slug": "spiral-funnel",
+  "description": "Fine threads of light spiraling up a turning vortex",
+  "tags": [
+    "background",
+    "vortex",
+    "tornado",
+    "lines",
+    "glow",
+    "shader",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

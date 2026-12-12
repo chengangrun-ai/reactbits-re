@@ -1,0 +1,231 @@
+{
+ "variants": 22,
+ "missing": [
+  {
+   "kind": "blocks",
+   "category": "hero-section",
+   "moduleId": "21784",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "features",
+   "moduleId": "94007",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "social-proof",
+   "moduleId": "6320",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "contact",
+   "moduleId": "45808",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "footer",
+   "moduleId": "28679",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "comparison",
+   "moduleId": "46049",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "navigation",
+   "moduleId": "31666",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "auth",
+   "moduleId": "70034",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "cta",
+   "moduleId": "61054",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "faq",
+   "moduleId": "16232",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "pricing",
+   "moduleId": "66198",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "stats",
+   "moduleId": "92091",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "404",
+   "moduleId": "9732",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "profile",
+   "moduleId": "65141",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "about",
+   "moduleId": "79929",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "waitlist",
+   "moduleId": "51685",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "showcase",
+   "moduleId": "15129",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "how-it-works",
+   "moduleId": "21015",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "download",
+   "moduleId": "36824",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "blog",
+   "moduleId": "85960",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "category": "ecommerce",
+   "moduleId": "56872",
+   "reason": "no variant list"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-2",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-3",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-4",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-8",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-10",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-11",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-12",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-13",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-15",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-20",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-21",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-22",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-24",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-28",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-30",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-31",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-32",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-35",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-38",
+   "reason": "module body missing"
+  },
+  {
+   "kind": "blocks",
+   "slug": "bento-39",
+   "reason": "module body missing"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "app-sidebar",
+  "kind": "appui",
+  "name": "App Sidebar",
+  "description": "App sidebars, rails and mobile nav",
+  "tags": [
+    "navigation",
+    "sidebar",
+    "shell",
+    "layout",
+    "app"
+  ],
+  "tier": "pro",
+  "category": "Navigation",
+  "variants": [
+    {
+      "name": "App Sidebar 1",
+      "slug": "app-sidebar-1",
+      "description": "Collapsible sidebar with grouped sections"
+    },
+    {
+      "name": "App Sidebar 2",
+      "slug": "app-sidebar-2",
+      "description": "Icon rail with hover flyouts"
+    },
+    {
+      "name": "App Sidebar 3",
+      "slug": "app-sidebar-3",
+      "description": "Sidebar with a workspace switcher"
+    },
+    {
+      "name": "App Sidebar 4",
+      "slug": "app-sidebar-4",
+      "description": "Icon rail with a secondary panel"
+    },
+    {
+      "name": "App Sidebar 5",
+      "slug": "app-sidebar-5",
+      "description": "Sidebar with a nested tree"
+    },
+    {
+      "name": "App Sidebar 6",
+      "slug": "app-sidebar-6",
+      "description": "Mobile navigation drawer"
+    },
+    {
+      "name": "App Sidebar 7",
+      "slug": "app-sidebar-7",
+      "description": "Full app shell with sidebar and header"
+    }
+  ]
+}

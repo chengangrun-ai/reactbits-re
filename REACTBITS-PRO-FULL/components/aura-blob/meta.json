@@ -1,0 +1,14 @@
+{
+  "name": "Aura Blob",
+  "slug": "aura-blob",
+  "description": "A soft glowing blob surrounded by a shifting aura",
+  "tags": [
+    "background",
+    "shader",
+    "blob",
+    "glow",
+    "webgl",
+    "ambient"
+  ],
+  "tier": "starter"
+}

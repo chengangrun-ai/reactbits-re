@@ -1,0 +1,14 @@
+{
+  "name": "Particle Image",
+  "slug": "particle-image",
+  "description": "An image of particles that swirl apart and reform",
+  "tags": [
+    "image",
+    "particles",
+    "webgl",
+    "gpgpu",
+    "hover",
+    "gallery"
+  ],
+  "tier": "starter"
+}

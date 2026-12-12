@@ -1,0 +1,14 @@
+{
+  "name": "Bend Gallery",
+  "slug": "bend-gallery",
+  "description": "A column of images that bends away as it scrolls",
+  "tags": [
+    "gallery",
+    "scroll",
+    "3d",
+    "images",
+    "infinite",
+    "interactive"
+  ],
+  "tier": "starter"
+}

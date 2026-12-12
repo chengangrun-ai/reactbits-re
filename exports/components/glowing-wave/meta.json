@@ -1,0 +1,14 @@
+{
+  "name": "Glowing Wave",
+  "slug": "glowing-wave",
+  "description": "A single glowing wave rolling across the screen",
+  "tags": [
+    "background",
+    "shader",
+    "glow",
+    "wave",
+    "webgl",
+    "ambient"
+  ],
+  "tier": "starter"
+}

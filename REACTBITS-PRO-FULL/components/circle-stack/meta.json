@@ -1,0 +1,14 @@
+{
+  "name": "Circle Stack",
+  "slug": "circle-stack",
+  "description": "A tilted stack of circles that cycles through your images",
+  "tags": [
+    "carousel",
+    "stack",
+    "3d",
+    "motion",
+    "rotating",
+    "showcase"
+  ],
+  "tier": "starter"
+}

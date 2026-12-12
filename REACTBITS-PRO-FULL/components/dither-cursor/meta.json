@@ -1,0 +1,10 @@
+{
+  "name": "Dither Cursor",
+  "slug": "dither-cursor",
+  "description": "A cursor trail drawn in pixelated dither",
+  "tags": [
+    "cursor",
+    "effect"
+  ],
+  "tier": "starter"
+}

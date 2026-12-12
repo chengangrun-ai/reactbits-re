@@ -1,0 +1,15 @@
+{
+  "name": "Terminal Rain",
+  "slug": "terminal-rain",
+  "description": "Streams of glowing glyphs raining down in layered columns",
+  "tags": [
+    "background",
+    "matrix",
+    "code",
+    "ascii",
+    "glyphs",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

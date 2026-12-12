@@ -1,0 +1,14 @@
+{
+  "name": "Tech Wall",
+  "slug": "tech-wall",
+  "description": "A wall of glowing panels swept by moving light",
+  "tags": [
+    "background",
+    "shader",
+    "grid",
+    "tech",
+    "webgl",
+    "cyber"
+  ],
+  "tier": "starter"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Device",
+  "slug": "device",
+  "description": "A studio-lit 3D phone mockup that frames any image or content",
+  "tags": [
+    "ui",
+    "mockup",
+    "3d",
+    "interactive"
+  ],
+  "tier": "starter"
+}

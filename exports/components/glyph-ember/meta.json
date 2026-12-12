@@ -1,0 +1,15 @@
+{
+  "name": "Glyph Ember",
+  "slug": "glyph-ember",
+  "description": "ASCII fire licking up from a white-hot bed of glyphs",
+  "tags": [
+    "background",
+    "fire",
+    "flame",
+    "ascii",
+    "glyphs",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

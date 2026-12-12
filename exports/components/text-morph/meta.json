@@ -1,0 +1,13 @@
+{
+  "name": "Text Morph",
+  "slug": "text-morph",
+  "description": "Words that morph letter by letter, with shared letters gliding into place",
+  "tags": [
+    "text",
+    "animation",
+    "morph",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

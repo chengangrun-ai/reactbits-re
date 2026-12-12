@@ -1,0 +1,76 @@
+/**
+ * ecommerce
+ * slug: ecommerce
+ * Recovered from the public React Bits Pro docs bundle (offline copy).
+ */
+56872:(e,
+t,
+a)=>{
+a.r(t),
+a.d(t,{
+default:()=>b,
+entries:()=>g
+});
+var s=a(95155),
+r=a(18340),
+l=a(99906),
+i=a(54897),
+n=a(88204),
+o=a(58715),
+c=a(14782),
+d=a(59117),
+m=a(36264),
+u=a(80279),
+h=a(64778),
+p=a(12378),
+x=a(48660);
+let g=[{
+slug:"ecommerce-1",
+component:l.default,
+minHeight:900
+},{
+slug:"ecommerce-2",
+component:i.default,
+minHeight:900
+},{
+slug:"ecommerce-3",
+component:n.default,
+minHeight:900
+},{
+slug:"ecommerce-4",
+component:o.default,
+minHeight:900
+},{
+slug:"ecommerce-5",
+component:c.default,
+minHeight:750
+},{
+slug:"ecommerce-6",
+component:d.default,
+minHeight:900
+},{
+slug:"ecommerce-7",
+component:m.default,
+minHeight:850
+},{
+slug:"ecommerce-8",
+component:u.default,
+minHeight:900
+},{
+slug:"ecommerce-9",
+component:h.default,
+minHeight:900
+},{
+slug:"ecommerce-10",
+component:p.default,
+minHeight:850
+},{
+slug:"ecommerce-11",
+component:x.default,
+minHeight:850
+}],
+b=()=>(0,
+s.jsx)(r.H,{
+entries:g
+})
+},

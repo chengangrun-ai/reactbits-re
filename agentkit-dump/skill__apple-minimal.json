@@ -1,0 +1,160 @@
+{
+ "title": "Apple Minimal Skill | React Bits Pro",
+ "text": "Agent Kit\nApple Minimal\nSave\n\nBuild product landing pages with Apple's restraint: one idea per viewport, a giant type scale, generous negative space, and the product as the only hero.\n\nWhat this produces\n\nScreenshots of a real page Claude Opus 5.5 at Max effort built by following Apple Minimal. A live build, not a mockup.\n\nThe product as the only hero\nOne idea per screen\nThe one place density is allowed\n\nSkill·Product·19 sections·4,040 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/skill-apple-minimal\n\nThe Apple look is not \"clean and minimal\". It is a set of hard rules that most agents break instantly: exactly one idea per full-viewport section, a type scale that jumps 3–4 steps between headline and body with no timid mid-sizes, an 8-point spacing grid where vertical rhythm is measured in hundreds of pixels, and a colour palette of two neutrals plus the product's own colours.\n\nThis skill encodes the composition, type, spacing, motion, and most importantly, the 38 anti-patterns that make an \"Apple-inspired\" page read as a cheap imitation: gradient headline text, glassmorphism everywhere, three-up feature card grids, emoji icons, rounded-full pill badges above every heading, and section padding that never exceeds `py-24`.\n\nWhat is inside\n1. The core idea\n2. Page architecture\n3. Type scale\n4. Spacing system\n5. Colour\n6. Grid and containers\n7. Navigation\n8. Hero\n9. Feature screens\n10. Motion\n11. Imagery and media\n12. Buttons and links\n13. Anti-patterns: what makes a page fail this style\n14. Responsive behaviour\n15. Accessibility\n16. Performance\n17. Implementation notes\n18. Pairs well with React Bits Pro (optional)\n19. Self-verification loop\nApple Minimal is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit.\n\nSee plans\nI already have a license\nPairs with\nSaaS Landing Page\nPrompt\nConsumer Hardware\nPrompt\nProduct Launch Page\nRecipe\n\nv1.1.0·Corrected the contrast figures (§15) and the dark-mode button fill, which stays #0071E3 because white on #2997FF fails AA (§5, §12). Added matching a product photo's seamless to the page (§11), optical sizing (§3), the first- viewport rule (§8) and page-scroll scrubbing (§10). Showcase rebuilt by Claude Opus 5.5 at Max effort.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Apple Minimal"
+  },
+  {
+   "tag": "p",
+   "text": "Build product landing pages with Apple's restraint: one idea per viewport, a giant type scale, generous negative space, and the product as the only hero."
+  },
+  {
+   "tag": "h2",
+   "text": "What this produces"
+  },
+  {
+   "tag": "p",
+   "text": "Screenshots of a real page Claude Opus 5.5 at Max effort built by following Apple Minimal. A live build, not a mockup."
+  },
+  {
+   "tag": "li",
+   "text": "The product as the only hero"
+  },
+  {
+   "tag": "li",
+   "text": "One idea per screen"
+  },
+  {
+   "tag": "li",
+   "text": "The one place density is allowed"
+  },
+  {
+   "tag": "p",
+   "text": "Skill·Product·19 sections·4,040 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "The Apple look is not \"clean and minimal\". It is a set of hard rules that most agents break instantly: exactly one idea per full-viewport section, a type scale that jumps 3–4 steps between headline and body with no timid mid-sizes, an 8-point spacing grid where vertical rhythm is measured in hundreds of pixels, and a colour palette of two neutrals plus the product's own colours."
+  },
+  {
+   "tag": "p",
+   "text": "This skill encodes the composition, type, spacing, motion, and most importantly, the 38 anti-patterns that make an \"Apple-inspired\" page read as a cheap imitation: gradient headline text, glassmorphism everywhere, three-up feature card grids, emoji icons, rounded-full pill badges above every heading, and section padding that never exceeds `py-24`."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. The core idea"
+  },
+  {
+   "tag": "li",
+   "text": "2. Page architecture"
+  },
+  {
+   "tag": "li",
+   "text": "3. Type scale"
+  },
+  {
+   "tag": "li",
+   "text": "4. Spacing system"
+  },
+  {
+   "tag": "li",
+   "text": "5. Colour"
+  },
+  {
+   "tag": "li",
+   "text": "6. Grid and containers"
+  },
+  {
+   "tag": "li",
+   "text": "7. Navigation"
+  },
+  {
+   "tag": "li",
+   "text": "8. Hero"
+  },
+  {
+   "tag": "li",
+   "text": "9. Feature screens"
+  },
+  {
+   "tag": "li",
+   "text": "10. Motion"
+  },
+  {
+   "tag": "li",
+   "text": "11. Imagery and media"
+  },
+  {
+   "tag": "li",
+   "text": "12. Buttons and links"
+  },
+  {
+   "tag": "li",
+   "text": "13. Anti-patterns: what makes a page fail this style"
+  },
+  {
+   "tag": "li",
+   "text": "14. Responsive behaviour"
+  },
+  {
+   "tag": "li",
+   "text": "15. Accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "16. Performance"
+  },
+  {
+   "tag": "li",
+   "text": "17. Implementation notes"
+  },
+  {
+   "tag": "li",
+   "text": "18. Pairs well with React Bits Pro (optional)"
+  },
+  {
+   "tag": "li",
+   "text": "19. Self-verification loop"
+  },
+  {
+   "tag": "h2",
+   "text": "Apple Minimal is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full skill, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every skill in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Landing Page\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Consumer Hardware\nPrompt"
+  },
+  {
+   "tag": "li",
+   "text": "Product Launch Page\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Corrected the contrast figures (§15) and the dark-mode button fill, which stays #0071E3 because white on #2997FF fails AA (§5, §12). Added matching a product photo's seamless to the page (§11), optical sizing (§3), the first- viewport rule (§8) and page-scroll scrubbing (§10). Showcase rebuilt by Claude Opus 5.5 at Max effort."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this skill is not permitted."
+  }
+ ],
+ "html": 14129
+}

@@ -1,0 +1,221 @@
+/**
+ * webpack 模块 → 干净 TSX 反编译器 v4（定稿）
+ *
+ * 流水线：
+ *   1. a(N) → 真实标识符（包 / lucide 图标 / 本地模块）
+ *   2. 别名内联 var l = motion → 所有 l 直接换成 motion
+ *   3. 删 webpack 样板 a.r(t) / a.d(t,{...})
+ *   4. (0,x.jsx)(tag,props) → JSX
+ *   5. 后处理：{<X/>} → <X/>，motion.P.div → motion.div
+ */
+const parser = require('@babel/parser');
+const traverse = require('@babel/traverse').default;
+const generate = require('@babel/generator').default;
+const t = require('@babel/types');
+const fs = require('fs');
+const path = require('path');
+
+const IDX = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'module-index.json'), 'utf8'));
+const ICONS = IDX.icons;
+const PKGS = IDX.packages;
+const CAMEL = s => s.replace(/-([a-z0-9])/g, (_, c) => c.toUpperCase()).replace(/^([a-z])/, (_, c) => c.toUpperCase());
+const MOTION_TAGS = new Set(['div','span','p','a','section','article','header','footer','nav','main','ul','ol','li','h1','h2','h3','h4','h5','h6','button','input','textarea','form','label','img','svg','path','circle','rect','g','line','canvas','video','table','tbody','thead','tr','td','th','figure','figcaption','blockquote','code','pre','strong','em','small','time','aside','dl','dt','dd','hr','br','select','option','details','summary']);
+
+function decompile(modId, modBody) {
+  const wrap = /^\{?(\d+):\(([a-z]),\s*([a-z]),\s*([a-z])(?:,[a-z])?\)=>\{/.exec(modBody);
+  if (!wrap) return null;
+  const reqArg = wrap[4];
+
+  let depth = 0, start = modBody.indexOf('{', modBody.indexOf('=>')), end = -1;
+  for (let i = start; i < modBody.length; i++) {
+    if (modBody[i] === '{') depth++;
+    else if (modBody[i] === '}') { depth--; if (depth === 0) { end = i; break; } }
+  }
+  if (end < 0) return null;
+
+  let ast;
+  try { ast = parser.parse(modBody.slice(start + 1, end), { sourceType: 'script', plugins: ['jsx'] }); }
+  catch (e) { return { error: 'parse: ' + e.message.slice(0, 90) }; }
+
+  const imports = new Map();
+  const localIdents = new Map();
+  const needInline = new Set();
+  const addImport = (p, n) => { if (!imports.has(p)) imports.set(p, new Set()); if (n) imports.get(p).add(n); };
+
+  function identFor(num) {
+    if (localIdents.has(num)) return localIdents.get(num);
+    let id;
+    if (PKGS[num]) {
+      const mod = PKGS[num].mod;
+      if (mod === 'react/jsx-runtime') { addImport(mod); id = '_jsx'; }
+      else if (mod === 'react') { addImport(mod); id = 'React'; }
+      else if (mod === 'motion/react') { addImport(mod); id = 'motion'; }
+      else if (mod === 'next/link') { addImport(mod); id = 'Link'; }
+      else if (mod === 'lucide-react') { addImport(mod); id = 'createLucideIcon'; }
+      else { addImport(mod); id = '__pkg_' + num; }
+    } else if (ICONS[num]) { const nm = CAMEL(ICONS[num]); addImport('lucide-react', nm); id = nm; }
+    else { id = `__mod_${num}`; needInline.add(num); }
+    localIdents.set(num, id);
+    return id;
+  }
+
+  // ---- 1. a(N) → 标识符 ----
+  traverse(ast, {
+    CallExpression(p) {
+      const c = p.node.callee;
+      if (t.isIdentifier(c, { name: reqArg }) && p.node.arguments.length === 1 && t.isNumericLiteral(p.node.arguments[0])) {
+        p.replaceWith(t.identifier(identFor(String(p.node.arguments[0].value))));
+      }
+    },
+  });
+
+  // ---- 2. 别名内联 ----
+  traverse(ast, {
+    VariableDeclarator(p) {
+      const id = p.node.id, init = p.node.init;
+      if (!t.isIdentifier(id)) return;
+      if (t.isIdentifier(init) && /^__/.test(init.name)) { p.remove(); return; }
+      if (!t.isIdentifier(init)) return;
+      const binding = p.scope.getBinding(id.name);
+      if (!binding) return;
+      for (const ref of binding.referencePaths) ref.replaceWith(t.identifier(init.name));
+      p.remove();
+    },
+  });
+
+  // ---- 3. 删样板 ----
+  const isBoiler = call => t.isCallExpression(call) && t.isMemberExpression(call.callee) &&
+    t.isIdentifier(call.callee.object) && t.isIdentifier(call.callee.property) &&
+    (call.callee.property.name === 'r' || call.callee.property.name === 'd');
+  traverse(ast, {
+    ExpressionStatement(p) {
+      const e = p.node.expression;
+      if (isBoiler(e)) { p.remove(); return; }
+      if (t.isSequenceExpression(e)) {
+        e.expressions = e.expressions.filter(x => !isBoiler(x));
+        if (!e.expressions.length) p.remove();
+        else if (e.expressions.length === 1) p.node.expression = e.expressions[0];
+      }
+    },
+  });
+
+  // ---- 4. jsx → JSX ----
+  const isJsxCall = node => {
+    const last = (t.isSequenceExpression(node.callee) && node.callee.expressions.length === 2) ? node.callee.expressions[1] : node.callee;
+    return t.isMemberExpression(last) && t.isIdentifier(last.property) && /^jsxs?$/.test(last.property.name);
+  };
+
+  const buildAttrs = propsObj => {
+    const out = [];
+    for (const pr of propsObj.properties) {
+      if (t.isSpreadElement(pr)) { out.push(t.jsxSpreadAttribute(pr.argument)); continue; }
+      if (!t.isObjectProperty(pr)) continue;
+      const k = t.isIdentifier(pr.key) ? pr.key.name : (t.isStringLiteral(pr.key) ? pr.key.value : null);
+      if (!k || k === 'children') continue;
+      if (t.isBooleanLiteral(pr.value, { value: true })) { out.push(t.jsxAttribute(t.jsxIdentifier(k), null)); continue; }
+      out.push(t.jsxAttribute(t.jsxIdentifier(k), t.isStringLiteral(pr.value) ? pr.value : t.jsxExpressionContainer(pr.value)));
+    }
+    return out;
+  };
+
+  /**
+   * 从 children 值构造子节点。因为遍历是自顶向下的，这里可能拿到尚未转换的
+   * jsx() 调用；先递归把它转好，再决定包不包大括号。
+   */
+  function childNode(el) {
+    if (t.isStringLiteral(el)) return t.jsxText(el.value);
+    if (isJsxCall(el)) return convertJsxCall(el);
+    return t.jsxExpressionContainer(el);
+  }
+
+  function buildChildren(propsObj) {
+    const cp = propsObj.properties.find(p => t.isObjectProperty(p) &&
+      ((t.isIdentifier(p.key) && p.key.name === 'children') || (t.isStringLiteral(p.key) && p.key.value === 'children')));
+    if (!cp) return [];
+    const vals = t.isArrayExpression(cp.value) ? cp.value.elements : [cp.value];
+    return vals.filter(Boolean).map(childNode);
+  }
+
+  function convertJsxCall(node) {
+    const args = node.arguments;
+    if (args.length < 2 || !t.isObjectExpression(args[1])) return t.jsxExpressionContainer(node);
+    const tag = args[0];
+    const propsObj = args[1];
+    const attrs = buildAttrs(propsObj);
+    const children = buildChildren(propsObj);
+
+    let nameNode = null, fragment = false;
+    if (t.isStringLiteral(tag)) nameNode = t.jsxIdentifier(tag.value);
+    else if (t.isIdentifier(tag)) nameNode = t.jsxIdentifier(tag.name);
+    else if (t.isMemberExpression(tag)) {
+      const parts = [];
+      let cur = tag;
+      while (t.isMemberExpression(cur)) { parts.unshift(t.isIdentifier(cur.property) ? cur.property.name : 'x'); cur = cur.object; }
+      if (t.isIdentifier(cur)) parts.unshift(cur.name);
+      if (parts.length === 3 && parts[1] === 'P' && parts[0] === 'motion' && MOTION_TAGS.has(parts[2])) {
+        nameNode = t.jsxMemberExpression(t.jsxIdentifier('motion'), t.jsxIdentifier(parts[2]));
+      } else if (parts[parts.length - 1] === 'Fragment') fragment = true;
+      else { let n = t.jsxIdentifier(parts[0]); for (let i = 1; i < parts.length; i++) n = t.jsxMemberExpression(n, t.jsxIdentifier(parts[i])); nameNode = n; }
+    } else nameNode = t.jsxIdentifier('Unknown');
+
+    if (fragment) return t.jsxFragment(t.jsxOpeningFragment(), t.jsxClosingFragment(), children);
+    return t.jsxElement(
+      t.jsxOpeningElement(nameNode, attrs, children.length === 0),
+      children.length === 0 ? null : t.jsxClosingElement(nameNode),
+      children, children.length === 0
+    );
+  }
+
+  traverse(ast, {
+    CallExpression(p) {
+      if (!isJsxCall(p.node)) return;
+      const repl = convertJsxCall(p.node);
+      // 直接替换（convertJsxCall 返回的是表达式节点）
+      if (t.isJSXExpressionContainer(repl)) return;
+      p.replaceWith(repl);
+    },
+  });
+
+  // ---- 5. 后处理：单子节点的大括号去掉 ----
+  traverse(ast, {
+    JSXExpressionContainer(p) {
+      if (t.isJSXElement(p.node.expression) || t.isJSXFragment(p.node.expression)) {
+        // 只处理作为 children 的情况
+        if (p.parentPath.isJSXElement() || p.parentPath.isJSXFragment()) {
+          p.replaceWith(p.node.expression);
+        }
+      }
+    },
+  });
+
+  const code = generate(ast, { comments: false, compact: false, jsescOption: { minimal: true } }).code;
+
+  const importLines = [];
+  for (const [pk, names] of imports) {
+    if (pk === 'react/jsx-runtime') continue;
+    if (pk === 'react') importLines.push('import * as React from "react";');
+    else if (pk === 'motion/react') importLines.push('import { motion, AnimatePresence } from "motion/react";');
+    else if (pk === 'next/link') importLines.push('import Link from "next/link";');
+    else if (pk === 'lucide-react') {
+      const list = [...names].filter(n => n !== 'createLucideIcon').sort();
+      if (list.length) importLines.push(`import { ${list.join(', ')} } from "lucide-react";`);
+    } else importLines.push(`import * as _ns_${pk.replace(/\W/g, '_')} from "${pk}";`);
+  }
+
+  return { imports: importLines, code, needInline: [...needInline] };
+}
+
+module.exports = { decompile };
+
+if (require.main === module) {
+  const src = fs.readFileSync(process.argv[3], 'utf8');
+  const modId = process.argv[2];
+  const i = src.search(new RegExp('\\{?' + modId + ':\\([a-z],[a-z],[a-z]\\)=>\\{'));
+  if (i < 0) { console.error('not found'); process.exit(1); }
+  let depth = 0, j = src.indexOf('{', src.indexOf('=>', i)), end = -1;
+  for (let k = j; k < src.length; k++) { if (src[k] === '{') depth++; else if (src[k] === '}') { depth--; if (depth === 0) { end = k; break; } } }
+  const r = decompile(modId, src.slice(i, end + 1));
+  if (!r || r.error) { console.error(r?.error || 'FAILED'); process.exit(1); }
+  console.log(r.imports.join('\n') + '\n\n' + r.code);
+  if (r.needInline.length) console.error('\n/// 需要内联:', r.needInline.join(', '));
+}

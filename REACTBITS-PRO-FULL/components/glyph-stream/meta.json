@@ -1,0 +1,15 @@
+{
+  "name": "Glyph Stream",
+  "slug": "glyph-stream",
+  "description": "A liquid stream of glyph tiles that pours after the cursor and splashes on click",
+  "tags": [
+    "cursor",
+    "trail",
+    "liquid",
+    "glyph",
+    "interactive",
+    "glyph stream"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

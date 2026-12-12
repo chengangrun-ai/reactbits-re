@@ -1,0 +1,48 @@
+{
+  "slug": "chat",
+  "kind": "appui",
+  "name": "Chat",
+  "description": "Team, direct and group messaging",
+  "tags": [
+    "chat",
+    "messaging",
+    "conversation",
+    "inbox",
+    "social",
+    "support"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Chat 1",
+      "slug": "chat-1",
+      "description": "Team channels with threads"
+    },
+    {
+      "name": "Chat 2",
+      "slug": "chat-2",
+      "description": "Direct messages with read receipts"
+    },
+    {
+      "name": "Chat 3",
+      "slug": "chat-3",
+      "description": "Social thread with nested replies"
+    },
+    {
+      "name": "Chat 4",
+      "slug": "chat-4",
+      "description": "Support chat widget with a rating"
+    },
+    {
+      "name": "Chat 5",
+      "slug": "chat-5",
+      "description": "Group chat with attachments"
+    },
+    {
+      "name": "Chat 6",
+      "slug": "chat-6",
+      "description": "Live stream chat with badges"
+    }
+  ]
+}

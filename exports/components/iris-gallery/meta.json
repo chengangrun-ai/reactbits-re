@@ -1,0 +1,15 @@
+{
+  "name": "Iris Gallery",
+  "slug": "iris-gallery",
+  "description": "An oval of photos that turns into an iris",
+  "tags": [
+    "gallery",
+    "images",
+    "3d",
+    "webgl",
+    "interactive",
+    "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

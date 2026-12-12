@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-40",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 40",
+  "description": "Ticker of metrics and changelog chips",
+  "role": "section",
+  "exportName": "Bento40",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-40.tsx",
+  "category": "bento",
+  "moduleId": "78737"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Aurora Beam",
+  "slug": "aurora-beam",
+  "description": "A sweeping beam of aurora light",
+  "tags": [
+    "background",
+    "shader",
+    "aurora",
+    "glow",
+    "webgl",
+    "ambient"
+  ],
+  "tier": "starter"
+}

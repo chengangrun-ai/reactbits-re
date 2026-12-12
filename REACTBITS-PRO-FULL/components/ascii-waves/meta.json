@@ -1,0 +1,11 @@
+{
+  "name": "Ascii Waves",
+  "slug": "ascii-waves",
+  "description": "Waves made of ASCII characters",
+  "tags": [
+    "background",
+    "animation",
+    "ascii"
+  ],
+  "tier": "starter"
+}

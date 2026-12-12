@@ -1,0 +1,16 @@
+{
+  "name": "Scroll Bend",
+  "slug": "scroll-bend",
+  "description": "A strip of images that bulges or pinches with your scroll speed",
+  "tags": [
+    "gallery",
+    "scroll",
+    "images",
+    "lens",
+    "distortion",
+    "webgl",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

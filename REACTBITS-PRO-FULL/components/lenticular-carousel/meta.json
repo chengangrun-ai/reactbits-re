@@ -1,0 +1,14 @@
+{
+  "name": "Lenticular Carousel",
+  "slug": "lenticular-carousel",
+  "description": "A gallery whose cards turn over like a lenticular print",
+  "tags": [
+    "carousel",
+    "gallery",
+    "images",
+    "hover",
+    "webgl",
+    "interactive"
+  ],
+  "tier": "starter"
+}

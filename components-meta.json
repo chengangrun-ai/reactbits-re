@@ -1,0 +1,3068 @@
+[
+ {
+  "name": "Staggered Text",
+  "slug": "staggered-text",
+  "description": "Text that staggers in by letter, word or line",
+  "tags": [
+   "animation",
+   "text"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Glitch Text",
+  "slug": "glitch-text",
+  "description": "Text that glitches under the cursor",
+  "tags": [
+   "animation",
+   "text"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Smooth Cursor",
+  "slug": "smooth-cursor",
+  "description": "A smooth, springy trail that follows the cursor",
+  "tags": [
+   "cursor",
+   "animation"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Text Path",
+  "slug": "text-path",
+  "description": "Text that flows along a curved path",
+  "tags": [
+   "animation",
+   "text"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "3D Text Reveal",
+  "slug": "3d-text-reveal",
+  "description": "Lines of text turning on a 3D cylinder as you scroll",
+  "tags": [
+   "animation",
+   "text",
+   "3d"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Particle Text",
+  "slug": "particle-text",
+  "description": "Text made of particles that scatter from the cursor",
+  "tags": [
+   "animation",
+   "text",
+   "particles"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Text Scatter",
+  "slug": "text-scatter",
+  "description": "Letters that scatter on hover and fall back into place",
+  "tags": [
+   "animation",
+   "text"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "3D Letter Swap",
+  "slug": "3d-letter-swap",
+  "description": "Letters that flip in 3D to swap on hover",
+  "tags": [
+   "animation",
+   "text",
+   "3d"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Custom Cursor",
+  "slug": "custom-cursor",
+  "description": "A ring and dot cursor that morphs around hovered items",
+  "tags": [
+   "cursor",
+   "animation"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Blur Highlight",
+  "slug": "blur-highlight",
+  "description": "A paragraph that blurs in and highlights key phrases",
+  "tags": [
+   "animation",
+   "effect",
+   "text"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Globe",
+  "slug": "globe",
+  "description": "A dotted 3D globe with animated arcs",
+  "tags": [
+   "3d",
+   "visualization"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Rotating Cards",
+  "slug": "rotating-cards",
+  "description": "A draggable ring of cards rotating in 3D",
+  "tags": [
+   "animation",
+   "cards",
+   "3d"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Draggable Grid",
+  "slug": "draggable-grid",
+  "description": "A grid you can drag around with smooth momentum",
+  "tags": [
+   "interaction",
+   "grid",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Comparison Slider",
+  "slug": "comparison-slider",
+  "description": "A before and after image slider",
+  "tags": [
+   "interaction",
+   "slider",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Shader Reveal",
+  "slug": "shader-reveal",
+  "description": "A liquid cursor trail that reveals a second image",
+  "tags": [
+   "animation",
+   "shader"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Device",
+  "slug": "device",
+  "description": "A studio-lit 3D phone mockup that frames any image or content",
+  "tags": [
+   "ui",
+   "mockup",
+   "3d",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Simple Graph",
+  "slug": "simple-graph",
+  "description": "A smooth animated line graph",
+  "tags": [
+   "visualization",
+   "graph",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Credit Card",
+  "slug": "credit-card",
+  "description": "A credit card that tilts in 3D on hover",
+  "tags": [
+   "ui",
+   "card"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Circle Gallery",
+  "slug": "circle-gallery",
+  "description": "A draggable circle of images that spins with inertia",
+  "tags": [
+   "gallery",
+   "animation",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "AI Blob",
+  "slug": "ai-blob",
+  "description": "A glowing glass orb that listens, thinks and speaks with your AI",
+  "tags": [
+   "animation",
+   "effect",
+   "3d",
+   "ai",
+   "voice",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Gradient Carousel",
+  "slug": "gradient-carousel",
+  "description": "A 3D carousel that tints the background from each card",
+  "tags": [
+   "carousel",
+   "animation",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Circles",
+  "slug": "circles",
+  "description": "Rings of images orbiting a center",
+  "tags": [
+   "animation",
+   "effect",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Shader Card",
+  "slug": "shader-card",
+  "description": "A content card with a luminous flame rising behind it",
+  "tags": [
+   "card",
+   "shader",
+   "flame",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Preloader",
+  "slug": "preloader",
+  "description": "Loading screens in five styles",
+  "tags": [
+   "loading",
+   "animation",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Hover Preview",
+  "slug": "hover-preview",
+  "description": "Words that show an image preview on hover",
+  "tags": [
+   "interaction",
+   "preview",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Modal Cards",
+  "slug": "modal-cards",
+  "description": "Cards that expand into full-screen modals",
+  "tags": [
+   "modal",
+   "cards"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Pixelate Hover",
+  "slug": "pixelate-hover",
+  "description": "An image that pixelates or sharpens under the cursor",
+  "tags": [
+   "animation",
+   "effect",
+   "shader"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Animated List",
+  "slug": "animated-list",
+  "description": "A live feed where new items animate into the list",
+  "tags": [
+   "animation",
+   "list",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Neon Reveal",
+  "slug": "neon-reveal",
+  "description": "A neon tube that lights up and reveals the content below",
+  "tags": [
+   "animation",
+   "effect",
+   "background",
+   "neon",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Depth Card",
+  "slug": "depth-card",
+  "description": "A card that tilts with depth as the cursor moves",
+  "tags": [
+   "card",
+   "3d"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Liquid Swap",
+  "slug": "liquid-swap",
+  "description": "Images that swap through a liquid glass ball",
+  "tags": [
+   "animation",
+   "transition",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Parallax Cards",
+  "slug": "parallax-cards",
+  "description": "Layered cards that shift in depth with the cursor",
+  "tags": [
+   "animation",
+   "cards",
+   "parallax",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Perspective Grid",
+  "slug": "perspective-grid",
+  "description": "An endless grid scrolling toward the horizon",
+  "tags": [
+   "3d",
+   "grid",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Glitter Warp",
+  "slug": "glitter-warp",
+  "description": "A glittering starfield warp tunnel",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Shader Waves",
+  "slug": "shader-waves",
+  "description": "Smooth, flowing waves of color",
+  "tags": [
+   "animation",
+   "shader",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Gradient Blob",
+  "slug": "gradient-blob",
+  "description": "A soft gradient blob that morphs toward the cursor",
+  "tags": [
+   "animation",
+   "effect",
+   "3d"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Light Droplets",
+  "slug": "light-droplets",
+  "description": "Streaks of light falling like rain",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Lightspeed",
+  "slug": "lightspeed",
+  "description": "A hyperspace jump of streaking stars",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Dither Wave",
+  "slug": "dither-wave",
+  "description": "Flowing waves drawn in a retro dither",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Radial Liquid",
+  "slug": "radial-liquid",
+  "description": "Liquid ripples spreading from a center",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Chroma Waves",
+  "slug": "chroma-waves",
+  "description": "Soft waves of light with a chromatic shimmer",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Mosaic",
+  "slug": "mosaic",
+  "description": "A tiled mosaic over a moving wave or video",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Flicker",
+  "slug": "flicker",
+  "description": "A grid of particles that flicker on and off",
+  "tags": [
+   "animation",
+   "effect"
+  ],
+  "tier": "starter",
+  "hidden": true
+ },
+ {
+  "name": "Vortex",
+  "slug": "vortex",
+  "description": "An endless spinning tunnel of particles",
+  "tags": [
+   "animation",
+   "effect",
+   "3d",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Portal",
+  "slug": "portal",
+  "description": "A glowing portal of warp-speed light you can click to jump through",
+  "tags": [
+   "animation",
+   "effect",
+   "shader",
+   "portal",
+   "warp",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Rising Lines",
+  "slug": "rising-lines",
+  "description": "Lines of light rising from a glowing horizon",
+  "tags": [
+   "animation",
+   "effect",
+   "shader",
+   "background",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Color Loops",
+  "slug": "color-loops",
+  "description": "Concentric rings of color looping out from a center",
+  "tags": [
+   "animation",
+   "effect",
+   "background",
+   "shader",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Rotating Stars",
+  "slug": "rotating-stars",
+  "description": "Star trails spinning in circles",
+  "tags": [
+   "animation",
+   "particles",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Dither Cursor",
+  "slug": "dither-cursor",
+  "description": "A cursor trail drawn in pixelated dither",
+  "tags": [
+   "cursor",
+   "effect"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Ascii Cursor",
+  "slug": "ascii-cursor",
+  "description": "A cursor that leaves a trail of ASCII characters",
+  "tags": [
+   "cursor",
+   "ascii"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Ascii Waves",
+  "slug": "ascii-waves",
+  "description": "Waves made of ASCII characters",
+  "tags": [
+   "background",
+   "animation",
+   "ascii"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Synaptic Shift",
+  "slug": "synaptic-shift",
+  "description": "Glowing neural tendrils that pulse and shift",
+  "tags": [
+   "animation",
+   "particles",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Dot Shift",
+  "slug": "dot-shift",
+  "description": "A shifting grid of glowing dots",
+  "tags": [
+   "animation",
+   "grid",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Star Burst",
+  "slug": "star-burst",
+  "description": "A burst of stars streaming out from a point",
+  "tags": [
+   "animation",
+   "particles"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Silk Waves",
+  "slug": "silk-waves",
+  "description": "Flowing waves like draped silk",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Falling Rays",
+  "slug": "falling-rays",
+  "description": "Pulses of light falling down fanning rays",
+  "tags": [
+   "animation",
+   "particles",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Liquid Bars",
+  "slug": "liquid-bars",
+  "description": "Glossy bars of liquid color rippling in waves",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Aurora Blur",
+  "slug": "aurora-blur",
+  "description": "A soft, blurred aurora glow",
+  "tags": [
+   "animation",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Chroma Card",
+  "slug": "chroma-card",
+  "description": "A tilting image card with an RGB glitch on hover",
+  "tags": [
+   "card",
+   "effect"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Liquid Lines",
+  "slug": "liquid-lines",
+  "description": "Streaks of light flowing like liquid",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Squircle Shift",
+  "slug": "squircle-shift",
+  "description": "A glowing grid of squircles that shift and morph",
+  "tags": [
+   "animation",
+   "shape",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Grain Wave",
+  "slug": "grain-wave",
+  "description": "A grainy ribbon of color waving through the dark",
+  "tags": [
+   "animation",
+   "texture",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Glass Flow",
+  "slug": "glass-flow",
+  "description": "An image or video seen through flowing fluted glass",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Shadow Bars",
+  "slug": "shadow-bars",
+  "description": "Vertical bars of shifting light and shadow",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Warp Twister",
+  "slug": "warp-twister",
+  "description": "A twisting tube of haze and drifting dust",
+  "tags": [
+   "animation",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Center Flow",
+  "slug": "center-flow",
+  "description": "A hub with pulses flowing out to connected nodes",
+  "tags": [
+   "animation",
+   "effect",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Glass Cursor",
+  "slug": "glass-cursor",
+  "description": "A glass cursor that bends the image beneath it",
+  "tags": [
+   "cursor",
+   "effect",
+   "3d"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Agentic Ball",
+  "slug": "agentic-ball",
+  "description": "A glossy 3D orb with a slow swirl inside",
+  "tags": [
+   "3d",
+   "shader",
+   "effect"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Black Hole",
+  "slug": "black-hole",
+  "description": "Smoky light bending around a black hole and its photon ring",
+  "tags": [
+   "shader",
+   "effect",
+   "background",
+   "space",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Blurred Rays",
+  "slug": "blurred-rays",
+  "description": "Soft vertical beams of light that flicker through the spectrum",
+  "tags": [
+   "shader",
+   "effect",
+   "background",
+   "light",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Click Stack",
+  "slug": "click-stack",
+  "description": "A stack of cards you click through",
+  "tags": [
+   "animation",
+   "interaction",
+   "cards",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Flame Paths",
+  "slug": "flame-paths",
+  "description": "Glowing flame tongues that gust and flare up",
+  "tags": [
+   "shader",
+   "effect",
+   "background",
+   "flame",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Frame Border",
+  "slug": "frame-border",
+  "description": "A crisp, glowing border that frames any content",
+  "tags": [
+   "shader",
+   "effect",
+   "border",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Gradient Bars",
+  "slug": "gradient-bars",
+  "description": "Vertical gradient bars shifting in waves",
+  "tags": [
+   "3d",
+   "shader",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Halftone Vortex",
+  "slug": "halftone-vortex",
+  "description": "A spiraling vortex of halftone dots",
+  "tags": [
+   "shader",
+   "background",
+   "halftone",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Halftone Wave",
+  "slug": "halftone-wave",
+  "description": "A halftone dot grid rippling with soft noise",
+  "tags": [
+   "3d",
+   "shader",
+   "effect",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Infinite Gallery",
+  "slug": "infinite-gallery",
+  "description": "An endless field of images you drift through in 3D",
+  "tags": [
+   "3d",
+   "gallery",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Liquid Ascii",
+  "slug": "liquid-ascii",
+  "description": "Sloshing water drawn in ASCII characters",
+  "tags": [
+   "ascii",
+   "simulation",
+   "cursor"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Metallic Swirl",
+  "slug": "metallic-swirl",
+  "description": "A swirl of liquid metal",
+  "tags": [
+   "shader",
+   "3d",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Retro Lines",
+  "slug": "retro-lines",
+  "description": "Wavy lines receding toward a retro horizon",
+  "tags": [
+   "shader",
+   "3d",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Rubber Fluid",
+  "slug": "rubber-fluid",
+  "description": "Glossy rubber folds of color drifting slowly",
+  "tags": [
+   "shader",
+   "background",
+   "fluid",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Simple Swirl",
+  "slug": "simple-swirl",
+  "description": "A soft, glowing swirl you can spin with momentum",
+  "tags": [
+   "shader",
+   "background",
+   "swirl",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Square Matrix",
+  "slug": "square-matrix",
+  "description": "A crisp LED grid rippling in waves of light",
+  "tags": [
+   "shader",
+   "background",
+   "grid",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Star Swipe",
+  "slug": "star-swipe",
+  "description": "Streaks of light sweeping into a warp",
+  "tags": [
+   "shader",
+   "3d",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Swirl Blend",
+  "slug": "swirl-blend",
+  "description": "Vivid colors swirling and blending like silk",
+  "tags": [
+   "shader",
+   "background",
+   "fluid",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Text Cube",
+  "slug": "text-cube",
+  "description": "A 3D cube of text that follows the cursor",
+  "tags": [
+   "canvas",
+   "cursor",
+   "3d",
+   "text",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Warped Card",
+  "slug": "warped-card",
+  "description": "An image card that bulges under the cursor",
+  "tags": [
+   "shader",
+   "3d",
+   "card",
+   "hover"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Watercolor",
+  "slug": "watercolor",
+  "description": "Two colors blending like watercolor",
+  "tags": [
+   "shader",
+   "3d",
+   "background"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Fog Sphere",
+  "slug": "fog-sphere",
+  "description": "A soft, swirling sphere of fog",
+  "tags": [
+   "shader",
+   "3d",
+   "background",
+   "effect"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "ASCII Tiles",
+  "slug": "ascii-tiles",
+  "description": "Glassy tiles made of glowing ASCII characters",
+  "tags": [
+   "shader",
+   "3d",
+   "background",
+   "ascii",
+   "effect"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Cursor Wave",
+  "slug": "cursor-wave",
+  "description": "A grid of shapes that ripples with the cursor",
+  "tags": [
+   "interactive",
+   "cursor",
+   "background",
+   "canvas",
+   "effect"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Twilight Lines",
+  "slug": "twilight-lines",
+  "description": "Soft glowing lines that pulse with a warm sweep",
+  "tags": [
+   "shader",
+   "background",
+   "lines",
+   "glow",
+   "webgl"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Chroma Blinds",
+  "slug": "chroma-blinds",
+  "description": "Colorful diagonal stripes that bend toward the cursor",
+  "tags": [
+   "shader",
+   "background",
+   "stripes",
+   "color",
+   "interactive",
+   "webgl"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Pixel Reveal",
+  "slug": "pixel-reveal",
+  "description": "An image that reveals itself through a sweep of pixels",
+  "tags": [
+   "shader",
+   "image",
+   "reveal",
+   "pixels",
+   "scroll",
+   "webgl"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Parallax Carousel",
+  "slug": "parallax-carousel",
+  "description": "A draggable image carousel with parallax",
+  "tags": [
+   "shader",
+   "carousel",
+   "gallery",
+   "parallax",
+   "drag",
+   "webgl"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Glass Tiles",
+  "slug": "glass-tiles",
+  "description": "A shimmering background of colorful glass tiles",
+  "tags": [
+   "shader",
+   "background",
+   "caustics",
+   "glass",
+   "color",
+   "webgl"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Parallax Pills",
+  "slug": "parallax-pills",
+  "description": "Bouncy labeled pills that drift with the cursor",
+  "tags": [
+   "pills",
+   "parallax",
+   "spring",
+   "bounce",
+   "interactive",
+   "motion",
+   "cursor"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Blinking Squares",
+  "slug": "blinking-squares",
+  "description": "A grid of little squares that quietly twinkle",
+  "tags": [
+   "grid",
+   "squares",
+   "shader",
+   "twinkle",
+   "background",
+   "webgl"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "User Cursor",
+  "slug": "user-cursor",
+  "description": "A cursor with a name tag, like a live collaborator",
+  "tags": [
+   "cursor",
+   "pointer",
+   "spring",
+   "interactive",
+   "motion",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Magic Transform",
+  "slug": "magic-transform",
+  "description": "Documents fly in and come out as colorful results",
+  "tags": [
+   "ai",
+   "pipeline",
+   "data",
+   "transform",
+   "marketing",
+   "motion",
+   "ui"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Circle Stack",
+  "slug": "circle-stack",
+  "description": "A tilted stack of circles that cycles through your images",
+  "tags": [
+   "carousel",
+   "stack",
+   "3d",
+   "motion",
+   "rotating",
+   "showcase"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Particle Image",
+  "slug": "particle-image",
+  "description": "An image of particles that swirl apart and reform",
+  "tags": [
+   "image",
+   "particles",
+   "webgl",
+   "gpgpu",
+   "hover",
+   "gallery"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Skewed Carousel",
+  "slug": "skewed-carousel",
+  "description": "A skewed carousel of cards that tilt as they slide",
+  "tags": [
+   "carousel",
+   "marquee",
+   "skew",
+   "scroll",
+   "gallery",
+   "showcase"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Tumble Carousel",
+  "slug": "tumble-carousel",
+  "description": "Cards that tumble end over end as the carousel advances",
+  "tags": [
+   "carousel",
+   "3d",
+   "rotate",
+   "gallery",
+   "showcase",
+   "motion"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Tilted Tiles",
+  "slug": "tilted-tiles",
+  "description": "A tilted wall of image columns scrolling past",
+  "tags": [
+   "grid",
+   "gallery",
+   "tilt",
+   "scroll",
+   "images",
+   "showcase"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Squares Terminal",
+  "slug": "squares-terminal",
+  "description": "A terminal-style grid of squares that flicker on and off",
+  "tags": [
+   "background",
+   "shader",
+   "grid",
+   "terminal",
+   "retro",
+   "webgl"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Neural Float",
+  "slug": "neural-float",
+  "description": "Soft neural filaments drifting through the dark",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "organic",
+   "abstract",
+   "ambient"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Wireframe Ball",
+  "slug": "wireframe-ball",
+  "description": "A rotating wireframe shape you can drag to spin",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "3d",
+   "wireframe",
+   "geometric"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Blinking Dots",
+  "slug": "blinking-dots",
+  "description": "A field of dots blinking on and off",
+  "tags": [
+   "background",
+   "shader",
+   "dots",
+   "grid",
+   "webgl",
+   "minimal"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Specter Orb",
+  "slug": "specter-orb",
+  "description": "A ghostly orb wrapped in drifting smoke",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "orb",
+   "raymarching",
+   "abstract"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Speeding Text",
+  "slug": "speeding-text",
+  "description": "Numbers or words that change with a speed blur",
+  "tags": [
+   "text",
+   "marquee",
+   "speed",
+   "motion",
+   "blur",
+   "kinetic"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Pixel Rain",
+  "slug": "pixel-rain",
+  "description": "Pixelated streaks falling in a quiet digital rain",
+  "tags": [
+   "background",
+   "shader",
+   "rain",
+   "pixel",
+   "webgl",
+   "ambient"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Mosaic Waves",
+  "slug": "mosaic-waves",
+  "description": "Waves rolling through a mosaic of shifting tiles",
+  "tags": [
+   "background",
+   "shader",
+   "mosaic",
+   "waves",
+   "webgl",
+   "tiles"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Pixel Magnet",
+  "slug": "pixel-magnet",
+  "description": "A swarm of pixels that follows the cursor",
+  "tags": [
+   "cursor",
+   "pixel",
+   "interactive",
+   "shader",
+   "webgl",
+   "trail"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Rolling Blinds",
+  "slug": "rolling-blinds",
+  "description": "Vertical blinds of light rolling across the frame",
+  "tags": [
+   "background",
+   "shader",
+   "blinds",
+   "stripes",
+   "webgl",
+   "motion"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Neural Tunnel",
+  "slug": "neural-tunnel",
+  "description": "An endless tunnel of pulsing neural strands",
+  "tags": [
+   "background",
+   "shader",
+   "tunnel",
+   "webgl",
+   "3d",
+   "abstract"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Glowing Wave",
+  "slug": "glowing-wave",
+  "description": "A single glowing wave rolling across the screen",
+  "tags": [
+   "background",
+   "shader",
+   "glow",
+   "wave",
+   "webgl",
+   "ambient"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Minimal Ripple",
+  "slug": "minimal-ripple",
+  "description": "Concentric ripples spreading from the center",
+  "tags": [
+   "background",
+   "shader",
+   "ripple",
+   "minimal",
+   "webgl",
+   "ambient"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Glue Dots",
+  "slug": "glue-dots",
+  "description": "Dots that stick together and stretch apart like glue",
+  "tags": [
+   "background",
+   "metaball",
+   "dots",
+   "canvas",
+   "organic",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Card Spread",
+  "slug": "card-spread",
+  "description": "A fanned deck of cards that spreads open on hover",
+  "tags": [
+   "cards",
+   "hover",
+   "fan",
+   "stack",
+   "gallery",
+   "motion"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Page Flip",
+  "slug": "page-flip",
+  "description": "A book-style page flip you can drag through",
+  "tags": [
+   "book",
+   "flip",
+   "3d",
+   "drag",
+   "pages",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Bending Marquee",
+  "slug": "bending-marquee",
+  "description": "A marquee that bends along a curve as it scrolls",
+  "tags": [
+   "marquee",
+   "curve",
+   "scroll",
+   "text",
+   "motion",
+   "kinetic"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Aura Blob",
+  "slug": "aura-blob",
+  "description": "A soft glowing blob surrounded by a shifting aura",
+  "tags": [
+   "background",
+   "shader",
+   "blob",
+   "glow",
+   "webgl",
+   "ambient"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Aurora Beam",
+  "slug": "aurora-beam",
+  "description": "A sweeping beam of aurora light",
+  "tags": [
+   "background",
+   "shader",
+   "aurora",
+   "glow",
+   "webgl",
+   "ambient"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Thinking Dots",
+  "slug": "thinking-dots",
+  "description": "A grid of dots that swell under a drifting cloud",
+  "tags": [
+   "background",
+   "shader",
+   "dots",
+   "grid",
+   "webgl",
+   "ai"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Rising Particles",
+  "slug": "rising-particles",
+  "description": "Soft glowing particles drifting upward",
+  "tags": [
+   "background",
+   "particles",
+   "shader",
+   "webgl",
+   "ambient",
+   "glow"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Landscape",
+  "slug": "landscape",
+  "description": "An endless landscape rolling toward the horizon",
+  "tags": [
+   "background",
+   "shader",
+   "landscape",
+   "terrain",
+   "webgl",
+   "3d"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Tech Wall",
+  "slug": "tech-wall",
+  "description": "A wall of glowing panels swept by moving light",
+  "tags": [
+   "background",
+   "shader",
+   "grid",
+   "tech",
+   "webgl",
+   "cyber"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Spectral Clouds",
+  "slug": "spectral-clouds",
+  "description": "Soft clouds lit by drifting spectral color",
+  "tags": [
+   "background",
+   "shader",
+   "clouds",
+   "volumetric",
+   "webgl",
+   "ambient"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Reel Gallery",
+  "slug": "reel-gallery",
+  "description": "Tilted reels of images that glide as you scroll",
+  "tags": [
+   "gallery",
+   "images",
+   "scroll",
+   "marquee",
+   "showcase",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Grid Rise",
+  "slug": "grid-rise",
+  "description": "A field of tiles that rises and ripples under the cursor",
+  "tags": [
+   "background",
+   "shader",
+   "grid",
+   "cursor",
+   "webgl",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Lenticular Carousel",
+  "slug": "lenticular-carousel",
+  "description": "A gallery whose cards turn over like a lenticular print",
+  "tags": [
+   "carousel",
+   "gallery",
+   "images",
+   "hover",
+   "webgl",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Scroll Stack",
+  "slug": "scroll-stack",
+  "description": "Cards that stack and fade away as you scroll",
+  "tags": [
+   "scroll",
+   "cards",
+   "stack",
+   "sticky",
+   "storytelling",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Frame Scrub",
+  "slug": "frame-scrub",
+  "description": "An image sequence that plays as you scroll",
+  "tags": [
+   "scroll",
+   "canvas",
+   "sequence",
+   "sticky",
+   "cinematic",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Scroll Mask",
+  "slug": "scroll-mask",
+  "description": "An image revealed through a mask as you scroll",
+  "tags": [
+   "scroll",
+   "mask",
+   "reveal",
+   "sticky",
+   "cinematic",
+   "image"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Particle Morph",
+  "slug": "particle-morph",
+  "description": "A halftone dot matrix that morphs from one image into the next",
+  "tags": [
+   "particles",
+   "webgl",
+   "morph",
+   "image",
+   "logo",
+   "shader",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Eclipse",
+  "slug": "eclipse",
+  "description": "A dark shape eclipsing a soft, color-shifting corona of light",
+  "tags": [
+   "background",
+   "shader",
+   "eclipse",
+   "corona",
+   "webgl",
+   "light",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Scroll Portal",
+  "slug": "scroll-portal",
+  "description": "Scroll through frames nested one inside the next",
+  "tags": [
+   "scroll",
+   "sticky",
+   "cinematic",
+   "3d",
+   "depth",
+   "storytelling"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Pixel Sculpt",
+  "slug": "pixel-sculpt",
+  "description": "An image rebuilt as 3D tiles that ripple under the cursor",
+  "tags": [
+   "image",
+   "3d",
+   "instancing",
+   "webgl",
+   "interactive",
+   "tiles"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Neural Flash",
+  "slug": "neural-flash",
+  "description": "A storm of glowing filaments, like a thought firing",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "glow",
+   "energy",
+   "abstract"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Inverted Dome",
+  "slug": "inverted-dome",
+  "description": "A draggable image grid curved like the inside of a dome",
+  "tags": [
+   "gallery",
+   "grid",
+   "images",
+   "webgl",
+   "drag",
+   "infinite",
+   "lens"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Ravine",
+  "slug": "ravine",
+  "description": "An endless flight down a dark canyon",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "raymarch",
+   "terrain",
+   "monochrome"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Long Exposure",
+  "slug": "long-exposure",
+  "description": "Light trails streaming along a road at night",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "light",
+   "trails",
+   "glow"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Glowing Ridges",
+  "slug": "glowing-ridges",
+  "description": "Iridescent ridges of light rolling like folded silk",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "iridescent",
+   "waves",
+   "color"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Bend Gallery",
+  "slug": "bend-gallery",
+  "description": "A column of images that bends away as it scrolls",
+  "tags": [
+   "gallery",
+   "scroll",
+   "3d",
+   "images",
+   "infinite",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Twisting Gallery",
+  "slug": "twisting-gallery",
+  "description": "Images that twist and sway as they scroll past",
+  "tags": [
+   "gallery",
+   "scroll",
+   "3d",
+   "images",
+   "infinite",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Glass Reveal",
+  "slug": "glass-reveal",
+  "description": "A glass lens that reveals one image through another",
+  "tags": [
+   "lens",
+   "reveal",
+   "webgl",
+   "shader",
+   "images",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Dolly Gallery",
+  "slug": "dolly-gallery",
+  "description": "Images stacked in depth that you fly through on scroll",
+  "tags": [
+   "gallery",
+   "scroll",
+   "3d",
+   "depth",
+   "images",
+   "infinite",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Tile Reveal",
+  "slug": "tile-reveal",
+  "description": "Image tiles that fly in on scroll to reveal a headline",
+  "tags": [
+   "scroll",
+   "grid",
+   "images",
+   "reveal",
+   "hero",
+   "sticky",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Depth Image",
+  "slug": "depth-image",
+  "description": "A photo relit with depth by a light that follows the cursor",
+  "tags": [
+   "image",
+   "shader",
+   "webgl",
+   "lighting",
+   "3d",
+   "depth",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "ASCII Ripple",
+  "slug": "ascii-ripple",
+  "description": "Text that ripples like water under the cursor",
+  "tags": [
+   "ascii",
+   "text",
+   "liquid",
+   "ripple",
+   "canvas",
+   "interactive"
+  ],
+  "tier": "starter"
+ },
+ {
+  "name": "Spectral Drape",
+  "slug": "spectral-drape",
+  "description": "A glowing drape of dots folding in 3D",
+  "tags": [
+   "background",
+   "webgl",
+   "particles",
+   "3d",
+   "curtain",
+   "dots",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Horizon Bloom",
+  "slug": "horizon-bloom",
+  "description": "A sunrise breaking over the glowing edge of a dark planet",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "light",
+   "space",
+   "interactive",
+   "horizon"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Photon Knot",
+  "slug": "photon-knot",
+  "description": "A translucent ribbon of light tied into a slowly turning knot",
+  "tags": [
+   "background",
+   "3d",
+   "webgl",
+   "ribbon",
+   "light",
+   "interactive",
+   "knot"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Axial Beam",
+  "slug": "axial-beam",
+  "description": "Soft rays of light rising from beyond the frame",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "light",
+   "rays",
+   "3d",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Nexus Rays",
+  "slug": "nexus-rays",
+  "description": "Laser beams radiating from a glowing core",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "laser",
+   "light",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Hexagonal Vault",
+  "slug": "hexagonal-vault",
+  "description": "A hexagon grid lit by a soft light that follows the cursor",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "hexagon",
+   "grid",
+   "light",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Prismatic Slats",
+  "slug": "prismatic-slats",
+  "description": "Colored liquid refracted through fluted glass",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "glass",
+   "refraction",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Luminous Filaments",
+  "slug": "luminous-filaments",
+  "description": "Glowing fibers fanning out from a bright source",
+  "tags": [
+   "background",
+   "fiber optic",
+   "lines",
+   "glow",
+   "shader",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Interference Ribbons",
+  "slug": "interference-ribbons",
+  "description": "A ribbon of fine glowing wires drifting and twisting",
+  "tags": [
+   "background",
+   "lines",
+   "ribbon",
+   "glow",
+   "fiber",
+   "shader",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Voxel Arc",
+  "slug": "voxel-arc",
+  "description": "A curved horizon of square voxels rolling like a calm sea",
+  "tags": [
+   "background",
+   "webgl",
+   "3d",
+   "pixels",
+   "waves",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Chroma Current",
+  "slug": "chroma-current",
+  "description": "Currents of light flowing across a grid of glowing dots",
+  "tags": [
+   "background",
+   "webgl",
+   "dots",
+   "flow",
+   "particles",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Cloud Atlas",
+  "slug": "cloud-atlas",
+  "description": "Billowing clouds you can push around like wind",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "clouds",
+   "sky",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Satin Ridges",
+  "slug": "satin-ridges",
+  "description": "Flowing satin folds catching soft highlights",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "satin",
+   "fabric",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Concentric Tides",
+  "slug": "concentric-tides",
+  "description": "Fine glowing arcs pinching into a bright hourglass",
+  "tags": [
+   "background",
+   "lines",
+   "arcs",
+   "glow",
+   "shader",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Contour Tide",
+  "slug": "contour-tide",
+  "description": "An ocean of particles rolling in waves",
+  "tags": [
+   "background",
+   "webgl",
+   "particles",
+   "ocean",
+   "3d",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Spiral Funnel",
+  "slug": "spiral-funnel",
+  "description": "Fine threads of light spiraling up a turning vortex",
+  "tags": [
+   "background",
+   "vortex",
+   "tornado",
+   "lines",
+   "glow",
+   "shader",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Astral Shell",
+  "slug": "astral-shell",
+  "description": "A slowly turning globe of connected stars",
+  "tags": [
+   "background",
+   "webgl",
+   "3d",
+   "particles",
+   "network",
+   "globe",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Binary Orbits",
+  "slug": "binary-orbits",
+  "description": "A tilted spiral galaxy of stars streaming through its arms",
+  "tags": [
+   "background",
+   "galaxy",
+   "space",
+   "stars",
+   "particles",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Glyph Tide",
+  "slug": "glyph-tide",
+  "description": "An ASCII tide that floods and drains the shore",
+  "tags": [
+   "background",
+   "ascii",
+   "animation",
+   "water",
+   "webgl",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Terminal Rain",
+  "slug": "terminal-rain",
+  "description": "Streams of glowing glyphs raining down in layered columns",
+  "tags": [
+   "background",
+   "matrix",
+   "code",
+   "ascii",
+   "glyphs",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Glyph Ember",
+  "slug": "glyph-ember",
+  "description": "ASCII fire licking up from a white-hot bed of glyphs",
+  "tags": [
+   "background",
+   "fire",
+   "flame",
+   "ascii",
+   "glyphs",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Glyph Orb",
+  "slug": "glyph-orb",
+  "description": "A banded ASCII planet turning slowly in the light of a distant sun",
+  "tags": [
+   "background",
+   "planet",
+   "globe",
+   "space",
+   "ascii",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Glyph Sonar",
+  "slug": "glyph-sonar",
+  "description": "Sonar pings sweeping a field of glyphs, lighting up drifting shoals",
+  "tags": [
+   "background",
+   "sonar",
+   "radar",
+   "ascii",
+   "interactive",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Elastic Lettering",
+  "slug": "elastic-lettering",
+  "description": "A headline you can grab, stretch and fling like an elastic band",
+  "tags": [
+   "text",
+   "interactive",
+   "physics",
+   "drag",
+   "animation"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Signal Type",
+  "slug": "signal-type",
+  "description": "A headline that flickers on like a neon sign",
+  "tags": [
+   "text",
+   "animation",
+   "flicker",
+   "neon",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Spring Lettering",
+  "slug": "spring-lettering",
+  "description": "Letters that lean after the cursor on springs",
+  "tags": [
+   "text",
+   "animation",
+   "spring",
+   "cursor",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Smoke Type",
+  "slug": "smoke-type",
+  "description": "A headline that condenses out of drifting smoke, letter by letter",
+  "tags": [
+   "text",
+   "animation",
+   "reveal",
+   "smoke",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Rising Ink",
+  "slug": "rising-ink",
+  "description": "Letters that lift off the page in 3D near the cursor",
+  "tags": [
+   "text",
+   "animation",
+   "3d",
+   "extrude",
+   "hover",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Domino Lettering",
+  "slug": "domino-lettering",
+  "description": "Letters that topple like dominoes and rebuild",
+  "tags": [
+   "text",
+   "animation",
+   "physics",
+   "spring",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Glyph Lottery",
+  "slug": "glyph-lottery",
+  "description": "Letters that spin like slot reels and lock into a headline",
+  "tags": [
+   "text",
+   "animation",
+   "slot",
+   "reels",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Cipher Reveal",
+  "slug": "cipher-reveal",
+  "description": "A headline that decodes out of scrambled characters",
+  "tags": [
+   "text",
+   "animation",
+   "reveal",
+   "scramble",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Luminous Type",
+  "slug": "luminous-type",
+  "description": "A drifting spotlight that brings dimmed text into the light",
+  "tags": [
+   "text",
+   "animation",
+   "spotlight",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Orbital Type",
+  "slug": "orbital-type",
+  "description": "A turning globe wrapped in rings of text you can spin by hand",
+  "tags": [
+   "text",
+   "animation",
+   "globe",
+   "3d",
+   "interactive",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Gravity Letters",
+  "slug": "gravity-letters",
+  "description": "A headline of glyph sand you can slice; cut pieces fall, shatter and pour back",
+  "tags": [
+   "text",
+   "animation",
+   "physics",
+   "sand",
+   "interactive",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Wave Lettering",
+  "slug": "wave-lettering",
+  "description": "A sea of text lines rolling in soft swells, in and out of focus",
+  "tags": [
+   "text",
+   "animation",
+   "background",
+   "waves",
+   "3d",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Mesh Lettering",
+  "slug": "mesh-lettering",
+  "description": "A headline cut from silk that ripples in a slow breeze and billows at your touch",
+  "tags": [
+   "text",
+   "animation",
+   "interactive",
+   "cloth",
+   "3d",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Stipple Type",
+  "slug": "stipple-type",
+  "description": "A marbled-ink headline that swirls and breaks into stipple as you stir it",
+  "tags": [
+   "text",
+   "animation",
+   "interactive",
+   "ink",
+   "fluid",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Vapor Type",
+  "slug": "vapor-type",
+  "description": "Words that condense out of vapor and drift away",
+  "tags": [
+   "text",
+   "animation",
+   "particles",
+   "webgl",
+   "interactive",
+   "reveal"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Typographic Wall",
+  "slug": "typographic-wall",
+  "description": "A wall of scrambling glyphs that decodes scattered words, line by line",
+  "tags": [
+   "text",
+   "animation",
+   "interactive",
+   "scramble",
+   "background",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Passage Gallery",
+  "slug": "passage-gallery",
+  "description": "A tunnel of photos you glide through",
+  "tags": [
+   "gallery",
+   "images",
+   "3d",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Constellation Gallery",
+  "slug": "constellation-gallery",
+  "description": "Photo cards that flow between rings, spirals and globes",
+  "tags": [
+   "gallery",
+   "images",
+   "3d",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Concave Carousel",
+  "slug": "concave-carousel",
+  "description": "A gallery wall that curves around the viewer",
+  "tags": [
+   "gallery",
+   "images",
+   "carousel",
+   "3d",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Orbit Reel",
+  "slug": "orbit-reel",
+  "description": "A turning wheel of cards that sweeps into an arc",
+  "tags": [
+   "gallery",
+   "images",
+   "carousel",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Depth Ribbon",
+  "slug": "depth-ribbon",
+  "description": "A ribbon of images winding through 3D space",
+  "tags": [
+   "gallery",
+   "images",
+   "3d",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Prism Carousel",
+  "slug": "prism-carousel",
+  "description": "A coverflow that sweeps color into each new image",
+  "tags": [
+   "gallery",
+   "images",
+   "carousel",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Iris Gallery",
+  "slug": "iris-gallery",
+  "description": "An oval of photos that turns into an iris",
+  "tags": [
+   "gallery",
+   "images",
+   "3d",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Album Rail",
+  "slug": "album-rail",
+  "description": "A fan of album sleeves, each with a record tucked inside",
+  "tags": [
+   "gallery",
+   "images",
+   "carousel",
+   "3d",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Expanding Grid",
+  "slug": "expanding-grid",
+  "description": "A portrait grid that magnifies faces under the cursor",
+  "tags": [
+   "gallery",
+   "images",
+   "webgl",
+   "interactive",
+   "hover",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Contact Sheet",
+  "slug": "contact-sheet",
+  "description": "Photos streaming out of the center, developing like prints",
+  "tags": [
+   "gallery",
+   "images",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Elastic Reel",
+  "slug": "elastic-reel",
+  "description": "A dock of photo slices that swell open into full images",
+  "tags": [
+   "gallery",
+   "images",
+   "carousel",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Momentum Ring",
+  "slug": "vertical-reel",
+  "description": "A ring of photos that blurs as it spins and clicks into place",
+  "tags": [
+   "gallery",
+   "images",
+   "carousel",
+   "3d",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Spin Shutter",
+  "slug": "spin-shutter",
+  "description": "An orbit of photos that spins open and pulls focus where you point",
+  "tags": [
+   "gallery",
+   "images",
+   "carousel",
+   "3d",
+   "webgl",
+   "interactive",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Helix Gallery",
+  "slug": "helix-gallery",
+  "description": "Photos spiraling out from a dense core",
+  "tags": [
+   "gallery",
+   "images",
+   "webgl",
+   "interactive",
+   "spiral",
+   "showcase"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Chrome Orbit",
+  "slug": "chrome-orbit",
+  "description": "Nested chrome rings that turn like a gyroscope and swing into a halo on click",
+  "tags": [
+   "3d",
+   "webgl",
+   "interactive",
+   "chrome"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Chroma Halo",
+  "slug": "chroma-halo",
+  "description": "Soft ink that blooms behind the cursor",
+  "tags": [
+   "cursor",
+   "fluid",
+   "webgl",
+   "interactive",
+   "background",
+   "ink"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Drafting Cursor",
+  "slug": "drafting-cursor",
+  "description": "Hairline crosshairs with edge rulers, a coordinate readout and drag-to-measure",
+  "tags": [
+   "cursor",
+   "crosshair",
+   "ruler",
+   "measure",
+   "interactive",
+   "drafting cursor"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Glyph Stream",
+  "slug": "glyph-stream",
+  "description": "A liquid stream of glyph tiles that pours after the cursor and splashes on click",
+  "tags": [
+   "cursor",
+   "trail",
+   "liquid",
+   "glyph",
+   "interactive",
+   "glyph stream"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Dappled Light",
+  "slug": "dappled-light",
+  "description": "Sunlight falling through swaying leaves onto a wall",
+  "tags": [
+   "background",
+   "shader",
+   "webgl",
+   "light",
+   "nature",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Shatter Type",
+  "slug": "shatter-type",
+  "description": "A headline cut into glass shards that assemble, crack under the cursor and shatter on click",
+  "tags": [
+   "text",
+   "3d",
+   "webgl",
+   "interactive",
+   "glass",
+   "shatter"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Ribbon Trail",
+  "slug": "ribbon-trail",
+  "description": "A gymnast's ribbon that trails the cursor",
+  "tags": [
+   "cursor",
+   "ribbon",
+   "trail",
+   "physics",
+   "webgl",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Stardust Cursor",
+  "slug": "stardust-cursor",
+  "description": "Fine dust carried on a fluid wake behind the cursor, with a mushroom puff on click",
+  "tags": [
+   "cursor",
+   "trail",
+   "particles",
+   "fluid",
+   "interactive",
+   "stardust cursor"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Pigment Trail",
+  "slug": "pigment-trail",
+  "description": "An ink brush that paints behind the cursor",
+  "tags": [
+   "cursor",
+   "ink",
+   "watercolor",
+   "trail",
+   "splash",
+   "webgl",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Arc Cursor",
+  "slug": "arc-cursor",
+  "description": "A crackling electric arc that trails the cursor",
+  "tags": [
+   "cursor",
+   "lightning",
+   "electric",
+   "trail",
+   "webgl",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Gyroscope Cursor",
+  "slug": "gyroscope-cursor",
+  "description": "An arrow cursor that turns toward where it moves",
+  "tags": [
+   "cursor",
+   "pointer",
+   "custom cursor",
+   "agent",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Label Orbit",
+  "slug": "label-orbit",
+  "description": "A label that becomes the cursor and trails a 3D stack",
+  "tags": [
+   "cursor",
+   "label",
+   "trail",
+   "text",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Tessera Trail",
+  "slug": "tessera-trail",
+  "description": "A cursor trail of bouncy letter tiles",
+  "tags": [
+   "cursor",
+   "trail",
+   "tiles",
+   "mosaic",
+   "text",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Celebration Cursor",
+  "slug": "celebration-cursor",
+  "description": "Tumbling paper confetti that spills from the cursor and bursts on click",
+  "tags": [
+   "cursor",
+   "confetti",
+   "particles",
+   "interactive",
+   "celebration cursor"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Snapshot Trail",
+  "slug": "snapshot-trail",
+  "description": "A cursor trail of photos that lean, toss and settle like prints",
+  "tags": [
+   "interactive",
+   "cursor",
+   "images",
+   "gallery",
+   "webgl",
+   "3d"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Elastic Sticker",
+  "slug": "elastic-sticker",
+  "description": "A sticker you can peel off the page and paste back",
+  "tags": [
+   "interactive",
+   "drag",
+   "sticker",
+   "paper",
+   "webgl",
+   "3d"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Glimmer Wrap",
+  "slug": "glimmer-wrap",
+  "description": "A field of fine glints drifting past, flashing as they catch the light",
+  "tags": [
+   "background",
+   "webgl",
+   "particles",
+   "stars",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Ribbon Type",
+  "slug": "ribbon-type",
+  "description": "Text printed on satin ribbons that twist and wave through 3D space",
+  "tags": [
+   "text",
+   "animation",
+   "3d",
+   "webgl",
+   "ribbon"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Ghost Type",
+  "slug": "ghost-type",
+  "description": "A headline that writes itself with AI-style ghost completions",
+  "tags": [
+   "text",
+   "animation",
+   "typing",
+   "ai",
+   "headline"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Text Morph",
+  "slug": "text-morph",
+  "description": "Words that morph letter by letter, with shared letters gliding into place",
+  "tags": [
+   "text",
+   "animation",
+   "morph",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Tumble Wall",
+  "slug": "tumble-wall",
+  "description": "A pile of photos, avatars or tags that rains in and can be thrown around",
+  "tags": [
+   "gallery",
+   "physics",
+   "drag",
+   "images",
+   "avatars",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Loupe Image",
+  "slug": "loupe-image",
+  "description": "A loupe that glides over a photo and magnifies its finest details",
+  "tags": [
+   "image",
+   "magnifier",
+   "zoom",
+   "lens",
+   "hover",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Ember Reveal",
+  "slug": "ember-reveal",
+  "description": "A burning hole that reveals the next image",
+  "tags": [
+   "image",
+   "reveal",
+   "fire",
+   "burn",
+   "hover",
+   "webgl",
+   "shader"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Pond Image",
+  "slug": "pond-image",
+  "description": "A photo you can stir like liquid",
+  "tags": [
+   "image",
+   "liquid",
+   "fluid",
+   "distortion",
+   "webgl",
+   "shader",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Fading Stars",
+  "slug": "fading-stars",
+  "description": "Stars rising from beyond the frame on trails that fade behind them",
+  "tags": [
+   "background",
+   "stars",
+   "particles",
+   "trails",
+   "space",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Ring Field",
+  "slug": "ring-field",
+  "description": "Wavy rings of fine dust drifting outward from a dark center",
+  "tags": [
+   "background",
+   "rings",
+   "particles",
+   "dust",
+   "waves",
+   "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+ },
+ {
+  "name": "Scroll Bend",
+  "slug": "scroll-bend",
+  "description": "A strip of images that bulges or pinches with your scroll speed",
+  "tags": [
+   "gallery",
+   "scroll",
+   "images",
+   "lens",
+   "distortion",
+   "webgl",
+   "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+ }
+]

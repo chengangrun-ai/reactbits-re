@@ -1,0 +1,15 @@
+{
+  "name": "Wave Lettering",
+  "slug": "wave-lettering",
+  "description": "A sea of text lines rolling in soft swells, in and out of focus",
+  "tags": [
+    "text",
+    "animation",
+    "background",
+    "waves",
+    "3d",
+    "webgl"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

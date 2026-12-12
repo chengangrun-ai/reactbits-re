@@ -1,0 +1,10 @@
+/_next/static/immutable/chunks/0c0hxoamwjsbw.js
+/_next/static/immutable/chunks/0yjki07z5sfuc.js
+/_next/static/immutable/chunks/17tuxysuvqwd2.js
+/_next/static/immutable/chunks/28fkf9f9btak4.js
+/_next/static/immutable/chunks/38jiyieg-_h7f.js
+/_next/static/immutable/chunks/3dfavv0l2vour.js
+/_next/static/immutable/chunks/3f5e4jdakneyu.js
+/_next/static/immutable/chunks/3sehtyhn4u4zd.js
+/_next/static/immutable/chunks/3tzmbx7f4irgm.js
+/_next/static/immutable/chunks/turbopack-34al6sgk-12zs.js

@@ -1,0 +1,318 @@
+{
+  "base": "https://rbp-shader-template.vercel.app",
+  "count": 42,
+  "ok": [
+    {
+      "url": "https://rbp-shader-template.vercel.app/",
+      "path": "sites\\shader\\index.html",
+      "status": 200,
+      "ct": "text/html; charset=utf-8",
+      "size": 113506
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/media/797e433ab948586e-s.p.479bea2b.woff2",
+      "path": "sites\\shader\\_next\\static\\media\\797e433ab948586e-s.p.479bea2b.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 29972
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/media/caa3a2e1cccd8315-s.p.3b6cae6d.woff2",
+      "path": "sites\\shader\\_next\\static\\media\\caa3a2e1cccd8315-s.p.3b6cae6d.woff2",
+      "status": 200,
+      "ct": "font/woff2",
+      "size": 29288
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/157a48f922592414.css",
+      "path": "sites\\shader\\_next\\static\\chunks\\157a48f922592414.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 44290
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/dbe6a4218e9d115e.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\dbe6a4218e9d115e.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 13298
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/aa0a7c5c022cbeb9.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\aa0a7c5c022cbeb9.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 38924
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/d682c178a46cd99f.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\d682c178a46cd99f.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 123062
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/756ddf5e8fd9bbb5.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\756ddf5e8fd9bbb5.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224743
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/turbopack-f54f01605031d076.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\turbopack-f54f01605031d076.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10689
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/d9ada2f1a90657f4.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\d9ada2f1a90657f4.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 24661
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/661f36fd59ae07bc.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\661f36fd59ae07bc.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 146516
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/7340adf74ff47ec0.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\7340adf74ff47ec0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30717
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/1d85e172d634f290.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\1d85e172d634f290.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 243338
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/a6dad97d9634a72d.js",
+      "path": "sites\\shader\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/157a48f922592414.css?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\157a48f922592414.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 44290
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/dbe6a4218e9d115e.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\dbe6a4218e9d115e.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 13298
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/aa0a7c5c022cbeb9.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\aa0a7c5c022cbeb9.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 38924
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/d682c178a46cd99f.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\d682c178a46cd99f.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 123062
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/756ddf5e8fd9bbb5.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\756ddf5e8fd9bbb5.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 224743
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/turbopack-f54f01605031d076.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\turbopack-f54f01605031d076.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 10689
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/d9ada2f1a90657f4.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\d9ada2f1a90657f4.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 24661
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/661f36fd59ae07bc.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\661f36fd59ae07bc.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 146516
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/7340adf74ff47ec0.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\7340adf74ff47ec0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30717
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/1d85e172d634f290.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\1d85e172d634f290.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 243338
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/favicon.ico?favicon.0b3bf435.ico",
+      "path": "sites\\shader\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/favicon.ico",
+      "path": "sites\\shader\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/icon.svg",
+      "path": "sites\\shader\\icon.svg",
+      "status": 200,
+      "ct": "image/svg+xml",
+      "size": 240
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/apple-icon.svg",
+      "path": "sites\\shader\\apple-icon.svg",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 19196
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/a6dad97d9634a72d.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL",
+      "path": "sites\\shader\\_next\\static\\chunks\\a6dad97d9634a72d.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 112594
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/d9ada2f1a90657f4.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL\\",
+      "path": "sites\\shader\\_next\\static\\chunks\\d9ada2f1a90657f4.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 24661
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/661f36fd59ae07bc.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL\\",
+      "path": "sites\\shader\\_next\\static\\chunks\\661f36fd59ae07bc.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 146516
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/ff1a16fafef87110.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL\\",
+      "path": "sites\\shader\\_next\\static\\chunks\\ff1a16fafef87110.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 282
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/7340adf74ff47ec0.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL\\",
+      "path": "sites\\shader\\_next\\static\\chunks\\7340adf74ff47ec0.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 30717
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/157a48f922592414.css?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL\\",
+      "path": "sites\\shader\\_next\\static\\chunks\\157a48f922592414.css",
+      "status": 200,
+      "ct": "text/css; charset=utf-8",
+      "size": 44290
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/_next/static/chunks/1d85e172d634f290.js?dpl=dpl_93cNrnJoYGjBvuz7nHvwQ3FK6DbL\\",
+      "path": "sites\\shader\\_next\\static\\chunks\\1d85e172d634f290.js",
+      "status": 200,
+      "ct": "application/javascript; charset=utf-8",
+      "size": 243338
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/favicon.ico?favicon.0b3bf435.ico\\",
+      "path": "sites\\shader\\favicon.ico",
+      "status": 200,
+      "ct": "image/x-icon",
+      "size": 25931
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/site.webmanifest",
+      "path": "sites\\shader\\site.webmanifest",
+      "status": 200,
+      "ct": "application/manifest+json; charset=utf-8",
+      "size": 612
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/icon-192.png",
+      "path": "sites\\shader\\icon-192.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 19196
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/icon-512.png",
+      "path": "sites\\shader\\icon-512.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 19196
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/icon-maskable.png",
+      "path": "sites\\shader\\icon-maskable.png",
+      "status": 404,
+      "ct": "text/html; charset=utf-8",
+      "size": 19196
+    }
+  ],
+  "bad": [
+    {
+      "url": "https://rbp-shader-template.vercel.app/apple-icon.svg",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/icon-192.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/icon-512.png",
+      "status": 404
+    },
+    {
+      "url": "https://rbp-shader-template.vercel.app/icon-maskable.png",
+      "status": 404
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Twisting Gallery",
+  "slug": "twisting-gallery",
+  "description": "Images that twist and sway as they scroll past",
+  "tags": [
+    "gallery",
+    "scroll",
+    "3d",
+    "images",
+    "infinite",
+    "interactive"
+  ],
+  "tier": "starter"
+}

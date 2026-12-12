@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-5",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 5",
+  "description": "Security shield with a scanning beam",
+  "role": "section",
+  "exportName": "Bento5",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-5.tsx",
+  "category": "bento",
+  "moduleId": "8458"
+}

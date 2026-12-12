@@ -1,0 +1,11 @@
+{
+  "name": "Glass Cursor",
+  "slug": "glass-cursor",
+  "description": "A glass cursor that bends the image beneath it",
+  "tags": [
+    "cursor",
+    "effect",
+    "3d"
+  ],
+  "tier": "starter"
+}

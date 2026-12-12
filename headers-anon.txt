@@ -1,0 +1,16 @@
+HTTP/1.1 401 Unauthorized
+Age: 0
+Cache-Control: public, max-age=0, must-revalidate
+Content-Security-Policy: frame-ancestors 'none';
+Content-Type: application/json
+Date: Sun, 01 Nov 2026 05:38:41 GMT
+Referrer-Policy: strict-origin-when-cross-origin
+Server: Vercel
+Strict-Transport-Security: max-age=63072000
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+X-Content-Type-Options: nosniff
+X-Matched-Path: /api/download-template
+X-Vercel-Cache: MISS
+X-Vercel-Id: hkg1::iad1::fbz47-1793511521853-b59b50cdfdc5
+Transfer-Encoding: chunked
+

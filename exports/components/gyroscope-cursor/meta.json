@@ -1,0 +1,14 @@
+{
+  "name": "Gyroscope Cursor",
+  "slug": "gyroscope-cursor",
+  "description": "An arrow cursor that turns toward where it moves",
+  "tags": [
+    "cursor",
+    "pointer",
+    "custom cursor",
+    "agent",
+    "interactive"
+  ],
+  "tier": "starter",
+  "isNew": true
+}

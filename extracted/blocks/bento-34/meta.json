@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-34",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 34",
+  "description": "Editorial carousel of monochrome artwork",
+  "role": "section",
+  "exportName": "Bento34",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-34.tsx",
+  "category": "bento",
+  "moduleId": "20752"
+}

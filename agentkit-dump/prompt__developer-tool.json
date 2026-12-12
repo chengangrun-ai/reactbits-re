@@ -1,0 +1,148 @@
+{
+ "title": "Developer Tool Prompt | React Bits Pro",
+ "text": "Agent Kit\nDeveloper Tool\nSave\n\nBuild a landing page for engineers: real code in the hero, a copy-paste quickstart, honest benchmarks, credible open-source signals, and zero marketing tics that close tabs.\n\nOne section, three design skills\n\nThe same hero and navigation, written to the Developer Tool prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks.\n\n1Rendered through skill-terminal-dark\n2Rendered through skill-swiss-grid\n3Rendered through skill-neobrutalism\n\nPrompt·Software·16 sections·2,945 words·v1.1.0\n\nnpx shadcn@latest add @reactbits-pro/prompt-developer-tool\n\nEngineers are the most marketing-hostile audience on the internet. They evaluate a tool by reading its code, not its adjectives, and they close the tab the instant a page smells like it was written for a VP. A developer-tool page that leads with a value proposition instead of a runnable command has already lost the reader it wanted.\n\nThis prompt covers why the hero must contain real code or a real command, what that code should demonstrate, the install/quickstart block, \"time to first success\" as a design constraint, docs as a conversion surface, open-source signalling done right, credible benchmarks with disclosed methodology, fair comparison, developer-tool pricing (free tiers, usage-based, self-host), the community section, language coverage, and the exact marketing tics that make engineers bounce.\n\nWhat is inside\n1. Before you write anything\n2. Primary objective\n3. Why the hero must contain real code\n4. What the hero code should demonstrate\n5. Install and quickstart block\n6. Time to first success as a design constraint\n7. Documentation as a conversion surface\n8. Open-source signalling\n9. Performance and benchmark claims\n10. Comparison against alternatives\n11. Pricing for developer tools\n12. Community and ecosystem\n13. Responsive priorities\n14. Accessibility\n15. Marketing tics that make engineers close the tab\n16. Completion checklist\nDeveloper Tool is included with Pro and Ultimate\n\nSign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit.\n\nSee plans\nI already have a license\nPairs with\nTerminal Dark\nSkill\nSwiss Grid\nSkill\nSaaS Homepage\nRecipe\n\nv1.1.0·Added the request itself as the hero example for URL and HTTP products (§4). Showcase rebuilt by Claude Opus 5.5 at Max effort, now through terminal-dark, swiss-grid and neobrutalism.\n\nLicensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted.",
+ "pres": [],
+ "blocks": [
+  {
+   "tag": "h1",
+   "text": "Developer Tool"
+  },
+  {
+   "tag": "p",
+   "text": "Build a landing page for engineers: real code in the hero, a copy-paste quickstart, honest benchmarks, credible open-source signals, and zero marketing tics that close tabs."
+  },
+  {
+   "tag": "h2",
+   "text": "One section, three design skills"
+  },
+  {
+   "tag": "p",
+   "text": "The same hero and navigation, written to the Developer Tool prompt by Claude Opus 5.5 at Max effort and rendered through three different skills. Copy, structure, hierarchy and proof points are identical in every frame; only the design system changes. That is the division of labour: the prompt decides what the page says, the skill decides how it looks."
+  },
+  {
+   "tag": "li",
+   "text": "1Rendered through skill-terminal-dark"
+  },
+  {
+   "tag": "li",
+   "text": "2Rendered through skill-swiss-grid"
+  },
+  {
+   "tag": "li",
+   "text": "3Rendered through skill-neobrutalism"
+  },
+  {
+   "tag": "p",
+   "text": "Prompt·Software·16 sections·2,945 words·v1.1.0"
+  },
+  {
+   "tag": "p",
+   "text": "Engineers are the most marketing-hostile audience on the internet. They evaluate a tool by reading its code, not its adjectives, and they close the tab the instant a page smells like it was written for a VP. A developer-tool page that leads with a value proposition instead of a runnable command has already lost the reader it wanted."
+  },
+  {
+   "tag": "p",
+   "text": "This prompt covers why the hero must contain real code or a real command, what that code should demonstrate, the install/quickstart block, \"time to first success\" as a design constraint, docs as a conversion surface, open-source signalling done right, credible benchmarks with disclosed methodology, fair comparison, developer-tool pricing (free tiers, usage-based, self-host), the community section, language coverage, and the exact marketing tics that make engineers bounce."
+  },
+  {
+   "tag": "h2",
+   "text": "What is inside"
+  },
+  {
+   "tag": "li",
+   "text": "1. Before you write anything"
+  },
+  {
+   "tag": "li",
+   "text": "2. Primary objective"
+  },
+  {
+   "tag": "li",
+   "text": "3. Why the hero must contain real code"
+  },
+  {
+   "tag": "li",
+   "text": "4. What the hero code should demonstrate"
+  },
+  {
+   "tag": "li",
+   "text": "5. Install and quickstart block"
+  },
+  {
+   "tag": "li",
+   "text": "6. Time to first success as a design constraint"
+  },
+  {
+   "tag": "li",
+   "text": "7. Documentation as a conversion surface"
+  },
+  {
+   "tag": "li",
+   "text": "8. Open-source signalling"
+  },
+  {
+   "tag": "li",
+   "text": "9. Performance and benchmark claims"
+  },
+  {
+   "tag": "li",
+   "text": "10. Comparison against alternatives"
+  },
+  {
+   "tag": "li",
+   "text": "11. Pricing for developer tools"
+  },
+  {
+   "tag": "li",
+   "text": "12. Community and ecosystem"
+  },
+  {
+   "tag": "li",
+   "text": "13. Responsive priorities"
+  },
+  {
+   "tag": "li",
+   "text": "14. Accessibility"
+  },
+  {
+   "tag": "li",
+   "text": "15. Marketing tics that make engineers close the tab"
+  },
+  {
+   "tag": "li",
+   "text": "16. Completion checklist"
+  },
+  {
+   "tag": "h2",
+   "text": "Developer Tool is included with Pro and Ultimate"
+  },
+  {
+   "tag": "p",
+   "text": "Sign in with the email you purchased with to read the full prompt, copy it into your agent, and install it from the registry. If you are on Starter, upgrading unlocks every prompt in the kit."
+  },
+  {
+   "tag": "h2",
+   "text": "Pairs with"
+  },
+  {
+   "tag": "li",
+   "text": "Terminal Dark\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "Swiss Grid\nSkill"
+  },
+  {
+   "tag": "li",
+   "text": "SaaS Homepage\nRecipe"
+  },
+  {
+   "tag": "p",
+   "text": "v1.1.0·Added the request itself as the hero example for URL and HTTP products (§4). Showcase rebuilt by Claude Opus 5.5 at Max effort, now through terminal-dark, swiss-grid and neobrutalism."
+  },
+  {
+   "tag": "p",
+   "text": "Licensed for use in your own and your clients' projects under the React Bits Pro license. Redistribution, resale, or publishing the text of this prompt is not permitted."
+  }
+ ],
+ "html": 14488
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Dither Wave",
+  "slug": "dither-wave",
+  "description": "Flowing waves drawn in a retro dither",
+  "tags": [
+    "animation",
+    "effect",
+    "background"
+  ],
+  "tier": "starter"
+}

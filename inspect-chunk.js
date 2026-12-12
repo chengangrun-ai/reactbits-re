@@ -1,0 +1,10 @@
+const fs = require('fs');
+const f = process.argv[2];
+const t = fs.readFileSync(f, 'utf8');
+console.log('len', t.length);
+const cls = [...t.matchAll(/"([a-z][a-z0-9\-: ]{6,80})"/g)].map(m => m[1]).filter(s => s.includes('-') || s.includes(' '));
+console.log('sample classNames:', cls.slice(0, 12));
+const names = [...t.matchAll(/function ([A-Z][A-Za-z0-9_]+)/g)].map(m => m[1]);
+console.log('components:', [...new Set(names)].join(', '));
+const strs = [...t.matchAll(/"([^"\\]{6,60})"/g)].map(m => m[1]).filter(s => /[A-Za-z] [a-z]/.test(s));
+console.log('ui strings sample:', strs.slice(0, 20));

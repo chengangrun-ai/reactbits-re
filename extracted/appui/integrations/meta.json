@@ -1,0 +1,47 @@
+{
+  "slug": "integrations",
+  "kind": "appui",
+  "name": "Integrations",
+  "description": "Integrations, API keys and webhooks",
+  "tags": [
+    "integrations",
+    "api keys",
+    "webhooks",
+    "oauth",
+    "connections"
+  ],
+  "tier": "pro",
+  "category": "Workflows",
+  "variants": [
+    {
+      "name": "Integrations 1",
+      "slug": "integrations-1",
+      "description": "Integration marketplace grid"
+    },
+    {
+      "name": "Integrations 2",
+      "slug": "integrations-2",
+      "description": "Connection detail with scopes"
+    },
+    {
+      "name": "Integrations 3",
+      "slug": "integrations-3",
+      "description": "API key table with row actions"
+    },
+    {
+      "name": "Integrations 4",
+      "slug": "integrations-4",
+      "description": "Webhooks with a delivery log"
+    },
+    {
+      "name": "Integrations 5",
+      "slug": "integrations-5",
+      "description": "OAuth consent screen"
+    },
+    {
+      "name": "Integrations 6",
+      "slug": "integrations-6",
+      "description": "Sync status with per-source progress"
+    }
+  ]
+}

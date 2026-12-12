@@ -1,0 +1,38 @@
+{
+  "slug": "file-manager",
+  "kind": "appui",
+  "name": "File Manager",
+  "description": "File browsers and upload queues",
+  "tags": [
+    "files",
+    "drive",
+    "folders",
+    "storage",
+    "upload",
+    "assets"
+  ],
+  "tier": "pro",
+  "category": "Data",
+  "variants": [
+    {
+      "name": "File Manager 1",
+      "slug": "file-manager-1",
+      "description": "Drive explorer with a folder tree"
+    },
+    {
+      "name": "File Manager 2",
+      "slug": "file-manager-2",
+      "description": "Asset grid with type filters"
+    },
+    {
+      "name": "File Manager 3",
+      "slug": "file-manager-3",
+      "description": "File browser with a detail panel"
+    },
+    {
+      "name": "File Manager 4",
+      "slug": "file-manager-4",
+      "description": "Upload manager with per-file progress"
+    }
+  ]
+}

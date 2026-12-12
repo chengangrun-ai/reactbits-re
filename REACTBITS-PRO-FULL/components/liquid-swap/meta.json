@@ -1,0 +1,11 @@
+{
+  "name": "Liquid Swap",
+  "slug": "liquid-swap",
+  "description": "Images that swap through a liquid glass ball",
+  "tags": [
+    "animation",
+    "transition",
+    "ui"
+  ],
+  "tier": "starter"
+}

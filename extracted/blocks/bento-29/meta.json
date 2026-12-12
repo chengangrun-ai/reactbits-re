@@ -1,0 +1,17 @@
+{
+  "kind": "blocks",
+  "slug": "bento-29",
+  "categoryDir": "bento",
+  "categoryName": "Bento",
+  "name": "Bento 29",
+  "description": "Big counting number over a stats ticker",
+  "role": "section",
+  "exportName": "Bento29",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "sourcePath": "ts-tailwind/blocks/bento/bento-29.tsx",
+  "category": "bento",
+  "moduleId": "12678"
+}
